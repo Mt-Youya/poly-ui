@@ -1,0 +1,11 @@
+{
+  "extends": "@polyui/tsconfig/library",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2022"
+  },
+  "include": ["src/**/*.ts"]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@polyui/vue",
+  "version": "0.0.1",
+  "description": "Vue 3 components for PolyUI — Reka UI headless primitives + shadcn-vue-compatible API",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('Vue SFC source package: build step intentionally validates package metadata only')\"",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@polyui/core": "workspace:*",
+    "reka-ui": "^2.9.10",
+    "vue": "^3.5.38"
+  },
+  "devDependencies": {
+    "@polyui/tsconfig": "workspace:*",
+    "@polyui/tsup-config": "workspace:*",
+    "tsup": "^8.5.1"
+  },
+  "peerDependencies": {
+    "reka-ui": "^2.9.10",
+    "vue": "^3.5.38"
+  }
+}

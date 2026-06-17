@@ -1,0 +1,21 @@
+{
+  "name": "@polyui/sveltekit",
+  "version": "0.0.1",
+  "description": "SvelteKit integration for PolyUI — SSR-safe helpers",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@polyui/svelte": "workspace:*",
+    "@polyui/tokens": "workspace:*",
+    "@sveltejs/kit": "^2.65.1",
+    "svelte": "^5.56.3"
+  },
+  "peerDependencies": {
+    "@sveltejs/kit": ">=2.0.0",
+    "svelte": ">=5.0.0"
+  }
+}

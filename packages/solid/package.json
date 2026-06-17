@@ -1,0 +1,28 @@
+{
+  "name": "@polyui/solid",
+  "version": "0.0.1",
+  "description": "Solid.js components for PolyUI — Kobalte headless primitives + shadcn-solid-compatible API",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@polyui/core": "workspace:*",
+    "lucide-solid": "^1.18.0",
+    "solid-js": "^1.9.13"
+  },
+  "devDependencies": {
+    "@polyui/tsconfig": "workspace:*",
+    "tsup": "^8.5.1"
+  },
+  "peerDependencies": {
+    "@kobalte/core": "^0.13.0",
+    "solid-js": "^1.9.13"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@polyui/core",
+  "version": "0.0.1",
+  "description": "Framework-agnostic core for PolyUI — cn(), variants (tv), shared types",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./lib": "./src/lib/*.ts",
+    "./lib/utils": "./src/lib/utils.ts"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.6.0",
+    "tailwind-variants": "^3.2.2"
+  },
+  "devDependencies": {
+    "@polyui/tsconfig": "workspace:*",
+    "@polyui/tsup-config": "workspace:*",
+    "tsup": "^8.5.1"
+  }
+}

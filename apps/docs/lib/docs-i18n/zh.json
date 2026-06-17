@@ -1,0 +1,1928 @@
+{
+  "sections": {
+    "preview": "预览",
+    "installation": "安装",
+    "usage": "基础用法",
+    "props": "属性",
+    "controlled": "受控模式",
+    "examples": "更多示例",
+    "variants": "变体",
+    "sizes": "尺寸",
+    "disabled": "禁用状态",
+    "withLabel": "配合 Label",
+    "withIcon": "带图标",
+    "loading": "加载状态"
+  },
+  "common": {
+    "copyBtn": "复制",
+    "copiedBtn": "已复制",
+    "install": "安装",
+    "preview": "预览",
+    "openDialog": "打开对话框",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存",
+    "close": "关闭",
+    "delete": "删除",
+    "submit": "提交",
+    "reset": "重置",
+    "search": "搜索",
+    "loading": "加载中"
+  },
+  "categories": {
+    "base": "基础组件",
+    "form": "表单组件",
+    "navigation": "导航组件",
+    "overlay": "浮层组件",
+    "data": "数据展示",
+    "feedback": "反馈",
+    "utility": "工具组件"
+  },
+  "meta": {
+    "gettingStarted": "起步",
+    "introduction": "介绍",
+    "installation": "安装",
+    "theming": "主题定制"
+  },
+  "nav": {
+    "docs": "文档",
+    "alert": "Alert 提示",
+    "avatar": "Avatar 头像",
+    "badge": "Badge 标签",
+    "button": "Button 按钮",
+    "buttonGroup": "Button Group 按钮组",
+    "card": "Card 卡片",
+    "kbd": "Kbd 键盘",
+    "label": "Label 标签",
+    "separator": "Separator 分割线",
+    "skeleton": "Skeleton 骨架屏",
+    "spinner": "Spinner 加载器",
+    "checkbox": "Checkbox 复选框",
+    "input": "Input 输入框",
+    "progress": "Progress 进度条",
+    "radioGroup": "Radio Group 单选",
+    "select": "Select 选择器",
+    "slider": "Slider 滑块",
+    "switch": "Switch 开关",
+    "textarea": "Textarea 文本域",
+    "accordion": "Accordion 手风琴",
+    "breadcrumb": "Breadcrumb 面包屑",
+    "pagination": "Pagination 分页",
+    "tabs": "Tabs 标签页",
+    "alertDialog": "Alert Dialog 警告框",
+    "dialog": "Dialog 对话框",
+    "drawer": "Drawer 抽屉",
+    "dropdownMenu": "Dropdown Menu 下拉菜单",
+    "hoverCard": "Hover Card 悬浮卡片",
+    "popover": "Popover 弹出层",
+    "sheet": "Sheet 侧边栏",
+    "tooltip": "Tooltip 提示",
+    "carousel": "Carousel 轮播",
+    "collapsible": "Collapsible 折叠",
+    "scrollArea": "Scroll Area 滚动区",
+    "table": "Table 表格",
+    "calendar": "Calendar 日历",
+    "command": "Command 命令面板",
+    "combobox": "Combobox 组合框",
+    "sonner": "Sonner 通知",
+    "toggle": "Toggle 切换"
+  },
+  "component": {
+    "checkbox": {
+      "checked": "已选中",
+      "unchecked": "未选中"
+    },
+    "switch": {
+      "enabled": "已开启",
+      "disabled": "已关闭"
+    }
+  },
+  "pages": {
+    "accordion": {
+      "category": "布局组件",
+      "titleSuffix": "手风琴",
+      "description": "可展开/收起的内容面板，常用于 FAQ、设置项等场景。基于 Base UI Accordion 构建，支持单选和多选展开模式。",
+      "usageNote": "每个 AccordionItem 需要唯一的 value，AccordionTrigger 是触发器，AccordionContent 是内容区域。",
+      "multipleModeTitle": "多选展开模式",
+      "multipleModeNote": "默认为单选模式（同一时间只能展开一项）。设置 openMultiple 可允许多项同时展开。",
+      "propsTitle": "Props — Accordion",
+      "propsItemTitle": "Props — AccordionItem",
+      "props": {
+        "openMultiple": "是否允许多个面板同时展开",
+        "defaultValue": "非受控模式下默认展开的面板 value",
+        "value": "受控模式下当前展开的面板 value",
+        "onValueChange": "展开状态变化时的回调",
+        "className": "自定义样式类名",
+        "itemValue": "该面板的唯一标识，必填",
+        "disabled": "是否禁用该面板",
+        "itemClassName": "自定义样式类名"
+      },
+      "example": {
+        "q1": "Is it accessible?",
+        "a1": "Yes. It adheres to the WAI-ARIA design pattern.",
+        "q2": "Is it styled?",
+        "a2": "Yes. It comes with default styles that match the design system.",
+        "q3": "Is it animated?",
+        "a3": "Yes. It uses CSS animations for smooth expand and collapse.",
+        "section1": "Section 1",
+        "content1": "Content 1",
+        "section2": "Section 2",
+        "content2": "Content 2"
+      }
+    },
+    "alertDialog": {
+      "title": "Alert Dialog 警告对话框",
+      "description": "需要用户明确确认的警告对话框，打断用户操作流程，强制要求做出响应，适用于不可撤销的危险操作。",
+      "usageDescription": "使用 AlertDialog、AlertDialogTrigger、AlertDialogContent 等子组件组合构建警告对话框。",
+      "destructiveTitle": "危险操作",
+      "destructiveDescription": "对于删除等不可逆操作，使用 AlertDialogAction 的 variant=\"destructive\" 强调风险。",
+      "withMediaTitle": "带图标",
+      "withMediaDescription": "使用 AlertDialogMedia 在标题旁展示图标，增强视觉提示。",
+      "props": {
+        "size": "对话框的宽度尺寸。",
+        "actionVariant": "确认按钮的视觉变体，危险操作建议用 destructive。",
+        "cancelVariant": "取消按钮的视觉变体。"
+      },
+      "propsTitle": "属性"
+    },
+    "alert": {
+      "title": "提示",
+      "description": "带图标的静态提示条，支持 default 和 destructive 两种变体。",
+      "variantsDescription": "Alert 提供两种变体：default 用于信息提示，destructive 用于错误警告。",
+      "sectionWithoutIconTitle": "无图标用法",
+      "sectionWithoutIconDescription": "图标不是必须的，可以省略直接使用 AlertTitle 和 AlertDescription。",
+      "props": {
+        "variantDescription": "提示条的视觉变体",
+        "alertTitleClassNameDescription": "自定义样式类名",
+        "alertDescriptionClassNameDescription": "自定义样式类名"
+      }
+    },
+    "avatar": {
+      "title": "头像",
+      "description": "用户头像，优先显示图片，图片加载失败时显示文字 fallback，支持自定义尺寸。",
+      "usageNote": "图片正常加载时显示图片；src 为空或加载失败时自动渲染 AvatarFallback（通常为姓名缩写）。",
+      "customSizeTitle": "自定义尺寸",
+      "customSizeNote": "通过 className 传入 Tailwind 的 w/h 类来控制头像尺寸。",
+      "avatarGroupTitle": "头像组",
+      "avatarGroupNote": "通过负外边距叠加多个头像，常用于展示协作者或团队成员。",
+      "props": {
+        "avatarClassName": "自定义样式类名，可用于控制尺寸",
+        "avatarImageSrc": "头像图片的 URL，为空或加载失败时显示 AvatarFallback",
+        "avatarImageAlt": "图片的 alt 文本，用于无障碍访问",
+        "avatarFallbackDelayMs": "显示 fallback 前等待的毫秒数，避免图片快速加载时闪烁"
+      }
+    },
+    "badge": {
+      "title": "标签",
+      "description": "紧凑的状态/分类标签，支持 default / secondary / outline / destructive 四种变体。",
+      "variantsDescription": "Badge 提供四种变体：default（主色填充）、secondary（次要色）、outline（描边）和 destructive（错误/危险）。",
+      "asLinkTitle": "作为链接使用",
+      "asLinkDescription": "通过 asChild 将 Badge 的根元素替换为 <a>，使其可点击并保留所有样式。",
+      "props": {
+        "variant": "标签的视觉变体",
+        "className": "自定义样式类名"
+      },
+      "propsTitle": "属性"
+    },
+    "breadcrumb": {
+      "title": "Breadcrumb 面包屑",
+      "description": "路径导航组件，帮助用户了解当前页面在层级结构中的位置，支持链接、当前页和省略号。",
+      "usageDescription": "使用 Breadcrumb、BreadcrumbList、BreadcrumbItem、BreadcrumbLink、BreadcrumbPage 和 BreadcrumbSeparator 组合构建面包屑导航。",
+      "withEllipsisTitle": "带省略号",
+      "withEllipsisDescription": "当路径层级较深时，使用 BreadcrumbEllipsis 折叠中间层级。",
+      "props": {
+        "breadcrumb": "根容器，渲染为 <nav aria-label=\"breadcrumb\">。",
+        "breadcrumbLinkHref": "链接地址，支持 render prop 替换为 Next.js Link 等。",
+        "breadcrumbPage": "当前页标记，aria-current=\"page\"，无链接交互。",
+        "breadcrumbSeparatorChildren": "分隔符内容，默认为右箭头图标，可自定义。"
+      }
+    },
+    "buttonGroup": {
+      "title": "按钮组",
+      "description": "将多个按钮组合成一组，共享边框和圆角，常用于工具栏和操作组。",
+      "props": {
+        "orientation": "排列方向",
+        "className": "自定义样式类"
+      }
+    },
+    "button": {
+      "title": "Button 按钮",
+      "description": "主操作按钮，支持 default / secondary / outline / ghost / destructive 变体与 sm / default / lg 尺寸。",
+      "variantsDescription": "提供 6 种视觉变体：default、secondary、outline、ghost、destructive、link。",
+      "sizesDescription": "支持 sm、default、lg 三种尺寸，以及专为图标设计的 icon 尺寸。",
+      "loadingDescription": "通过 disabled 属性禁用按钮，配合 Loader2 图标展示加载中状态。",
+      "asChildDescription": "使用 asChild 将按钮样式应用到子元素上，常用于包裹 <a> 链接或 Next.js Link。",
+      "sectionAsChild": "asChild",
+      "props": {
+        "variant": "按钮的视觉变体。",
+        "size": "按钮的尺寸。",
+        "disabled": "禁用按钮，阻止交互并降低视觉透明度。",
+        "asChild": "将按钮样式代理给唯一子元素，而非渲染 <button>。"
+      }
+    },
+    "calendar": {
+      "title": "日历",
+      "description": "基于 react-day-picker 的日历组件，支持单选、多选、范围选择，可自定义语言、格式化和外观。",
+      "rangeSelection": "范围选择",
+      "props": {
+        "mode": "选择模式。",
+        "selected": "当前选中的日期（受控）。",
+        "onSelect": "日期选择回调。",
+        "showOutsideDays": "是否显示当月以外的日期。",
+        "captionLayout": "月份/年份标题的显示方式。",
+        "locale": "date-fns 语言包，用于本地化显示。",
+        "numberOfMonths": "同时显示的月份数量。"
+      },
+      "sections": {
+        "props": "属性"
+      }
+    },
+    "card": {
+      "title": "Card 卡片",
+      "description": "通用内容容器，包含 Header / Title / Description / Content / Footer 子组件。",
+      "fullCompositionTitle": "完整组合",
+      "fullCompositionDesc": "所有子组件均可按需组合，也可单独省略某个部分。",
+      "contentOnlyTitle": "纯内容卡片",
+      "contentOnlyDesc": "Card 可以只包含 CardContent，适合数据统计等简单展示场景。",
+      "props": {
+        "cardClassName": "应用于卡片根元素的额外类名。",
+        "cardHeaderClassName": "应用于卡片头部区域的额外类名，默认含 padding。",
+        "cardTitleAs": "标题渲染的 HTML 标签，默认为 h3。",
+        "cardDescriptionClassName": "应用于卡片描述文字的额外类名，默认为 muted 颜色。",
+        "cardContentClassName": "应用于卡片内容区域的额外类名，默认含水平 padding。",
+        "cardFooterClassName": "应用于卡片底部区域的额外类名，默认为 flex 布局。"
+      },
+      "example": {
+        "personName": "Sarah Chen",
+        "badgePro": "Pro",
+        "personRole": "Full-stack engineer at PolyUI",
+        "personBio": "Building design systems that work across every framework.",
+        "followBtn": "Follow",
+        "messageBtn": "Message",
+        "statValue": "$12,450",
+        "statChange": "+20.1% from last month"
+      }
+    },
+    "carousel": {
+      "category": "展示组件",
+      "titleSuffix": "轮播",
+      "description": "基于 Embla Carousel 的轮播组件，支持水平/垂直方向、键盘导航、触摸滑动，可通过 useCarousel hook 获取 API 进行程序化控制。",
+      "multipleItemsTitle": "多项展示",
+      "multipleItemsDesc": "通过 basis 类名控制每个 CarouselItem 的宽度，实现一次显示多个项目。",
+      "programmaticTitle": "程序化控制",
+      "props": {
+        "orientation": "轮播方向。",
+        "opts": "传递给 Embla Carousel 的配置选项。",
+        "plugins": "Embla Carousel 插件列表（如自动播放）。",
+        "setApi": "获取 Embla API 实例的回调。"
+      },
+      "example": {
+        "item1": "第一张",
+        "item2": "第二张",
+        "item3": "第三张",
+        "item4": "第四张",
+        "item5": "第五张",
+        "showThree": "每次显示 3 项",
+        "current": "当前："
+      }
+    },
+    "collapsible": {
+      "eyebrow": "展示组件",
+      "titleSuffix": "折叠面板",
+      "description": "可展开/收起的内容区域，支持受控与非受控模式，内置过渡动画。",
+      "props": {
+        "open": "受控展开状态。",
+        "onOpenChange": "展开状态变化回调。",
+        "defaultOpen": "非受控初始展开状态。",
+        "disabled": "禁用展开/收起交互。",
+        "className": "内容区域的自定义样式。"
+      },
+      "example": {
+        "installedDeps": "已安装的依赖",
+        "collapse": "收起",
+        "expand": "展开"
+      }
+    },
+    "combobox": {
+      "title": "组合框",
+      "description": "可搜索的下拉选择框，基于 @base-ui/react/combobox 构建，支持单选、多选（Chips 模式）、自定义过滤，适用于大量选项的选择场景。",
+      "multiSelectTitle": "多选模式（Chips）",
+      "multiSelectDescription": "使用 ComboboxChips 和 ComboboxChipsInput 实现多选 Chips 模式。",
+      "props": {
+        "value": "当前选中值（受控）。",
+        "onValueChange": "选中值变化回调。",
+        "multiple": "启用多选模式。",
+        "showTrigger": "是否显示右侧下拉箭头按钮。",
+        "showClear": "是否显示清除按钮。",
+        "placeholder": "输入框占位文本。",
+        "side": "下拉面板的展开方向。",
+        "sideOffset": "面板与触发元素的间距（px）。",
+        "align": "面板对齐方式。"
+      },
+      "example": {
+        "selectFramework": "选择框架...",
+        "noResults": "未找到匹配项。",
+        "addTag": "添加标签..."
+      }
+    },
+    "command": {
+      "title": "命令面板",
+      "description": "基于 cmdk 的快速命令搜索面板，支持分组、快捷键、空状态，可嵌入对话框中作为全局命令面板使用。",
+      "dialogTitle": "命令面板对话框",
+      "dialogDescription": "使用 CommandDialog 将命令面板包裹在对话框中，通常绑定 ⌘K 快捷键触发。",
+      "props": {
+        "open": "受控开关状态。",
+        "onOpenChange": "状态变化回调。",
+        "title": "对话框标题（无障碍）。",
+        "dialogDescription": "对话框描述（无障碍）。",
+        "onSelect": "选中该项时的回调。",
+        "disabled": "禁用该项。",
+        "value": "用于搜索过滤的值（默认取文本内容）。"
+      },
+      "example": {
+        "searchPlaceholder": "搜索命令...",
+        "empty": "未找到相关命令。",
+        "groupSuggestions": "建议",
+        "itemCalendar": "日历",
+        "itemCalculator": "计算器",
+        "groupSettings": "设置",
+        "itemProfile": "个人资料",
+        "itemSettings": "设置",
+        "dialogSearchPlaceholder": "搜索...",
+        "itemHome": "首页"
+      }
+    },
+    "componentsIndex": {
+      "title": "组件",
+      "description": "所有组件均基于无头 UI 库构建，提供完整的无障碍支持，外观由 PolyUI 令牌驱动，可在 React、Vue、Svelte、Solid 中直接使用。",
+      "alert": {
+        "description": "展示重要提示、警告或成功消息。"
+      },
+      "avatar": {
+        "description": "用户头像，支持图片、文字回退与骨架态。"
+      },
+      "badge": {
+        "description": "状态标签，用于分类、状态、计数展示。"
+      },
+      "button": {
+        "description": "主操作按钮，支持多种变体与尺寸。"
+      },
+      "card": {
+        "description": "内容容器，聚合标题、内容与操作区域。"
+      },
+      "separator": {
+        "description": "视觉分隔线，支持水平与垂直方向。"
+      },
+      "skeleton": {
+        "description": "骨架屏占位，加载时保持布局稳定。"
+      },
+      "checkbox": {
+        "description": "复选框，支持 indeterminate 中间态。"
+      },
+      "input": {
+        "description": "文本输入框，支持错误状态与组合布局。"
+      },
+      "progress": {
+        "description": "进度条，显示任务完成百分比。"
+      },
+      "select": {
+        "description": "下拉选择器，支持禁用单项与完整键盘导航。"
+      },
+      "switch": {
+        "description": "开关，用于功能的即时启用与禁用。"
+      },
+      "textarea": {
+        "description": "多行文本域，支持行数控制与字数统计。"
+      },
+      "dialog": {
+        "description": "模态对话框，带遮罩、焦点陷阱与 WAI-ARIA。"
+      },
+      "tabs": {
+        "description": "标签页，在同一区域切换多组内容。"
+      },
+      "tooltip": {
+        "description": "提示气泡，悬停时展示额外说明文字。"
+      },
+      "buttonGroup": {
+        "description": "将多个按钮组合成一个整体，统一样式与间距"
+      },
+      "kbd": {
+        "description": "显示键盘快捷键或按键操作"
+      },
+      "label": {
+        "description": "表单控件的文字标签"
+      },
+      "spinner": {
+        "description": "旋转加载指示器，表示内容正在加载中"
+      },
+      "combobox": {
+        "description": "可搜索的下拉选择框，支持过滤和键盘导航"
+      },
+      "radioGroup": {
+        "description": "单选按钮组，供用户从多个选项中选择一个"
+      },
+      "slider": {
+        "description": "滑块控件，用于在范围内选择数值"
+      },
+      "toggle": {
+        "description": "切换开关，用于开启或关闭某个状态"
+      },
+      "accordion": {
+        "description": "可折叠/展开的内容区块，节省页面空间"
+      },
+      "breadcrumb": {
+        "description": "面包屑导航，显示当前页面在层级结构中的位置"
+      },
+      "pagination": {
+        "description": "分页控件，用于在多页内容之间切换"
+      },
+      "alertDialog": {
+        "description": "需要用户确认或取消操作的模态警告对话框"
+      },
+      "drawer": {
+        "description": "从屏幕边缘滑入的侧边抽屉面板"
+      },
+      "dropdownMenu": {
+        "description": "点击触发的下拉菜单，包含一组可操作选项"
+      },
+      "hoverCard": {
+        "description": "鼠标悬停时显示的卡片，用于预览内容"
+      },
+      "popover": {
+        "description": "点击触发的浮层，用于展示更多信息或操作"
+      },
+      "sheet": {
+        "description": "从屏幕边缘滑入的侧边面板，用于表单或导航"
+      },
+      "sonner": {
+        "description": "轻量级消息提示，在屏幕角落显示通知"
+      },
+      "calendar": {
+        "description": "日期选择日历，支持单日、范围或多日选择"
+      },
+      "carousel": {
+        "description": "轮播组件，用于横向滚动展示多张内容"
+      },
+      "collapsible": {
+        "description": "可折叠区域，点击切换内容的显示与隐藏"
+      },
+      "command": {
+        "description": "命令面板，支持搜索和执行命令的快捷入口"
+      },
+      "scrollArea": {
+        "description": "自定义滚动区域，统一各平台滚动条样式"
+      },
+      "table": {
+        "description": "数据表格，用于展示结构化的行列数据"
+      }
+    },
+    "dialog": {
+      "title": "对话框",
+      "description": "带遮罩的模态对话框，支持键盘导航（Esc 关闭）和焦点陷阱，完全符合 WAI-ARIA 规范。",
+      "controlledDesc": "通过 open 和 onOpenChange 完全控制对话框的开关状态。",
+      "props": {
+        "open": "受控开关状态",
+        "onOpenChange": "状态变化回调",
+        "defaultOpen": "非受控初始状态",
+        "modal": "是否为模态（阻止背景交互）",
+        "className": "自定义样式",
+        "showCloseButton": "是否显示右上角关闭按钮",
+        "onEscapeKeyDown": "Esc 键回调",
+        "onPointerDownOutside": "点击遮罩回调"
+      },
+      "example": {
+        "confirmDelete": "确认删除",
+        "deleteWarning": "此操作不可撤销，数据将永久删除。",
+        "irreversible": "此操作不可撤销。",
+        "open": "打开"
+      }
+    },
+    "drawer": {
+      "title": "Drawer 抽屉",
+      "description": "从屏幕边缘滑入的抽屉面板，基于 Vaul 实现，支持底部、顶部、左侧、右侧四个方向，内置拖拽关闭手势。",
+      "usageDescription": "默认从底部滑入，使用 DrawerTrigger 触发，DrawerContent 包含内容，DrawerClose 关闭。",
+      "directionTitle": "滑入方向",
+      "directionDescription": "通过 direction prop 控制抽屉从哪个方向滑入，支持 bottom、top、left、right。",
+      "props": {
+        "direction": "抽屉滑入的方向。",
+        "open": "受控模式下的开关状态。",
+        "onOpenChange": "受控模式下状态变化的回调。",
+        "shouldScaleBackground": "打开时是否缩放背景内容（仅 bottom/top 方向）。"
+      },
+      "example": {
+        "openDrawer": "打开抽屉",
+        "editProfile": "编辑个人资料",
+        "makeChanges": "在此处更改您的个人资料。",
+        "makeChangesShort": "在此处更改。",
+        "saveChanges": "保存更改",
+        "openRight": "向右打开"
+      }
+    },
+    "dropdownMenu": {
+      "title": "Dropdown Menu 下拉菜单",
+      "description": "点击触发器后展开的下拉菜单，支持普通菜单项、分组、标签、复选框、单选组、子菜单和快捷键。",
+      "usageDescription": "使用 DropdownMenu、DropdownMenuTrigger、DropdownMenuContent 和 DropdownMenuItem 组合构建下拉菜单。",
+      "checkboxItemsTitle": "复选框菜单项",
+      "checkboxItemsDescription": "使用 DropdownMenuCheckboxItem 实现带勾选状态的菜单项。",
+      "submenuTitle": "子菜单",
+      "submenuDescription": "使用 DropdownMenuSub、DropdownMenuSubTrigger 和 DropdownMenuSubContent 构建嵌套子菜单。",
+      "props": {
+        "side": "菜单相对触发器的弹出方向。",
+        "align": "菜单相对触发器的对齐方式。",
+        "sideOffset": "菜单与触发器之间的间距（px）。",
+        "variant": "菜单项的视觉变体，destructive 显示为红色。",
+        "inset": "添加左侧内边距，与带图标的菜单项对齐。"
+      }
+    },
+    "hoverCard": {
+      "title": "悬浮卡片",
+      "description": "鼠标悬停时显示的预览卡片，适用于展示用户资料、链接预览等补充信息，不阻断用户操作流程。",
+      "props": {
+        "side": "卡片相对触发元素的显示方向。",
+        "sideOffset": "卡片与触发元素的间距（px）。",
+        "align": "卡片的对齐方式。",
+        "alignOffset": "对齐方向的偏移量（px）。",
+        "className": "自定义样式类名。"
+      },
+      "example": {
+        "tagline": "面向现代 Web 的多框架 UI 组件库。"
+      }
+    },
+    "installation": {
+      "description": "通过 CLI 或手动安装，几分钟内集成到任意框架项目。",
+      "requirements": "环境要求",
+      "reactDesc": "基于 Base UI 无头组件。",
+      "reactInstall": "1. 安装",
+      "reactTailwind": "2. 配置 Tailwind v4",
+      "reactCli": "3. 用 CLI 添加组件（推荐）",
+      "reactUsage": "4. 使用",
+      "vueDesc": "基于 Reka UI 无头组件。",
+      "svelteDesc": "基于 Bits UI 无头组件。",
+      "solidDesc": "基于 Kobalte 无头组件。",
+      "nextSteps": "下一步",
+      "nextStepsDesc": "安装完成后，可以浏览组件文档了解每个组件的用法和 props 说明。"
+    },
+    "kbd": {
+      "title": "键盘按键",
+      "description": "用于展示键盘按键或快捷键的样式组件，支持单个按键和组合键两种形式。",
+      "usageDescription": "使用 Kbd 展示单个按键，使用 KbdGroup 将多个按键组合在一起。",
+      "tooltipTitle": "在 Tooltip 中使用",
+      "tooltipDescription": "Kbd 在 Tooltip 内部会自动调整配色以保持对比度。",
+      "props": {
+        "kbdClassName": "自定义样式类名",
+        "kbdChildren": "按键内容，通常为字符或符号",
+        "kbdGroupClassName": "自定义样式类名",
+        "kbdGroupChildren": "包含多个 Kbd 的组合"
+      },
+      "propsHeadingKbd": "属性 — Kbd",
+      "propsHeadingKbdGroup": "属性 — KbdGroup"
+    },
+    "label": {
+      "title": "表单标签",
+      "description": "表单标签组件，与输入框、复选框等表单元素配合使用，支持禁用状态的样式联动。",
+      "previewEmail": "电子邮箱",
+      "previewEmailPlaceholder": "请输入邮箱",
+      "previewDisabledPlaceholder": "该字段已禁用",
+      "usageDescription": "通过 htmlFor 将 Label 与对应的表单元素关联，点击标签即可聚焦输入框。",
+      "disabledSectionTitle": "禁用状态联动",
+      "disabledSectionDescription": "当关联的输入框被禁用时，Label 会自动降低透明度并显示 not-allowed 光标。",
+      "props": {
+        "htmlFor": "关联的表单元素 id，对应 HTML label 的 for 属性",
+        "className": "自定义样式类名",
+        "children": "标签文字内容"
+      },
+      "propsHeading": "属性"
+    },
+    "pagination": {
+      "title": "Pagination 分页",
+      "description": "分页导航组件，支持上一页、下一页、页码链接和省略号，适用于长列表数据的翻页场景。",
+      "usageDescription": "组合 Pagination、PaginationContent、PaginationItem、PaginationLink、PaginationPrevious、PaginationNext 构建分页导航。",
+      "customTextTitle": "自定义文本",
+      "customTextDescription": "通过 text prop 自定义上一页和下一页按钮的文字。",
+      "props": {
+        "isActive": "标记当前激活页，使用 outline 变体高亮显示。",
+        "size": "页码按钮的尺寸。",
+        "previousText": "上一页按钮的文字标签。",
+        "nextText": "下一页按钮的文字标签。"
+      },
+      "example": {
+        "previousLabel": "上一页",
+        "nextLabel": "下一页"
+      },
+      "propsTitle": "Props"
+    },
+    "popover": {
+      "title": "Popover 弹出层",
+      "description": "点击触发器后浮现的弹出层，支持标题、描述和自定义内容，可配置弹出方向和对齐方式。",
+      "usageDescription": "使用 Popover、PopoverTrigger 和 PopoverContent 组合构建弹出层，PopoverHeader、PopoverTitle、PopoverDescription 提供结构化内容。",
+      "positioningTitle": "弹出位置",
+      "positioningDescription": "通过 side 和 align prop 控制弹出层相对触发器的位置和对齐方式。",
+      "props": {
+        "side": "弹出层相对触发器的弹出方向。",
+        "align": "弹出层沿触发器轴线的对齐方式。",
+        "sideOffset": "弹出层与触发器之间的间距（px）。",
+        "alignOffset": "弹出层沿对齐轴的偏移量（px）。"
+      },
+      "example": {
+        "openPopover": "打开弹出层",
+        "dimensions": "尺寸设置",
+        "dimensionsDesc": "设置图层的尺寸。",
+        "dimensionsDescShort": "设置尺寸。"
+      },
+      "code": {
+        "commentTopStart": "从顶部弹出，左对齐",
+        "commentRightCenter": "从右侧弹出，居中对齐"
+      }
+    },
+    "radioGroup": {
+      "title": "单选按钮组",
+      "description": "单选按钮组，允许用户从一组互斥选项中选择一项。基于 Base UI Radio 构建，完整支持键盘导航。",
+      "usageDescription": "RadioGroup 包裹多个 RadioGroupItem，通过 value 和 onValueChange 实现受控模式。",
+      "disabledDescription": "可以禁用整个 RadioGroup 或单个 RadioGroupItem。",
+      "propsHeading": "Props — RadioGroup",
+      "propsItemHeading": "Props — RadioGroupItem",
+      "props": {
+        "value": "受控模式下当前选中的值",
+        "defaultValue": "非受控模式下的默认选中值",
+        "onValueChange": "选中值变化时的回调",
+        "disabled": "是否禁用整个单选组",
+        "className": "自定义样式类名",
+        "itemValue": "该选项的值，必填",
+        "itemDisabled": "是否禁用该选项",
+        "itemClassName": "自定义样式类名"
+      }
+    },
+    "scrollArea": {
+      "category": "布局组件",
+      "titleSuffix": "滚动区域",
+      "description": "自定义样式的滚动容器，支持垂直和水平滚动，提供一致的跨浏览器滚动条外观。",
+      "tagsLabel": "标签列表",
+      "horizontalTitle": "水平滚动",
+      "horizontalDesc": "添加 ScrollBar orientation=\"horizontal\" 启用水平滚动。",
+      "props": {
+        "className": "自定义样式，通常用于设置宽高。",
+        "children": "滚动区域内的内容。",
+        "orientation": "滚动条方向。"
+      },
+      "example": {
+        "tagItem": "标签"
+      }
+    },
+    "separator": {
+      "title": "Separator 分割线",
+      "description": "视觉分隔线，支持水平和垂直方向，decorative 属性控制 ARIA 语义。",
+      "previewHorizontal": "水平分割线",
+      "previewBelow": "分割线以下的内容",
+      "previewLeft": "左",
+      "previewMiddle": "中",
+      "previewRight": "右",
+      "orientationTitle": "方向",
+      "orientationDesc": "默认为水平方向。设置 orientation=\"vertical\" 可渲染垂直分割线，父容器需为 flex 布局。",
+      "realWorldTitle": "实际应用示例",
+      "realWorldDesc": "在用户资料行中使用垂直分割线区隔导航项。",
+      "propsTitle": "属性",
+      "props": {
+        "orientation": "分割线的方向。垂直方向需要父容器为 flex 布局。",
+        "decorative": "为 true 时不向屏幕阅读器暴露语义。",
+        "className": "额外的 Tailwind 类名，用于调整间距或颜色。"
+      }
+    },
+    "sheet": {
+      "title": "侧边抽屉",
+      "description": "从屏幕边缘滑入的抽屉面板，支持上、下、左、右四个方向，适用于导航菜单、表单、详情面板等场景。",
+      "props": {
+        "side": "抽屉从哪一侧滑入。",
+        "showCloseButton": "是否显示右上角关闭按钮。",
+        "className": "自定义样式类名。",
+        "open": "受控开关状态。",
+        "onOpenChange": "状态变化回调。",
+        "defaultOpen": "非受控初始状态。"
+      },
+      "example": {
+        "openDrawer": "打开抽屉",
+        "editProfile": "编辑资料",
+        "makeChanges": "在此修改你的个人信息，完成后点击保存。",
+        "formContent": "表单内容"
+      }
+    },
+    "skeleton": {
+      "title": "Skeleton 骨架屏",
+      "description": "灰色闪烁占位块，在数据加载期间保持布局稳定。",
+      "usageDescription": "通过 className 控制宽高即可匹配目标内容的形状。",
+      "cardSkeletonTitle": "卡片骨架",
+      "cardSkeletonDescription": "将多个 Skeleton 组合排列，模拟真实卡片的布局结构。",
+      "conditionalTitle": "条件渲染",
+      "conditionalDescription": "数据加载中时渲染骨架屏，加载完成后替换为真实内容。",
+      "props": {
+        "className": "控制骨架块的宽高与圆角，如 h-4 w-32 rounded-full。"
+      }
+    },
+    "slider": {
+      "title": "滑块",
+      "description": "滑块组件，用于在指定范围内选取数值。支持单滑块和双滑块范围选择，基于 Base UI Slider 构建。",
+      "usageNote": "defaultValue 接受一个数组，单滑块传 [value]，范围选择传 [min, max]。",
+      "controlledTitle": "受控模式",
+      "controlledNote": "使用 value 和 onValueChange 实现受控模式，value 同样为数组类型。",
+      "propsTitle": "Props",
+      "props": {
+        "defaultValue": "非受控模式下的初始值，数组长度决定滑块数量",
+        "value": "受控模式下的当前值",
+        "onValueChange": "值变化时的回调",
+        "min": "最小值",
+        "max": "最大值",
+        "step": "步长",
+        "disabled": "是否禁用滑块",
+        "orientation": "滑块方向",
+        "className": "自定义样式类名"
+      }
+    },
+    "sonner": {
+      "title": "Toast 通知",
+      "description": "轻量级的 Toast 通知系统，支持 success、error、warning、info、promise 等类型，自动适配亮色/暗色主题。",
+      "setupTitle": "布局配置",
+      "setupDescription": "在根布局中添加 Toaster 组件，通常放在 body 末尾。",
+      "promiseTitle": "Promise Toast",
+      "promiseDescription": "使用 toast.promise() 自动处理加载、成功、失败三种状态。",
+      "props": {
+        "position": "Toast 出现的位置。",
+        "duration": "Toast 自动消失的时间（毫秒）。",
+        "richColors": "启用更丰富的颜色主题。",
+        "expand": "默认展开所有 Toast（不堆叠）。",
+        "closeButton": "在每个 Toast 上显示关闭按钮。"
+      },
+      "example": {
+        "default": "默认",
+        "success": "成功",
+        "error": "错误",
+        "warning": "警告",
+        "info": "信息",
+        "toastMessage": "这是一条通知",
+        "successMessage": "操作成功！",
+        "errorMessage": "操作失败！",
+        "warningMessage": "请注意！",
+        "infoMessage": "系统信息"
+      },
+      "promise": {
+        "loading": "加载中...",
+        "successTemplate": "加载成功：",
+        "error": "加载失败，请重试"
+      }
+    },
+    "spinner": {
+      "title": "加载指示器",
+      "description": "旋转加载指示器，用于表示异步操作正在进行中。通过 className 控制尺寸和颜色。",
+      "usageNote": "Spinner 默认尺寸为 size-4，通过 className 传入 Tailwind 尺寸类来调整大小。",
+      "withButtonTitle": "与按钮组合",
+      "withButtonNote": "在按钮加载状态中嵌入 Spinner，提供清晰的视觉反馈。",
+      "props": {
+        "className": "自定义样式类名，用于控制尺寸（size-*）和颜色（text-*）"
+      },
+      "propsHeading": "Props",
+      "example": {
+        "saving": "Saving...",
+        "saveChanges": "Save changes"
+      }
+    },
+    "table": {
+      "title": "表格",
+      "description": "语义化的 HTML 表格组件，用于展示结构化数据，支持表头、表体、表尾和标题。",
+      "propsNote": "所有子组件均继承对应 HTML 元素的原生属性，并额外支持 className 进行样式覆盖。",
+      "subComponents": "子组件",
+      "props": {
+        "className": "自定义样式类名，适用于所有子组件。",
+        "table": "根容器，渲染 <table>",
+        "tableHeader": "表头区域 <thead>",
+        "tableBody": "表体区域 <tbody>",
+        "tableFooter": "表尾区域 <tfoot>",
+        "tableRow": "表格行 <tr>",
+        "tableHead": "表头单元格 <th>",
+        "tableCell": "数据单元格 <td>",
+        "tableCaption": "表格标题 <caption>"
+      },
+      "example": {
+        "paid": "已付款",
+        "pending": "待处理",
+        "caption": "近期账单列表",
+        "colInvoice": "账单号",
+        "colStatus": "状态",
+        "colAmount": "金额",
+        "total": "合计"
+      }
+    },
+    "tabs": {
+      "title": "标签页",
+      "description": "在同一区域切换多组内容，支持键盘导航（方向键切换）和 ARIA tablist 语义。",
+      "props": {
+        "defaultValue": "非受控默认选中项",
+        "value": "受控选中项",
+        "onValueChange": "切换回调",
+        "orientation": "布局方向",
+        "triggerValue": "对应的 content 标识",
+        "disabled": "禁用此标签",
+        "contentValue": "对应的 trigger 标识",
+        "forceMount": "始终挂载 DOM（用于 SSR 或动画）"
+      },
+      "example": {
+        "profile": "个人资料",
+        "password": "密码设置",
+        "billing": "账单",
+        "profileContent": "个人资料内容",
+        "passwordContent": "密码设置内容",
+        "billingContent": "账单内容"
+      }
+    },
+    "theming": {
+      "title": "主题定制",
+      "description": "PolyUI 使用 OKLCH 色彩空间的 CSS 变量存储所有设计令牌。修改一个 CSS 文件，运行时即刻生效，无需重新构建。",
+      "baseTokensHeading": "基础令牌",
+      "overrideTokensHeading": "覆盖令牌",
+      "overrideTokensDesc": "在你的 globals.css 里覆盖任意令牌，无需修改组件代码。",
+      "lightThemeHeading": "亮色主题",
+      "lightThemeNote": "在 html 元素上添加 data-theme=\"light\" 属性即可切换到亮色模式。",
+      "oklchHeading": "OKLCH 说明",
+      "oklchDesc": "PolyUI 使用 OKLCH 色彩空间，而非 HEX 或 HSL。OKLCH 的亮度（L）与人眼感知一致，同一亮度值在不同色相下看起来一样亮，适合构建可预测的设计系统。",
+      "motionTokensHeading": "动效令牌",
+      "code": {
+        "commentBackground": "背景与表面",
+        "commentForeground": "文字",
+        "commentPrimary": "主题色",
+        "commentAmber": "琥珀色",
+        "commentBorder": "边框",
+        "commentRadius": "圆角",
+        "commentBlueTheme": "换成蓝色主题",
+        "commentLargerRadius": "圆角更大",
+        "commentLLabel": "L: 0-1 (亮度)",
+        "commentCLabel": "C: 0-0.4 (饱和度)",
+        "commentHLabel": "H: 0-360 (色相角度，55 = 琥珀)",
+        "commentAlpha": "带透明度",
+        "commentUsageExample": "使用示例"
+      }
+    },
+    "toggle": {
+      "title": "切换按钮",
+      "description": "具有两种状态（激活/未激活）的切换按钮，支持 default 和 outline 两种变体，以及 sm、default、lg 三种尺寸。",
+      "props": {
+        "variant": "按钮的视觉变体。",
+        "size": "按钮尺寸。",
+        "pressed": "受控激活状态。",
+        "onPressedChange": "激活状态变化回调。",
+        "defaultPressed": "非受控初始激活状态。",
+        "disabled": "禁用切换交互。"
+      },
+      "preview": {
+        "bold": "粗体",
+        "italic": "斜体",
+        "small": "小",
+        "default": "默认",
+        "large": "大"
+      },
+      "controlled": {
+        "active": "已激活",
+        "inactive": "未激活"
+      }
+    },
+    "checkbox": {
+      "title": "Checkbox 复选框",
+      "description": "允许用户从一组选项中选择一个或多个项目。支持选中、未选中与不确定三种状态，完全遵循 WAI-ARIA Checkbox 规范。",
+      "usageNote": "最基础的复选框，通过 checked 和 onCheckedChange 实现受控模式。",
+      "withLabelTitle": "与 Label 配合",
+      "withLabelNote": "通过 id 与 htmlFor 将 label 与 checkbox 关联，点击文字即可切换状态。",
+      "indeterminateTitle": "不确定状态（Indeterminate）",
+      "indeterminateNote": "当子列表中只有部分项目被选中时，父级复选框应显示不确定状态（破折号图标）。",
+      "disabledNote": "disabled 属性同时适用于选中和未选中状态，禁用后不响应任何交互。",
+      "example": {
+        "termsLabel": "我已阅读并同意服务条款",
+        "optionA": "选项 A",
+        "optionB": "选项 B",
+        "optionC": "选项 C",
+        "selectAll": "全选",
+        "uncheckedDisabled": "未选中（禁用）",
+        "checkedDisabled": "已选中（禁用）"
+      },
+      "props": {
+        "checked": "复选框的选中状态",
+        "onCheckedChange": "选中状态变化时的回调",
+        "disabled": "是否禁用复选框",
+        "indeterminate": "不确定状态，常用于全选场景中部分选中时"
+      }
+    },
+    "docsIndex": {
+      "badge": "跨框架设计系统",
+      "title": "PolyUI 文档",
+      "sub": "一套设计令牌 + 一套 variants 配方，适配 React、Vue、Svelte、Solid 四大框架。组件外观、props 接口、无障碍行为完全对齐。",
+      "feat1Title": "三层架构",
+      "feat1Body": "令牌层 → 配方层 → 适配层。设计决策写一次，四框架同步生效。",
+      "feat2Title": "token.css 换肤",
+      "feat2Body": "改一个 CSS 文件即可覆盖全部设计令牌，运行时生效，零重建。",
+      "feat3Title": "类 shadcn CLI",
+      "feat3Body": "pnpm dlx shadcn add button，组件代码归你所有，可随时 eject。",
+      "startDesc": "安装 PolyUI 并添加你的第一个组件",
+      "goInstall": "查看安装指南 →",
+      "goInstallSub": "配置框架集成、字体、Tailwind v4",
+      "browseComponents": "浏览组件 →",
+      "browseComponentsSub": "54 个跨框架对齐的 UI 组件",
+      "quickTitle": "5 分钟上手",
+      "codeComment": "# 安装依赖"
+    },
+    "input": {
+      "title": "Input 输入框",
+      "description": "单行文本输入框，支持多种 type、禁用状态与错误状态，可与 Label 组合使用。",
+      "usageDescription": "导入 Input 组件后，通过 type 和 placeholder 控制基础行为。",
+      "basicPlaceholder": "请输入内容",
+      "labelEmail": "电子邮箱",
+      "withLabelTitle": "配合 Label 使用",
+      "withLabelDescription": "通过 id 与 htmlFor 将 Label 与 Input 关联，点击标签即可聚焦输入框。",
+      "disabledPlaceholder": "该字段已禁用",
+      "disabledDescription": "设置 disabled 属性后，输入框不响应任何交互，视觉上降低透明度。",
+      "errorPlaceholder": "请输入邮箱",
+      "errorMessage": "请输入有效的邮箱地址",
+      "errorStateTitle": "错误状态",
+      "errorStateDescription": "设置 aria-invalid=\"true\" 触发错误样式，配合 role=\"alert\" 的错误提示文字向用户反馈校验结果。",
+      "props": {
+        "value": {
+          "description": "受控模式下输入框的当前值。"
+        },
+        "onChange": {
+          "description": "输入内容变化时的回调函数。"
+        },
+        "type": {
+          "description": "输入框的类型，决定键盘类型与内容格式校验。"
+        },
+        "placeholder": {
+          "description": "输入框为空时显示的占位文本。"
+        },
+        "disabled": {
+          "description": "禁用输入框，阻止所有交互并降低视觉透明度。"
+        },
+        "ariaInvalid": {
+          "description": "标记输入框处于错误状态，触发错误样式并向屏幕阅读器传达校验失败信息。"
+        }
+      }
+    },
+    "progress": {
+      "title": "进度条",
+      "description": "线性进度指示器，用于展示任务的完成百分比。支持静态值、带标签和动态更新三种用法。",
+      "withLabel": {
+        "title": "带标签",
+        "description": "在进度条上方展示步骤名称与百分比，适用于多步骤任务的进度追踪。"
+      },
+      "differentValues": {
+        "title": "不同进度值",
+        "description": "Progress 接受 0–100 之间的 value，直观展示各阶段完成状态。"
+      },
+      "dynamic": {
+        "title": "动态更新",
+        "description": "通过定时器或异步状态驱动 value，实现实时进度动画效果。"
+      },
+      "example": {
+        "uploading": "上传中",
+        "step1": "依赖安装",
+        "step2": "代码编译",
+        "step3": "部署上线"
+      },
+      "props": {
+        "value": "当前进度值，范围 0 到 max。",
+        "max": "最大进度值，默认为 100。",
+        "className": "自定义样式类名。"
+      }
+    },
+    "select": {
+      "title": "Select 选择器",
+      "description": "下拉选择器，支持禁用单个选项与完整键盘导航，基于 Base UI Select 构建。",
+      "usage": {
+        "description": "使用 Select、SelectTrigger、SelectContent 和 SelectItem 组合构建下拉选择器。"
+      },
+      "disabledItem": {
+        "title": "禁用选项",
+        "description": "在 SelectItem 上设置 disabled 属性可禁用该选项，禁用项在列表中仍可见但不可选择。"
+      },
+      "disabledSelect": {
+        "title": "禁用选择器",
+        "description": "在 Select 根组件上设置 disabled 属性可禁用整个选择器，阻止用户打开下拉列表。"
+      },
+      "example": {
+        "placeholder": "请选择水果",
+        "apple": "苹果",
+        "banana": "香蕉",
+        "cherry": "樱桃",
+        "planPlaceholder": "选择套餐",
+        "free": "免费版",
+        "pro": "专业版",
+        "enterprise": "企业版",
+        "disabledPlaceholder": "选择选项"
+      },
+      "props": {
+        "title": "属性 — Select"
+      },
+      "prop": {
+        "value": {
+          "description": "当前选中的值（受控模式）。"
+        },
+        "onValueChange": {
+          "description": "选中值变化时的回调函数。"
+        },
+        "disabled": {
+          "description": "禁用整个选择器，阻止用户交互。"
+        },
+        "placeholder": {
+          "description": "未选中时触发器显示的占位文本。"
+        }
+      },
+      "itemProps": {
+        "title": "属性 — SelectItem"
+      },
+      "itemProp": {
+        "value": {
+          "description": "该选项的值，必填，用于标识和受控绑定。"
+        },
+        "disabled": {
+          "description": "禁用该选项，禁用后仍在列表中显示但不可选择。"
+        }
+      }
+    },
+    "switch": {
+      "title": "Switch 开关",
+      "description": "用于在两种状态之间切换的开关控件，支持受控模式，完全符合 WAI-ARIA Switch 规范。",
+      "usage": {
+        "description": "通过 checked 和 onCheckedChange 实现受控模式。"
+      },
+      "withLabel": {
+        "title": "与 Label 配合",
+        "description": "通过 id 与 htmlFor 将 label 与开关关联，点击文字即可切换状态。"
+      },
+      "label": {
+        "on": "已开启",
+        "off": "已关闭"
+      },
+      "disabled": {
+        "description": "disabled 属性同时适用于开启和关闭状态，禁用后不响应任何交互。",
+        "labelOn": "已开启（禁用）",
+        "labelOff": "已关闭（禁用）"
+      },
+      "props": {
+        "checked": "开关的选中状态",
+        "onCheckedChange": "状态变化时的回调",
+        "disabled": "是否禁用开关"
+      }
+    },
+    "textarea": {
+      "title": "文本域",
+      "description": "多行文本输入框，支持受控模式、禁用状态与自定义行数。",
+      "basic": {
+        "description": "使用 Textarea 组件渲染一个多行文本输入框，通过 placeholder 设置占位文本。",
+        "placeholder": "请输入内容..."
+      },
+      "controlled": {
+        "title": "受控模式",
+        "description": "通过 value 和 onChange 完全控制输入内容，可配合字符计数等功能使用。",
+        "placeholder": "最多输入 200 个字符"
+      },
+      "disabled": {
+        "description": "设置 disabled 属性禁用文本域，阻止用户输入并降低视觉透明度。",
+        "placeholder": "该输入框已禁用"
+      },
+      "rows": {
+        "title": "自定义行数",
+        "description": "通过 rows 属性控制文本域的初始可见行数，默认值为 5。",
+        "rows2": "2 行高度",
+        "rows5": "5 行高度（默认）",
+        "rows10": "10 行高度"
+      },
+      "props": {
+        "value": "受控模式下的文本内容。",
+        "onChange": "文本内容变化时的回调函数。",
+        "placeholder": "输入框的占位文本，内容为空时显示。",
+        "disabled": "禁用文本域，阻止交互并降低视觉透明度。",
+        "rows": "文本域的初始可见行数，默认为 5。"
+      }
+    },
+    "tooltip": {
+      "title": "Tooltip 提示",
+      "description": "鼠标悬停时展示额外说明文字的气泡提示，支持上下左右四个方向和自定义延迟。",
+      "usageDescription": "使用 Tooltip、TooltipTrigger 和 TooltipContent 组合构建提示气泡，需在应用根部包裹 TooltipProvider。",
+      "basicHoverButton": "悬停我",
+      "basicTooltipText": "这是一条提示",
+      "sidesTitle": "弹出方向",
+      "sidesDescription": "通过 TooltipContent 的 side 属性控制提示气泡的弹出方向，支持 top、right、bottom、left。",
+      "sidesFrom": "来自",
+      "delayTitle": "延迟时间",
+      "delayDescription": "通过 delayDuration 属性控制鼠标悬停后显示提示的延迟毫秒数，设为 0 可立即显示。",
+      "delayInstant": "即时显示",
+      "delay500ms": "500ms 延迟",
+      "delay1s": "1s 延迟",
+      "providerNote": "import { TooltipProvider } from \"@polyui/react\";\n\n// 在应用根部包裹 TooltipProvider\n<TooltipProvider>\n  <App />\n</TooltipProvider>",
+      "providerWarningTitle": "需要 TooltipProvider",
+      "providerWarningBody": "Tooltip 组件依赖 TooltipProvider 提供的上下文。请在应用根部（如 layout.tsx 或 App.tsx）包裹一次即可，无需为每个 Tooltip 单独添加。",
+      "tooltipPropsTitle": "Props — Tooltip",
+      "contentPropsTitle": "Props — TooltipContent",
+      "providerPropsTitle": "Props — TooltipProvider",
+      "propDelayDurationDesc": "鼠标悬停后显示提示的延迟毫秒数。",
+      "propSideDesc": "提示气泡相对于触发元素的弹出方向。",
+      "propSideOffsetDesc": "提示气泡与触发元素之间的间距（px）。",
+      "propSkipDelayDesc": "用户在提示之间快速移动时，跳过延迟的最大时间窗口（ms）。",
+      "propProviderDelayDesc": "全局默认的悬停延迟毫秒数，可被单个 Tooltip 的 delayDuration 覆盖。"
+    }
+  },
+  "ui": {
+    "componentPreview": {
+      "heading": "组件预览",
+      "description": "基础 React 组件集中预览，用于检查 token、variants、交互原语和文档样式是否一致。"
+    }
+  },
+  "langSwitcher": {
+    "switchLabel": "English",
+    "short": "中",
+    "full": "中文"
+  },
+  "demos": {
+    "avatars": {
+      "sectionSizes": "尺寸",
+      "sectionShapeStyle": "形状与样式",
+      "sectionStatus": "状态",
+      "sectionActionsBadges": "操作与徽章",
+      "sectionGroups": "分组"
+    },
+    "checkbox": {
+      "checked": "已选中",
+      "unchecked": "未选中"
+    },
+    "sonners": {
+      "msg": {
+        "actionCompleted": "操作已成功完成！",
+        "errorProcessing": "哎呀，处理您的请求时出错了。",
+        "warningCheck": "警告：请检查输入的数据。",
+        "infoNote": "这是供您参考的信息，请注意。",
+        "eventCreated": "活动已创建",
+        "eventDescription": "2025年8月15日，星期五，上午9:00",
+        "orderPlaced": "您的订单已成功下单，包裹正在配送中。",
+        "undo": "撤销",
+        "loading": "加载中...",
+        "promiseSuccess": "Toast 已成功添加！",
+        "promiseError": "哎呀，添加 Toast 时出错了。"
+      },
+      "btn": {
+        "default": "默认",
+        "success": "成功",
+        "error": "错误",
+        "warning": "警告",
+        "info": "信息",
+        "withDescription": "带描述",
+        "withIcon": "带图标",
+        "closable": "可关闭",
+        "withAction": "带操作",
+        "promise": "Promise",
+        "softInfo": "柔和信息",
+        "softSuccess": "柔和成功",
+        "softWarning": "柔和警告",
+        "softDestructive": "柔和危险",
+        "outlineInfo": "描边信息",
+        "outlineSuccess": "描边成功",
+        "outlineWarning": "描边警告",
+        "outlineDestructive": "描边危险",
+        "solidInfo": "实色信息",
+        "solidSuccess": "实色成功",
+        "solidWarning": "实色警告",
+        "solidDestructive": "实色危险"
+      },
+      "section": {
+        "basicTypes": "基础类型",
+        "withDescription": "带描述",
+        "withIcon": "带图标",
+        "closable": "可关闭",
+        "withAction": "带操作",
+        "promise": "Promise",
+        "positions": "位置",
+        "soft": "柔和",
+        "outline": "描边",
+        "solid": "实色"
+      }
+    },
+    "tooltip": {
+      "trigger": "悬停查看提示",
+      "content": "这是一个提示文字"
+    },
+    "alerts": {
+      "sectionBasic": "基础",
+      "sectionOutlineColored": "描边彩色",
+      "sectionSoft": "柔和",
+      "sectionSolid": "实心",
+      "sectionSpecial": "特殊",
+      "newMessage": "新消息！",
+      "unreadMessages": "12 条未读消息，点击查看。",
+      "saraReplied": "Sara 回复了您上传的图片。",
+      "avatarHr": "HR",
+      "btnOpen": "打开",
+      "btnLink": "链接",
+      "creatingAccount": "正在创建您的账户",
+      "fillDetails": "填写您的信息以开始使用。",
+      "verifyEmail": "验证您的邮箱以激活账户",
+      "confirmationSent": "我们已向您的收件箱发送了确认链接，请查收邮件以完成注册。",
+      "accountCreated": "账户创建成功",
+      "allSet": "一切就绪！您现在可以登录并开始探索您的仪表盘。",
+      "passwordWeak": "您的密码强度不足",
+      "passwordTip": "建议混合使用大写字母、数字和符号以提高安全性。",
+      "somethingWrong": "出错了！",
+      "paymentFailed": "无法处理您的付款。",
+      "fileTypeTitle": "文件应为 PDF、DOCX、JPG 或 PNG。",
+      "fileTypeDesc": "如果文件类型不在此列表中，我们将无法获取您的文件。",
+      "fileTypesAllowed": "仅允许特定文件类型",
+      "fileTypesDesc": "您可以上传最大 20MB 的 PDF、DOCX、JPG 或 PNG 文件。",
+      "fileUploaded": "文件上传成功",
+      "fileUploadedDesc": "您的文档已保存，现在可以在文件中查看。",
+      "fileTooLarge": "此文件可能过大",
+      "fileTooLargeDesc": "上传大文件可能需要更长时间或失败，建议先进行压缩。",
+      "uploadFailed": "上传失败",
+      "uploadFailedDesc": "出了点问题，请重试或使用其他文件格式。",
+      "editingProfile": "正在编辑您的个人资料",
+      "editingProfileDesc": "点击\"更新\"之前，更改不会被保存。",
+      "profileUpdated": "个人资料已更新",
+      "profileUpdatedDesc": "您的更改已成功保存。",
+      "detailsMissing": "部分信息缺失",
+      "detailsMissingDesc": "完善您的个人资料以获得最佳体验。",
+      "profileVisible": "您的个人资料已公开",
+      "profileVisibleDesc": "任何人都可以查看您的基本信息。",
+      "couldntSave": "无法保存更改",
+      "couldntSaveDesc": "请重试或刷新页面。",
+      "fileVirus": "此文件包含病毒！",
+      "newUpdate": "有新版本可用",
+      "newUpdateDesc": "包含新的仪表盘视图，页面和导出现在加载更快。",
+      "btnSkipUpdate": "跳过此更新",
+      "btnInstallNow": "立即安装",
+      "uploadingFile": "正在上传 'Img-234.png'",
+      "uploadingFileDesc": "请稍候，我们正在上传您的图片。",
+      "requestApproved": "您加入团队的申请已通过。",
+      "requestDenied": "您加入团队的申请被拒绝。",
+      "systemNotification": "系统通知",
+      "systemNotificationDesc": "您有 3 条未读消息，点击查看详情。"
+    },
+    "calendar": {
+      "selected": "已选择："
+    },
+    "carousel": {
+      "slide1": "第一张",
+      "slide2": "第二张",
+      "slide3": "第三张",
+      "slide4": "第四张",
+      "slide5": "第五张"
+    },
+    "collapsible": {
+      "title": "已安装的依赖",
+      "collapse": "收起",
+      "expand": "展开"
+    },
+    "combobox": {
+      "placeholder": "选择框架...",
+      "empty": "未找到匹配项。"
+    },
+    "command": {
+      "placeholder": "搜索命令...",
+      "empty": "未找到相关命令。",
+      "groupSuggestions": "建议",
+      "itemCalendar": "日历",
+      "itemEmoji": "表情符号搜索",
+      "itemCalculator": "计算器",
+      "groupSettings": "设置",
+      "itemProfile": "个人资料",
+      "itemBilling": "账单",
+      "itemSettings": "设置"
+    },
+    "dialog": {
+      "trigger": "打开对话框",
+      "title": "确认操作",
+      "description": "此操作不可撤销，请确认是否继续。",
+      "cancel": "取消",
+      "confirm": "确认"
+    },
+    "hovercard": {
+      "description": "面向现代 Web 的多框架 UI 组件库，支持 React、Vue、Svelte 和 Solid。",
+      "joined": "加入于 2024 年 1 月"
+    },
+    "select": {
+      "placeholder": "选择框架"
+    },
+    "sheet": {
+      "title": "侧边抽屉",
+      "description": "从 {side} 侧滑入的抽屉面板，可放置表单或导航内容。",
+      "body": "在这里放置你的内容。",
+      "close": "关闭"
+    },
+    "slider": {
+      "default_value": "默认值 40",
+      "range_value": "范围选择 [20, 70]",
+      "disabled": "禁用状态"
+    },
+    "sonner": {
+      "defaultMsg": "这是一条普通通知",
+      "defaultBtn": "默认",
+      "successMsg": "操作成功完成！",
+      "successBtn": "成功",
+      "errorMsg": "操作失败，请重试。",
+      "errorBtn": "错误",
+      "warningMsg": "请注意，此操作不可撤销。",
+      "warningBtn": "警告",
+      "infoMsg": "系统将于今晚维护。",
+      "infoBtn": "信息",
+      "promiseLoading": "加载中...",
+      "promiseSuccess": "加载成功！",
+      "promiseError": "加载失败"
+    },
+    "switch": {
+      "enabled": "已开启",
+      "disabled": "已关闭"
+    },
+    "switchs": {
+      "notificationsOn": "通知已开启",
+      "notificationsOff": "通知已关闭",
+      "marketingEmails": "营销邮件",
+      "twoFactor": "双因素认证",
+      "pushNotifications": "推送通知",
+      "pushNotificationsDesc": "在您的设备上接收推送通知。",
+      "weeklyDigest": "每周摘要",
+      "weeklyDigestDesc": "每周一获取活动摘要。",
+      "darkMode": "深色模式",
+      "darkModeDesc": "在整个界面中使用深色主题。",
+      "smallSwitch": "小型开关",
+      "offDisabled": "关闭（已禁用）",
+      "onDisabled": "开启（已禁用）",
+      "yes": "是",
+      "no": "否",
+      "toggleSwitch": "切换开关",
+      "toggleSwitchLabel": "切换开关标签",
+      "toggleDarkLight": "在深色和浅色模式之间切换",
+      "backup": "备份",
+      "backupDesc": "备份项目中的每个文件。",
+      "googleCloudBackup": "Google Cloud 备份",
+      "googleCloudBackupDesc": "备份每张图片、视频和 PDF。",
+      "connectGitHub": "连接 GitHub",
+      "connectGitHubDesc": "直接从 GitHub 访问您的项目。",
+      "webDevelopment": "网页开发",
+      "dataAnalysis": "数据分析",
+      "graphicDesign": "平面设计",
+      "preferredField": "切换到您偏好的领域：",
+      "googleIcon": "Google 图标",
+      "githubIcon": "GitHub 图标",
+      "ariaDefaultOutline": "默认轮廓开关",
+      "ariaDestructive": "危险开关",
+      "ariaSuccessOutline": "成功轮廓开关",
+      "ariaInfoOutline": "信息轮廓开关",
+      "ariaWarningOutline": "警告轮廓开关",
+      "ariaGradient": "渐变开关",
+      "ariaIconIndicators": "带图标指示器的开关",
+      "ariaPermanentIndicators": "带永久图标指示器的开关",
+      "ariaSquarePermanent": "带永久文字指示器的方形开关",
+      "sectionDefault": "默认",
+      "sectionWithLabel": "带标签",
+      "sectionWithDescription": "带描述",
+      "sectionSmallSize": "小尺寸",
+      "sectionDisabled": "已禁用",
+      "sectionOutlineColors": "轮廓 / 颜色",
+      "sectionGradient": "渐变",
+      "sectionToggleLabel": "切换标签",
+      "sectionDualToggleLabel": "双切换标签",
+      "sectionIconLabel": "图标标签",
+      "sectionDualIconLabel": "双图标标签",
+      "sectionIconIndicator": "图标指示器",
+      "sectionPermanentIndicator": "永久指示器",
+      "sectionSquarePermanentIndicator": "方形永久指示器",
+      "sectionCardWithIcon": "带图标的卡片",
+      "sectionCardWithGoogle": "带 Google 的卡片",
+      "sectionCardWithGitHub": "带 GitHub 的卡片",
+      "sectionListGroup": "列表组"
+    },
+    "tabss": {
+      "sectionDefault": "默认",
+      "sectionWithIcons": "带图标",
+      "sectionWithBadge": "带徽章",
+      "sectionSolidPills": "实色胶囊",
+      "sectionOutlinedPills": "描边胶囊",
+      "sectionUnderline": "下划线",
+      "sectionSharp": "直角",
+      "sectionLifted": "悬浮",
+      "sectionCustom": "自定义",
+      "sectionCustomUnderline": "自定义下划线",
+      "sectionVertical": "垂直",
+      "sectionVerticalUnderline": "垂直下划线",
+      "sectionVerticalSoft": "垂直柔和",
+      "sectionVerticalSolid": "垂直实色",
+      "sectionVerticalWithIcons": "垂直带图标",
+      "sectionVerticalWithBadge": "垂直带徽章"
+    },
+    "textareas": {
+      "sectionBasic": "基础",
+      "sectionWithLabel": "带标签",
+      "sectionInvalid": "错误状态",
+      "sectionPlaceholder": "占位文本",
+      "sectionDisabled": "禁用状态",
+      "sectionReadOnly": "只读",
+      "sectionWithButton": "带按钮",
+      "sectionAutoGrow": "自动增高",
+      "sectionFilled": "填充样式",
+      "sectionSizes": "尺寸",
+      "sectionStartIcon": "前置图标",
+      "sectionEndIcon": "后置图标",
+      "sectionOverlappingLabel": "悬浮标签（外）",
+      "sectionFloatingLabel": "浮动标签",
+      "sectionInsetLabel": "内嵌标签",
+      "sectionNoResize": "禁止缩放",
+      "sectionCharCount": "字符计数",
+      "labelWithLabel": "带标签的文本域",
+      "labelInvalid": "错误状态文本域",
+      "labelPlaceholder": "带占位文本的文本域",
+      "labelDisabled": "禁用文本域",
+      "labelReadOnly": "只读文本域",
+      "labelWithButton": "带按钮的文本域",
+      "labelAutoGrow": "自动增高文本域",
+      "labelFilled": "填充样式文本域",
+      "labelStartIcon": "带前置图标的文本域",
+      "labelEndIcon": "带后置图标的文本域",
+      "labelOverlapping": "带悬浮标签的文本域",
+      "labelFloating": "带浮动标签的文本域",
+      "labelInset": "带内嵌标签的文本域",
+      "labelNoResize": "禁止缩放的文本域",
+      "labelCharCount": "带字符剩余提示的文本域",
+      "placeholderMessage": "请在此输入消息。",
+      "placeholderFeedback": "请在此输入反馈",
+      "placeholderEnterMessage": "请输入消息...",
+      "placeholderAddress": "地址",
+      "placeholderSmall": "小型文本域",
+      "placeholderMedium": "默认（中等）文本域",
+      "placeholderLarge": "大型文本域",
+      "errorFeedbackUseful": "您的反馈对我们很有帮助。",
+      "helperCharsLeft": "个字符剩余"
+    },
+    "tooltips": {
+      "triggerDefault": "默认",
+      "triggerError": "错误",
+      "triggerIcon": "图标",
+      "triggerContent": "内容",
+      "triggerRounded": "圆角",
+      "triggerAvatar": "头像",
+      "triggerBadge": "徽章",
+      "contentDefault": "这是一个简单的提示",
+      "contentError": "这是一个错误提示",
+      "contentIcon": "此提示带有图标",
+      "contentRichTitle": "无障碍优先",
+      "contentRichBody": "提示应补充界面内容，而非隐藏关键信息。确保所有重要内容无需触发提示即可见。",
+      "contentOnSide": "提示在 {side}",
+      "contentRounded": "此提示是圆角的",
+      "avatarAlt": "Hallie Richards",
+      "avatarName": "Hallie Richards",
+      "contentBadgeText": "团队计划：每用户每月 $99。",
+      "contentBadgeLabel": "热门",
+      "sectionDefault": "默认",
+      "sectionError": "错误",
+      "sectionWithIcon": "带图标",
+      "sectionRichContent": "富内容",
+      "sectionDirections": "方向",
+      "sectionRounded": "圆角",
+      "sectionWithAvatar": "带头像",
+      "sectionWithBadge": "带徽章"
+    },
+    "tables": {
+      "sectionDefault": "默认",
+      "sectionBordered": "带边框",
+      "sectionRounded": "圆角边框",
+      "sectionVerticalLines": "竖线",
+      "sectionNoBorder": "无边框",
+      "sectionStripedRows": "斑马纹行",
+      "sectionStripedColumns": "斑马纹列",
+      "sectionHighlightedRow": "高亮行",
+      "sectionWithAvatar": "带头像",
+      "sectionSelectableRows": "可选行",
+      "sectionStickyColumn": "固定列",
+      "sectionVertical": "纵向表格",
+      "sectionProductWithActions": "产品表格与操作",
+      "captionDefault": "默认表格。",
+      "captionBordered": "带外边框表格。",
+      "captionRounded": "圆角边框表格",
+      "captionVerticalLines": "带竖线的表格。",
+      "captionNoBorder": "无边框表格。",
+      "captionStripedRows": "斑马纹行表格。",
+      "captionStripedColumns": "斑马纹列表格。",
+      "captionHighlightedRow": "高亮行表格。",
+      "captionWithAvatar": "带头像的表格",
+      "captionSelectableRows": "带行选择的表格",
+      "captionStickyColumn": "固定列表格",
+      "captionVertical": "纵向表格",
+      "captionProductWithActions": "产品表格"
+    },
+    "dropdownmenus": {
+      "sectionBasicWithSubmenu": "基础（含子菜单）",
+      "sectionUserSwitcher": "用户切换器",
+      "sectionEditMenu": "编辑菜单（图标 + 描述）",
+      "sectionUserAccountMenu": "用户账户菜单",
+      "sectionUserProfileLabel": "用户资料标签",
+      "sectionWithDestructive": "含危险操作项",
+      "sectionWithShortcuts": "含键盘快捷键",
+      "sectionTaskPriority": "任务优先级",
+      "sectionWithIcons": "含图标",
+      "sectionCheckboxItems": "复选框菜单项",
+      "sectionRadioGroup": "单选组",
+      "sectionChatList": "聊天列表（头像 + 徽章）",
+      "sectionContactList": "联系人列表（头像 + 操作）",
+      "sectionMeetingSchedule": "会议日程",
+      "sectionSlideLeft": "向左滑入动画",
+      "sectionSlideUp": "向上滑入动画",
+      "labelPrivacy": "隐私"
+    },
+    "selects": {
+      "sectionNativeDefault": "原生下拉框默认",
+      "sectionNativeWithPlaceholder": "原生下拉框带占位符",
+      "sectionNativeWithIcon": "原生下拉框带图标",
+      "sectionNativeWithHelperText": "原生下拉框带辅助文字",
+      "sectionNativeWithError": "原生下拉框错误状态",
+      "sectionNativeRequired": "原生下拉框必填",
+      "sectionNativeWithOptionGroups": "原生下拉框带选项组",
+      "sectionNativeOverlappingLabel": "原生下拉框悬浮标签",
+      "sectionNativeInsetLabel": "原生下拉框内嵌标签",
+      "sectionDefault": "默认",
+      "sectionWithPlaceholder": "带占位符",
+      "sectionWithIcon": "带图标",
+      "sectionWithHelperText": "带辅助文字",
+      "sectionWithError": "错误状态",
+      "sectionSizes": "尺寸",
+      "sectionColoredBorder": "彩色边框",
+      "sectionBackgroundColor": "背景颜色",
+      "sectionGhost": "幽灵样式",
+      "sectionDisabled": "禁用",
+      "sectionDisabledOptions": "禁用选项",
+      "sectionRequired": "必填",
+      "sectionWithOptionGroups": "带选项组",
+      "sectionWithSeparator": "带分隔线",
+      "sectionOverlappingLabel": "悬浮标签",
+      "sectionInsetLabel": "内嵌标签",
+      "sectionTimezone": "时区",
+      "sectionOptionsWithIcon": "选项带图标",
+      "sectionWithLeadingText": "带前置文字",
+      "sectionStatus": "状态",
+      "sectionWithFlags": "带国旗",
+      "sectionWithAvatars": "带头像",
+      "sectionNativeMultiple": "原生多选",
+      "sectionSlideIn": "滑入动画",
+      "sectionZoomIn": "缩放动画",
+      "labelNativeDefault": "原生下拉框默认",
+      "labelNativeWithPlaceholder": "原生下拉框带占位符",
+      "labelNativeWithIcon": "原生下拉框带图标",
+      "labelNativeWithHelperText": "原生下拉框带辅助文字",
+      "labelNativeWithError": "原生下拉框错误状态",
+      "labelNativeRequired": "原生下拉框必填",
+      "labelNativeWithOptionGroups": "原生下拉框带选项组",
+      "labelNativeOverlapping": "原生下拉框悬浮标签",
+      "labelNativeInset": "原生下拉框内嵌标签",
+      "labelDefault": "默认下拉框",
+      "labelWithPlaceholder": "带占位符的下拉框",
+      "labelWithIcon": "带图标的下拉框",
+      "labelWithHelperText": "带辅助文字的下拉框",
+      "labelWithError": "错误状态下拉框",
+      "labelColoredBorder": "彩色边框与光晕下拉框",
+      "labelBackgroundColor": "背景颜色下拉框",
+      "labelGhost": "幽灵下拉框",
+      "labelDisabled": "禁用下拉框",
+      "labelDisabledOptions": "禁用选项下拉框",
+      "labelRequired": "必填下拉框",
+      "labelWithOptionGroups": "带选项组的下拉框",
+      "labelWithSeparator": "带分隔线的下拉框",
+      "labelOverlapping": "悬浮标签下拉框",
+      "labelInset": "内嵌标签下拉框",
+      "labelTimezone": "时区下拉框",
+      "labelOptionsWithIcon": "选项带图标的下拉框",
+      "labelWithLeadingText": "带前置文字的下拉框",
+      "labelStatus": "状态下拉框",
+      "labelWithFlags": "带国旗的选项",
+      "labelWithAvatars": "带头像的选项",
+      "labelNativeMultiple": "原生多选下拉框",
+      "labelSlideIn": "下拉菜单从底部滑入",
+      "labelZoomIn": "下拉菜单缩放动画",
+      "labelImpersonateUser": "模拟用户",
+      "placeholderSelectGender": "请选择性别",
+      "placeholderPickMovie": "选择您喜爱的电影",
+      "placeholderSelectFruit": "选择水果",
+      "placeholderSelectTime": "选择时间",
+      "placeholderSelectFramework": "选择框架",
+      "placeholderSelectCity": "选择城市",
+      "placeholderSelectPayment": "选择支付方式",
+      "placeholderSelectTimezone": "选择时区",
+      "placeholderSelectMusicGenre": "选择音乐流派",
+      "placeholderSelectMovie": "选择电影",
+      "placeholderSelectStatus": "选择状态",
+      "placeholderSelectLanguage": "选择语言",
+      "placeholderSmallSelect": "小型下拉框",
+      "placeholderDefaultSelect": "默认下拉框",
+      "placeholderLargeSelect": "大型下拉框",
+      "helperTextCity": "请问您目前在哪个城市？",
+      "errorInvalidOption": "所选选项无效",
+      "leadingTextFavoriteMovie": "最喜爱的电影："
+    },
+    "radiogroups": {
+      "sectionDefault": "默认",
+      "sectionHorizontal": "水平排列",
+      "sectionColors": "颜色",
+      "sectionSizes": "尺寸",
+      "sectionDashed": "虚线边框",
+      "sectionSolid": "实色",
+      "sectionWithDescription": "带描述",
+      "sectionChipSizeSelector": "芯片 / 尺寸选择器",
+      "sectionListGroup": "列表组",
+      "sectionSplitListGroup": "分割列表组",
+      "sectionCardRadio": "卡片单选",
+      "sectionCardRadioWithBorder": "带边框的卡片单选",
+      "sectionCardVertical": "垂直卡片",
+      "labelHigherSecondary": "高中",
+      "labelGraduation": "本科",
+      "labelPostGraduation": "研究生",
+      "labelBeginner": "初级",
+      "labelIntermediate": "中级",
+      "labelAdvanced": "高级",
+      "labelDestructive": "危险",
+      "labelSuccess": "成功",
+      "labelInfo": "信息",
+      "labelSizeDefault": "默认",
+      "labelSizeMedium": "中等",
+      "labelSizeLarge": "大",
+      "labelStandardShipping": "标准配送",
+      "labelExpressDelivery": "快速配送",
+      "labelOvernightShipping": "隔夜配送",
+      "labelLightTheme": "浅色主题",
+      "labelDarkTheme": "深色主题",
+      "labelSystemDefault": "跟随系统",
+      "labelBasicPlan": "基础方案",
+      "descBasicPlan": "适合刚入门的个人用户",
+      "labelProPlan": "专业方案",
+      "descProPlan": "面向高级用户和小型团队的进阶功能",
+      "labelEnterprisePlan": "企业方案",
+      "descEnterprisePlan": "为大型组织提供定制化解决方案",
+      "legendSelectShoeSize": "选择鞋码：",
+      "badgeBestSeller": "最畅销",
+      "descCardBasic": "获得 1 个项目，支持 1 名团队成员。",
+      "descCardPremium": "获得 5 个项目，支持 5 名团队成员。"
+    },
+    "sectionTitles": {
+      "3d-hover": "3D 悬停",
+      "about-card": "关于卡片",
+      "actions": "操作",
+      "actionsBadges": "操作与徽章",
+      "active-highlight": "高亮激活",
+      "alignment": "对齐",
+      "animated": "动画效果",
+      "animated-todo": "待办动画",
+      "animations": "动画",
+      "as-child": "As Child",
+      "auto-grow": "自动增高",
+      "background-color": "背景颜色",
+      "badge": "徽章",
+      "badge-style": "徽章样式",
+      "basic": "基础",
+      "basic-usage": "基础用法",
+      "bordered": "带边框",
+      "both-addons": "双侧附加",
+      "bottom-image": "底部图片",
+      "box": "盒子样式",
+      "card": "卡片",
+      "card-radio": "卡片单选",
+      "card-radio-with-border": "带边框卡片单选",
+      "card-vertical": "垂直卡片",
+      "character-count": "字符计数",
+      "character-limit": "字符限制",
+      "characters-left": "剩余字符",
+      "chat-list": "聊天列表",
+      "checkboxes": "复选框",
+      "checkout": "结账",
+      "chip": "芯片",
+      "clear": "清除",
+      "closable": "可关闭",
+      "color": "颜色选择器",
+      "colored-border": "彩色边框",
+      "colors": "颜色",
+      "confetti": "彩纸效果",
+      "contact-list": "联系人列表",
+      "country-flag": "国家旗帜",
+      "custom": "自定义",
+      "custom-check-icon": "自定义选中图标",
+      "custom-colors": "自定义颜色",
+      "custom-icons": "自定义图标",
+      "custom-underline": "自定义下划线",
+      "custom-width": "自定义宽度",
+      "dashed": "虚线",
+      "date": "日期",
+      "default": "默认",
+      "delete-confirm": "删除确认",
+      "description": "带描述",
+      "destructive": "危险操作",
+      "dialog": "对话框",
+      "different-values": "不同值",
+      "directions": "方向",
+      "disabled": "禁用",
+      "disabled-options": "禁用选项",
+      "dismissible-action": "可关闭操作",
+      "dot-separator": "点分隔符",
+      "download": "下载",
+      "download-progress": "下载进度",
+      "dropdown-merge": "合并下拉",
+      "edit-menu": "编辑菜单",
+      "ellipsis-tooltip": "省略提示",
+      "end-button-joined": "末端连接按钮",
+      "end-icon": "末端图标",
+      "end-inline-button": "末端内联按钮",
+      "end-select": "末端下拉",
+      "end-text-addon": "末端文字附加",
+      "error": "错误状态",
+      "faq": "常见问题",
+      "feedback": "反馈",
+      "file": "文件",
+      "file-tree": "文件树",
+      "filled": "填充样式",
+      "filled-header": "填充头部",
+      "filled-icons": "填充图标",
+      "filter": "筛选",
+      "flip": "翻转控制",
+      "floating-label": "浮动标签",
+      "form": "表单",
+      "ghost": "幽灵样式",
+      "ghost-nav": "幽灵导航",
+      "gradient": "渐变",
+      "group": "分组",
+      "grouped": "分组",
+      "groups": "分组",
+      "helper-text": "辅助文字",
+      "highlighted-row": "高亮行",
+      "hint-text": "提示文字",
+      "horizontal": "水平",
+      "horizontal-group": "水平分组",
+      "hover": "悬停效果",
+      "icon-arrows": "图标箭头",
+      "icon-button": "图标按钮",
+      "icon-items": "图标选项",
+      "icon-only": "纯图标",
+      "icon-subtitle": "图标副标题",
+      "icons": "带图标",
+      "indeterminate": "半选状态",
+      "inset-label": "内嵌标签",
+      "invalid": "错误状态",
+      "invite-members": "邀请成员",
+      "lifted": "悬浮",
+      "like": "点赞",
+      "list-group": "列表组",
+      "loading": "加载中",
+      "login": "登录",
+      "mail-actions": "邮件操作",
+      "meeting-notes": "会议记录",
+      "meeting-schedule": "会议日程",
+      "mini": "迷你",
+      "multilevel": "多层级",
+      "multilevel-plus": "多层级 Plus",
+      "multiple": "多选",
+      "multiple-count": "多选计数",
+      "multiple-expandable": "可展开多选",
+      "native-default": "原生默认",
+      "native-inset-label": "原生内嵌标签",
+      "native-multiple": "原生多选",
+      "native-overlapping-label": "原生悬浮标签",
+      "native-required": "原生必填",
+      "native-with-error": "原生错误状态",
+      "native-with-helper-text": "原生辅助文字",
+      "native-with-icon": "原生带图标",
+      "native-with-option-groups": "原生选项组",
+      "native-with-placeholder": "原生占位符",
+      "navigation-menu": "导航菜单",
+      "nested-menu": "嵌套菜单",
+      "no-border": "无边框",
+      "no-close-button": "无关闭按钮",
+      "no-resize": "禁止缩放",
+      "notifications": "通知",
+      "number": "数字步进",
+      "numberless": "无编号",
+      "numberless-text": "无编号文字",
+      "options-with-icon": "选项带图标",
+      "orientation": "方向",
+      "outline": "描边",
+      "outline-colored": "描边彩色",
+      "outline-container": "描边容器",
+      "outline-separated": "描边分隔",
+      "outlined-pills": "描边胶囊",
+      "overlapping-label": "悬浮标签",
+      "overlay": "遮罩",
+      "page-select": "页码选择",
+      "password": "密码",
+      "password-strength": "密码强度",
+      "password-strength-v2": "密码强度 v2",
+      "placeholder": "占位符",
+      "plus-icon": "Plus 图标",
+      "positioning": "定位",
+      "positions": "位置",
+      "prev-next": "上一页/下一页",
+      "preview": "预览链接",
+      "primary-active": "主色激活",
+      "priority": "优先级",
+      "product": "产品卡片",
+      "product-with-actions": "产品表格与操作",
+      "profile": "个人资料",
+      "profiles": "资料列表",
+      "promise": "Promise",
+      "radio": "单选",
+      "range": "范围选择",
+      "read-only": "只读",
+      "real-world": "实战场景",
+      "required": "必填",
+      "reveal": "悬停显示",
+      "rich-content": "富内容",
+      "rounded": "圆角",
+      "search": "搜索",
+      "search-loader": "搜索加载",
+      "search-users": "搜索用户",
+      "search-with-mic": "带麦克风搜索",
+      "secondary-active": "次色激活",
+      "selectable-rows": "可选行",
+      "semantic": "语义颜色",
+      "shape": "形状",
+      "shapeStyle": "形状样式",
+      "shapes": "形状",
+      "sharp": "直角",
+      "shine": "光泽效果",
+      "show-more": "显示更多",
+      "side": "侧边",
+      "sizes": "尺寸",
+      "slash-separator": "斜线分隔符",
+      "slide-bottom": "底部滑入",
+      "slide-in": "滑入",
+      "slide-left": "向左滑入",
+      "slide-up": "向上滑入",
+      "social": "社交登录",
+      "soft": "柔和",
+      "soft-outline": "柔和描边",
+      "solid": "实色",
+      "solid-pills": "实色胶囊",
+      "special": "特殊效果",
+      "split": "拆分",
+      "split-list-group": "拆分列表组",
+      "spotlight": "聚光灯",
+      "start-icon": "前置图标",
+      "start-select": "前端下拉",
+      "start-text-addon": "前置文字附加",
+      "status": "状态",
+      "sticky-column": "固定列",
+      "striped-columns": "斑马纹列",
+      "striped-rows": "斑马纹行",
+      "table": "表格",
+      "tabs": "标签页",
+      "tabs-outline": "描边标签页",
+      "testimonial": "用户评价",
+      "time": "时间",
+      "timezone": "时区",
+      "todo": "待办事项",
+      "toolbar": "工具栏",
+      "tooltip": "提示",
+      "top-image": "顶部图片",
+      "tree": "树形",
+      "tweet": "推文卡片",
+      "underline": "下划线",
+      "underline-active": "下划线激活",
+      "usage": "基础用法",
+      "user-menu": "用户菜单",
+      "user-profile": "用户资料",
+      "user-switcher": "用户切换",
+      "users": "用户",
+      "variants": "变体",
+      "vertical": "垂直",
+      "vertical-group": "垂直分组",
+      "vertical-lines": "竖线",
+      "vertical-soft": "垂直柔和",
+      "vertical-solid": "垂直实色",
+      "vertical-underline": "垂直下划线",
+      "vertical-with-badge": "垂直带徽章",
+      "vertical-with-icons": "垂直带图标",
+      "with-action": "带操作",
+      "with-add-button": "带添加按钮",
+      "with-avatar": "带头像",
+      "with-avatars": "带头像",
+      "with-badge": "带徽章",
+      "with-button": "带按钮",
+      "with-description": "带描述",
+      "with-destructive": "含危险操作",
+      "with-dropdown": "带下拉",
+      "with-ellipsis": "带省略",
+      "with-error": "错误状态",
+      "with-flags": "带国旗",
+      "with-form": "带表单",
+      "with-helper-text": "带辅助文字",
+      "with-icon": "带图标",
+      "with-icons": "带图标",
+      "with-label": "带标签",
+      "with-leading-text": "带前置文字",
+      "with-media": "带媒体",
+      "with-option-groups": "带选项组",
+      "with-placeholder": "带占位符",
+      "with-separator": "带分隔线",
+      "with-shortcuts": "带快捷键",
+      "with-tabs": "带标签页",
+      "withMedia": "带媒体",
+      "zoom": "缩放",
+      "zoom-in": "缩放动画"
+    }
+  },
+  "propsTable": {
+    "prop": "属性",
+    "type": "类型",
+    "default": "默认值",
+    "description": "说明"
+  }
+}

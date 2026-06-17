@@ -1,0 +1,15 @@
+/**
+ * @polyui/tokens/themes/violet
+ */
+:root,
+.dark {
+  --primary: oklch(0.702 0.21 293.509);
+  --primary-foreground: oklch(0.985 0 0);
+  --ring: oklch(0.702 0.21 293.509);
+}
+[data-theme="light"],
+.light {
+  --primary: oklch(0.606 0.25 292.717);
+  --primary-foreground: oklch(0.985 0 0);
+  --ring: oklch(0.606 0.25 292.717);
+}

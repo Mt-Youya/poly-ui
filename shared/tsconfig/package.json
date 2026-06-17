@@ -1,0 +1,15 @@
+{
+  "name": "@polyui/tsconfig",
+  "version": "0.0.1",
+  "private": true,
+  "license": "MIT",
+  "exports": {
+    "./base": "./base.json",
+    "./library": "./library.json",
+    "./react": "./react.json",
+    "./shadcn": "./shadcn.json",
+    "./vue": "./vue.json",
+    "./svelte": "./svelte.json",
+    "./solid": "./solid.json"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "extends": "@polyui/tsconfig/react",
+  "compilerOptions": { "outDir": "dist", "rootDir": "src" },
+  "include": ["src"]
+}

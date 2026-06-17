@@ -1,0 +1,4 @@
+{
+  "extends": "@polyui/tsconfig/solid",
+  "include": ["src"]
+}

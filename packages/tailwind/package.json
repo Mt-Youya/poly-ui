@@ -1,0 +1,19 @@
+{
+  "name": "@polyui/tailwind",
+  "version": "0.0.1",
+  "description": "TailwindCSS v4 preset for PolyUI — @theme mappings from semantic tokens to utilities",
+  "license": "MIT",
+  "files": [
+    "preset.css",
+    "animations.css"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./styles/preset.css",
+    "./preset": "./styles/preset.css",
+    "./animations": "./styles/animations.css"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^4.0.0"
+  }
+}

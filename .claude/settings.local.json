@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/yonjay/codes/ClaudeCode/@cyrus-ui/apps/docs/lib/i18n)",
+      "Bash(mkdir -p /Users/yonjay/codes/ClaudeCode/@cyrus-ui/apps/docs/app/\\\\[lang\\\\])"
+    ]
+  }
+}

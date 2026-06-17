@@ -1,0 +1,16 @@
+/**
+ * @polyui/tokens/themes/amber
+ * Amber-copper accent — PolyUI brand default
+ */
+:root,
+.dark {
+  --primary: oklch(0.72 0.18 55);
+  --primary-foreground: oklch(0.15 0.01 55);
+  --ring: oklch(0.72 0.18 55);
+}
+[data-theme="light"],
+.light {
+  --primary: oklch(0.48 0.2 55);
+  --primary-foreground: oklch(0.98 0.002 75);
+  --ring: oklch(0.48 0.2 55);
+}

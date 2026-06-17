@@ -1,0 +1,14 @@
+{
+  "name": "@polyui/tokens",
+  "version": "0.0.1",
+  "description": "Design tokens for PolyUI — CSS variables, theme presets",
+  "license": "MIT",
+  "files": [
+    "themes"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./themes/tokens.css",
+    "./themes/*": "./themes/*.css"
+  }
+}

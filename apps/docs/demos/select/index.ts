@@ -1,0 +1,466 @@
+import type { DemoConfig } from "@/types/demo"
+import { extractExportFn, readDemoFile } from "@/lib/demo-utils"
+
+// ── React 组件（Preview 渲染用） ────────────────────────────────────
+import {
+  SelectNativeDefault,
+  SelectNativeWithPlaceholder,
+  SelectNativeWithIcon,
+  SelectNativeWithHelperText,
+  SelectNativeWithError,
+  SelectNativeRequired,
+  SelectNativeWithOptionGroups,
+  SelectNativeOverlappingLabel,
+  SelectNativeInsetLabel,
+  SelectDefault,
+  SelectWithPlaceholder,
+  SelectWithIcon,
+  SelectWithHelperText,
+  SelectWithError,
+  SelectSizes,
+  SelectColoredBorder,
+  SelectBackgroundColor,
+  SelectGhost,
+  SelectDisabled,
+  SelectDisabledOptions,
+  SelectRequired,
+  SelectWithOptionGroups,
+  SelectWithSeparator,
+  SelectOverlappingLabel,
+  SelectInsetLabel,
+  SelectTimezone,
+  SelectOptionsWithIcon,
+  SelectWithLeadingText,
+  SelectStatus,
+  SelectWithFlags,
+  SelectWithAvatars,
+  SelectNativeMultiple,
+  SelectSlideIn,
+  SelectZoomIn,
+} from "./select"
+
+// ── ?raw 源文件字符串（代码展示用） ─────────────────────────────────
+const selectReactRaw = readDemoFile("select/select.tsx")
+const selectVueRaw = readDemoFile("select/select.vue.tsx")
+const selectSolidRaw = readDemoFile("select/select.solid.tsx")
+
+// ── Svelte：直接导入字符串（Svelte 不支持 TSX）─────────────────────
+import {
+  SelectNativeDefault as SvelteNativeDefault,
+  SelectNativeWithPlaceholder as SvelteNativeWithPlaceholder,
+  SelectNativeWithIcon as SvelteNativeWithIcon,
+  SelectNativeWithHelperText as SvelteNativeWithHelperText,
+  SelectNativeWithError as SvelteNativeWithError,
+  SelectNativeRequired as SvelteNativeRequired,
+  SelectNativeWithOptionGroups as SvelteNativeWithOptionGroups,
+  SelectNativeOverlappingLabel as SvelteNativeOverlappingLabel,
+  SelectNativeInsetLabel as SvelteNativeInsetLabel,
+  SelectDefault as SvelteDefault,
+  SelectWithPlaceholder as SvelteWithPlaceholder,
+  SelectWithIcon as SvelteWithIcon,
+  SelectWithHelperText as SvelteWithHelperText,
+  SelectWithError as SvelteWithError,
+  SelectSizes as SvelteSizes,
+  SelectColoredBorder as SvelteColoredBorder,
+  SelectBackgroundColor as SvelteBackgroundColor,
+  SelectGhost as SvelteGhost,
+  SelectDisabled as SvelteDisabled,
+  SelectDisabledOptions as SvelteDisabledOptions,
+  SelectRequired as SvelteRequired,
+  SelectWithOptionGroups as SvelteWithOptionGroups,
+  SelectWithSeparator as SvelteWithSeparator,
+  SelectOverlappingLabel as SvelteOverlappingLabel,
+  SelectInsetLabel as SvelteInsetLabel,
+  SelectTimezone as SvelteTimezone,
+  SelectOptionsWithIcon as SvelteOptionsWithIcon,
+  SelectWithLeadingText as SvelteWithLeadingText,
+  SelectStatus as SvelteStatus,
+  SelectWithFlags as SvelteWithFlags,
+  SelectWithAvatars as SvelteWithAvatars,
+  SelectNativeMultiple as SvelteNativeMultiple,
+  SelectSlideIn as SvelteSlideIn,
+  SelectZoomIn as SvelteZoomIn,
+} from "./select.svelte"
+
+// ── 按函数名提取各框架单函数代码 ────────────────────────────────────
+const r = (fn: string) => extractExportFn(selectReactRaw, fn)
+const v = (fn: string) => extractExportFn(selectVueRaw, fn)
+const s = (fn: string) => extractExportFn(selectSolidRaw, fn)
+
+// ── DemoConfig 注册表 ────────────────────────────────────────────────
+export const selectDemos: DemoConfig[] = [
+  {
+    id: "native-default",
+    title: "Native Select Default",
+    component: SelectNativeDefault,
+    code: {
+      React: r("SelectNativeDefault"),
+      Vue: v("SelectNativeDefault"),
+      Svelte: SvelteNativeDefault,
+      Solid: s("SelectNativeDefault"),
+    },
+  },
+  {
+    id: "native-with-placeholder",
+    title: "Native Select with Placeholder",
+    component: SelectNativeWithPlaceholder,
+    code: {
+      React: r("SelectNativeWithPlaceholder"),
+      Vue: v("SelectNativeWithPlaceholder"),
+      Svelte: SvelteNativeWithPlaceholder,
+      Solid: s("SelectNativeWithPlaceholder"),
+    },
+  },
+  {
+    id: "native-with-icon",
+    title: "Native Select with Icon",
+    component: SelectNativeWithIcon,
+    code: {
+      React: r("SelectNativeWithIcon"),
+      Vue: v("SelectNativeWithIcon"),
+      Svelte: SvelteNativeWithIcon,
+      Solid: s("SelectNativeWithIcon"),
+    },
+  },
+  {
+    id: "native-with-helper-text",
+    title: "Native Select with Helper Text",
+    component: SelectNativeWithHelperText,
+    code: {
+      React: r("SelectNativeWithHelperText"),
+      Vue: v("SelectNativeWithHelperText"),
+      Svelte: SvelteNativeWithHelperText,
+      Solid: s("SelectNativeWithHelperText"),
+    },
+  },
+  {
+    id: "native-with-error",
+    title: "Native Select with Error",
+    component: SelectNativeWithError,
+    code: {
+      React: r("SelectNativeWithError"),
+      Vue: v("SelectNativeWithError"),
+      Svelte: SvelteNativeWithError,
+      Solid: s("SelectNativeWithError"),
+    },
+  },
+  {
+    id: "native-required",
+    title: "Native Select Required",
+    component: SelectNativeRequired,
+    code: {
+      React: r("SelectNativeRequired"),
+      Vue: v("SelectNativeRequired"),
+      Svelte: SvelteNativeRequired,
+      Solid: s("SelectNativeRequired"),
+    },
+  },
+  {
+    id: "native-with-option-groups",
+    title: "Native Select with Option Groups",
+    component: SelectNativeWithOptionGroups,
+    code: {
+      React: r("SelectNativeWithOptionGroups"),
+      Vue: v("SelectNativeWithOptionGroups"),
+      Svelte: SvelteNativeWithOptionGroups,
+      Solid: s("SelectNativeWithOptionGroups"),
+    },
+  },
+  {
+    id: "native-overlapping-label",
+    title: "Native Select Overlapping Label",
+    component: SelectNativeOverlappingLabel,
+    code: {
+      React: r("SelectNativeOverlappingLabel"),
+      Vue: v("SelectNativeOverlappingLabel"),
+      Svelte: SvelteNativeOverlappingLabel,
+      Solid: s("SelectNativeOverlappingLabel"),
+    },
+  },
+  {
+    id: "native-inset-label",
+    title: "Native Select Inset Label",
+    component: SelectNativeInsetLabel,
+    code: {
+      React: r("SelectNativeInsetLabel"),
+      Vue: v("SelectNativeInsetLabel"),
+      Svelte: SvelteNativeInsetLabel,
+      Solid: s("SelectNativeInsetLabel"),
+    },
+  },
+  {
+    id: "default",
+    title: "Default",
+    component: SelectDefault,
+    code: {
+      React: r("SelectDefault"),
+      Vue: v("SelectDefault"),
+      Svelte: SvelteDefault,
+      Solid: s("SelectDefault"),
+    },
+  },
+  {
+    id: "with-placeholder",
+    title: "With Placeholder",
+    component: SelectWithPlaceholder,
+    code: {
+      React: r("SelectWithPlaceholder"),
+      Vue: v("SelectWithPlaceholder"),
+      Svelte: SvelteWithPlaceholder,
+      Solid: s("SelectWithPlaceholder"),
+    },
+  },
+  {
+    id: "with-icon",
+    title: "With Icon",
+    component: SelectWithIcon,
+    code: {
+      React: r("SelectWithIcon"),
+      Vue: v("SelectWithIcon"),
+      Svelte: SvelteWithIcon,
+      Solid: s("SelectWithIcon"),
+    },
+  },
+  {
+    id: "with-helper-text",
+    title: "With Helper Text",
+    component: SelectWithHelperText,
+    code: {
+      React: r("SelectWithHelperText"),
+      Vue: v("SelectWithHelperText"),
+      Svelte: SvelteWithHelperText,
+      Solid: s("SelectWithHelperText"),
+    },
+  },
+  {
+    id: "with-error",
+    title: "With Error",
+    component: SelectWithError,
+    code: {
+      React: r("SelectWithError"),
+      Vue: v("SelectWithError"),
+      Svelte: SvelteWithError,
+      Solid: s("SelectWithError"),
+    },
+  },
+  {
+    id: "sizes",
+    title: "Sizes",
+    component: SelectSizes,
+    code: {
+      React: r("SelectSizes"),
+      Vue: v("SelectSizes"),
+      Svelte: SvelteSizes,
+      Solid: s("SelectSizes"),
+    },
+  },
+  {
+    id: "colored-border",
+    title: "Colored Border",
+    component: SelectColoredBorder,
+    code: {
+      React: r("SelectColoredBorder"),
+      Vue: v("SelectColoredBorder"),
+      Svelte: SvelteColoredBorder,
+      Solid: s("SelectColoredBorder"),
+    },
+  },
+  {
+    id: "background-color",
+    title: "Background Color",
+    component: SelectBackgroundColor,
+    code: {
+      React: r("SelectBackgroundColor"),
+      Vue: v("SelectBackgroundColor"),
+      Svelte: SvelteBackgroundColor,
+      Solid: s("SelectBackgroundColor"),
+    },
+  },
+  {
+    id: "ghost",
+    title: "Ghost",
+    component: SelectGhost,
+    code: {
+      React: r("SelectGhost"),
+      Vue: v("SelectGhost"),
+      Svelte: SvelteGhost,
+      Solid: s("SelectGhost"),
+    },
+  },
+  {
+    id: "disabled",
+    title: "Disabled",
+    component: SelectDisabled,
+    code: {
+      React: r("SelectDisabled"),
+      Vue: v("SelectDisabled"),
+      Svelte: SvelteDisabled,
+      Solid: s("SelectDisabled"),
+    },
+  },
+  {
+    id: "disabled-options",
+    title: "Disabled Options",
+    component: SelectDisabledOptions,
+    code: {
+      React: r("SelectDisabledOptions"),
+      Vue: v("SelectDisabledOptions"),
+      Svelte: SvelteDisabledOptions,
+      Solid: s("SelectDisabledOptions"),
+    },
+  },
+  {
+    id: "required",
+    title: "Required",
+    component: SelectRequired,
+    code: {
+      React: r("SelectRequired"),
+      Vue: v("SelectRequired"),
+      Svelte: SvelteRequired,
+      Solid: s("SelectRequired"),
+    },
+  },
+  {
+    id: "with-option-groups",
+    title: "With Option Groups",
+    component: SelectWithOptionGroups,
+    code: {
+      React: r("SelectWithOptionGroups"),
+      Vue: v("SelectWithOptionGroups"),
+      Svelte: SvelteWithOptionGroups,
+      Solid: s("SelectWithOptionGroups"),
+    },
+  },
+  {
+    id: "with-separator",
+    title: "With Separator",
+    component: SelectWithSeparator,
+    code: {
+      React: r("SelectWithSeparator"),
+      Vue: v("SelectWithSeparator"),
+      Svelte: SvelteWithSeparator,
+      Solid: s("SelectWithSeparator"),
+    },
+  },
+  {
+    id: "overlapping-label",
+    title: "Overlapping Label",
+    component: SelectOverlappingLabel,
+    code: {
+      React: r("SelectOverlappingLabel"),
+      Vue: v("SelectOverlappingLabel"),
+      Svelte: SvelteOverlappingLabel,
+      Solid: s("SelectOverlappingLabel"),
+    },
+  },
+  {
+    id: "inset-label",
+    title: "Inset Label",
+    component: SelectInsetLabel,
+    code: {
+      React: r("SelectInsetLabel"),
+      Vue: v("SelectInsetLabel"),
+      Svelte: SvelteInsetLabel,
+      Solid: s("SelectInsetLabel"),
+    },
+  },
+  {
+    id: "timezone",
+    title: "Timezone",
+    component: SelectTimezone,
+    code: {
+      React: r("SelectTimezone"),
+      Vue: v("SelectTimezone"),
+      Svelte: SvelteTimezone,
+      Solid: s("SelectTimezone"),
+    },
+  },
+  {
+    id: "options-with-icon",
+    title: "Options with Icon",
+    component: SelectOptionsWithIcon,
+    code: {
+      React: r("SelectOptionsWithIcon"),
+      Vue: v("SelectOptionsWithIcon"),
+      Svelte: SvelteOptionsWithIcon,
+      Solid: s("SelectOptionsWithIcon"),
+    },
+  },
+  {
+    id: "with-leading-text",
+    title: "With Leading Text",
+    component: SelectWithLeadingText,
+    code: {
+      React: r("SelectWithLeadingText"),
+      Vue: v("SelectWithLeadingText"),
+      Svelte: SvelteWithLeadingText,
+      Solid: s("SelectWithLeadingText"),
+    },
+  },
+  {
+    id: "status",
+    title: "Status",
+    component: SelectStatus,
+    code: {
+      React: r("SelectStatus"),
+      Vue: v("SelectStatus"),
+      Svelte: SvelteStatus,
+      Solid: s("SelectStatus"),
+    },
+  },
+  {
+    id: "with-flags",
+    title: "With Flags",
+    component: SelectWithFlags,
+    code: {
+      React: r("SelectWithFlags"),
+      Vue: v("SelectWithFlags"),
+      Svelte: SvelteWithFlags,
+      Solid: s("SelectWithFlags"),
+    },
+  },
+  {
+    id: "with-avatars",
+    title: "With Avatars",
+    component: SelectWithAvatars,
+    code: {
+      React: r("SelectWithAvatars"),
+      Vue: v("SelectWithAvatars"),
+      Svelte: SvelteWithAvatars,
+      Solid: s("SelectWithAvatars"),
+    },
+  },
+  {
+    id: "native-multiple",
+    title: "Native Select Multiple",
+    component: SelectNativeMultiple,
+    code: {
+      React: r("SelectNativeMultiple"),
+      Vue: v("SelectNativeMultiple"),
+      Svelte: SvelteNativeMultiple,
+      Solid: s("SelectNativeMultiple"),
+    },
+  },
+  {
+    id: "slide-in",
+    title: "Slide-in Animation",
+    component: SelectSlideIn,
+    code: {
+      React: r("SelectSlideIn"),
+      Vue: v("SelectSlideIn"),
+      Svelte: SvelteSlideIn,
+      Solid: s("SelectSlideIn"),
+    },
+  },
+  {
+    id: "zoom-in",
+    title: "Zoom-in Animation",
+    component: SelectZoomIn,
+    code: {
+      React: r("SelectZoomIn"),
+      Vue: v("SelectZoomIn"),
+      Svelte: SvelteZoomIn,
+      Solid: s("SelectZoomIn"),
+    },
+  },
+]

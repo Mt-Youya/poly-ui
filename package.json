@@ -1,0 +1,37 @@
+{
+  "name": "@cyrus-ui",
+  "version": "0.0.1",
+  "description": "",
+  "keywords": [],
+  "license": "MIT",
+  "author": "Cyrus Doyle",
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "docs": "pnpm --filter @polyui/docs dev",
+    "build": "turbo build",
+    "typecheck": "turbo typecheck",
+    "lint": "oxlint .",
+    "fmt": "oxfmt .",
+    "fmt:check": "oxfmt --check .",
+    "test": "turbo test",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "turbo build && changeset publish",
+    "clean": "rm -rf .pnpm-store && rm -rf .codegraph && rm -rf node_modules && rm -rf .turbo && rm -f pnpm-lock.yaml && pnpm -r --parallel exec rm -rf .turbo dist out .next tsconfig.tsbuildinfo node_modules"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.31.0",
+    "@types/node": "^25.9.3",
+    "oxfmt": "^0.54.0",
+    "oxlint": "^1.69.0",
+    "tsx": "^4.22.4",
+    "turbo": "^2.9.18",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "packageManager": "pnpm@11.6.0+sha512.9a36518224080c6fe5165afdcfe79bfa118c29be703f3f462b1e32efe1e98e47e8750b148e08286250aad4113cc7993ca413c4e2cd447752708c2ee5751bc95f"
+}

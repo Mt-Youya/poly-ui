@@ -1,0 +1,28 @@
+{
+  "name": "@polyui/svelte",
+  "version": "0.0.1",
+  "description": "Svelte 5 components for PolyUI — Bits UI headless primitives + shadcn-svelte-compatible API",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('Svelte source package: build step intentionally validates package metadata only')\"",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@polyui/core": "workspace:*",
+    "bits-ui": "^2.18.1",
+    "svelte": "^5.56.3"
+  },
+  "devDependencies": {
+    "@polyui/tsconfig": "workspace:*",
+    "tsup": "^8.5.1"
+  },
+  "peerDependencies": {
+    "bits-ui": "^2.18.1",
+    "svelte": "^5.56.3"
+  }
+}

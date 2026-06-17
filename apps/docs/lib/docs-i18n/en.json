@@ -1,0 +1,1928 @@
+{
+  "sections": {
+    "preview": "Preview",
+    "installation": "Installation",
+    "usage": "Basic Usage",
+    "props": "Props",
+    "controlled": "Controlled",
+    "examples": "More Examples",
+    "variants": "Variants",
+    "sizes": "Sizes",
+    "disabled": "Disabled",
+    "withLabel": "With Label",
+    "withIcon": "With Icon",
+    "loading": "Loading State"
+  },
+  "common": {
+    "copyBtn": "Copy",
+    "copiedBtn": "Copied",
+    "install": "Install",
+    "preview": "Preview",
+    "openDialog": "Open Dialog",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "close": "Close",
+    "delete": "Delete",
+    "submit": "Submit",
+    "reset": "Reset",
+    "search": "Search",
+    "loading": "Loading"
+  },
+  "categories": {
+    "base": "Base",
+    "form": "Form",
+    "navigation": "Navigation",
+    "overlay": "Overlay",
+    "data": "Data Display",
+    "feedback": "Feedback",
+    "utility": "Utility"
+  },
+  "meta": {
+    "gettingStarted": "Getting Started",
+    "introduction": "Introduction",
+    "installation": "Installation",
+    "theming": "Theming"
+  },
+  "nav": {
+    "docs": "Docs",
+    "alert": "Alert",
+    "avatar": "Avatar",
+    "badge": "Badge",
+    "button": "Button",
+    "buttonGroup": "Button Group",
+    "card": "Card",
+    "kbd": "Kbd",
+    "label": "Label",
+    "separator": "Separator",
+    "skeleton": "Skeleton",
+    "spinner": "Spinner",
+    "checkbox": "Checkbox",
+    "input": "Input",
+    "progress": "Progress",
+    "radioGroup": "Radio Group",
+    "select": "Select",
+    "slider": "Slider",
+    "switch": "Switch",
+    "textarea": "Textarea",
+    "accordion": "Accordion",
+    "breadcrumb": "Breadcrumb",
+    "pagination": "Pagination",
+    "tabs": "Tabs",
+    "alertDialog": "Alert Dialog",
+    "dialog": "Dialog",
+    "drawer": "Drawer",
+    "dropdownMenu": "Dropdown Menu",
+    "hoverCard": "Hover Card",
+    "popover": "Popover",
+    "sheet": "Sheet",
+    "tooltip": "Tooltip",
+    "carousel": "Carousel",
+    "collapsible": "Collapsible",
+    "scrollArea": "Scroll Area",
+    "table": "Table",
+    "calendar": "Calendar",
+    "command": "Command",
+    "combobox": "Combobox",
+    "sonner": "Sonner",
+    "toggle": "Toggle"
+  },
+  "component": {
+    "checkbox": {
+      "checked": "Checked",
+      "unchecked": "Unchecked"
+    },
+    "switch": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    }
+  },
+  "pages": {
+    "accordion": {
+      "category": "Layout",
+      "titleSuffix": "",
+      "description": "Expandable content panels for FAQs, settings, and similar use cases. Built on Base UI Accordion with single and multiple open modes.",
+      "usageNote": "Each AccordionItem requires a unique value. AccordionTrigger is the toggle, AccordionContent holds the body.",
+      "multipleModeTitle": "Multiple Open Mode",
+      "multipleModeNote": "The default is single mode (only one item open at a time). Set openMultiple to allow multiple items open simultaneously.",
+      "propsTitle": "Props — Accordion",
+      "propsItemTitle": "Props — AccordionItem",
+      "props": {
+        "openMultiple": "Whether multiple panels can be open simultaneously",
+        "defaultValue": "Default open panel value(s) in uncontrolled mode",
+        "value": "Controlled open panel value(s)",
+        "onValueChange": "Callback when open state changes",
+        "className": "Additional CSS class names",
+        "itemValue": "Unique identifier for this panel (required)",
+        "disabled": "Whether this panel is disabled",
+        "itemClassName": "Additional CSS class names"
+      },
+      "example": {
+        "q1": "Is it accessible?",
+        "a1": "Yes. It adheres to the WAI-ARIA design pattern.",
+        "q2": "Is it styled?",
+        "a2": "Yes. It comes with default styles that match the design system.",
+        "q3": "Is it animated?",
+        "a3": "Yes. It uses CSS animations for smooth expand and collapse.",
+        "section1": "Section 1",
+        "content1": "Content 1",
+        "section2": "Section 2",
+        "content2": "Content 2"
+      }
+    },
+    "alertDialog": {
+      "title": "Alert Dialog",
+      "description": "An alert dialog that interrupts the user's workflow and requires explicit confirmation, ideal for irreversible or destructive actions.",
+      "usageDescription": "Compose AlertDialog with its sub-components to build an alert dialog.",
+      "destructiveTitle": "Destructive Action",
+      "destructiveDescription": "For irreversible operations like deletion, use variant=\"destructive\" on AlertDialogAction to emphasize the risk.",
+      "withMediaTitle": "With Media",
+      "withMediaDescription": "Use AlertDialogMedia to display an icon alongside the title for stronger visual cues.",
+      "props": {
+        "size": "Width size of the dialog.",
+        "actionVariant": "Visual variant of the action button; use destructive for dangerous operations.",
+        "cancelVariant": "Visual variant of the cancel button."
+      },
+      "propsTitle": "Props"
+    },
+    "alert": {
+      "title": "Alert",
+      "description": "A static alert banner with icon support, available in default and destructive variants.",
+      "variantsDescription": "Alert ships with two variants: default for informational messages and destructive for errors.",
+      "sectionWithoutIconTitle": "Without Icon",
+      "sectionWithoutIconDescription": "The icon is optional. You can use AlertTitle and AlertDescription directly without one.",
+      "props": {
+        "variantDescription": "Visual variant of the alert",
+        "alertTitleClassNameDescription": "Additional CSS class names",
+        "alertDescriptionClassNameDescription": "Additional CSS class names"
+      }
+    },
+    "avatar": {
+      "title": "Avatar",
+      "description": "User avatar that displays an image with a text fallback when the image fails to load. Supports custom sizes.",
+      "usageNote": "Displays the image when it loads successfully. Falls back to AvatarFallback (typically initials) when the src is empty or the image fails to load.",
+      "customSizeTitle": "Custom Size",
+      "customSizeNote": "Use Tailwind w/h classes via className to control the avatar size.",
+      "avatarGroupTitle": "Avatar Group",
+      "avatarGroupNote": "Stack multiple avatars using negative margins, commonly used to show collaborators or team members.",
+      "props": {
+        "avatarClassName": "Additional CSS class names, typically used to control size",
+        "avatarImageSrc": "Image URL. Falls back to AvatarFallback when empty or on load failure",
+        "avatarImageAlt": "Alt text for the image, used for accessibility",
+        "avatarFallbackDelayMs": "Milliseconds to wait before showing the fallback, preventing flicker on fast loads"
+      }
+    },
+    "badge": {
+      "title": "Badge",
+      "description": "A compact status or category label, available in four variants: default, secondary, outline, and destructive.",
+      "variantsDescription": "Badge ships with four variants: default (primary fill), secondary, outline, and destructive (error/danger).",
+      "asLinkTitle": "As a Link",
+      "asLinkDescription": "Use asChild to replace the Badge root with an <a> element, making it clickable while preserving all styles.",
+      "props": {
+        "variant": "Visual variant of the badge",
+        "className": "Additional CSS class names"
+      },
+      "propsTitle": "Props"
+    },
+    "breadcrumb": {
+      "title": "Breadcrumb",
+      "description": "Path navigation component that shows the user's current location in the hierarchy, with support for links, current page, and ellipsis.",
+      "usageDescription": "Compose Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, and BreadcrumbSeparator to build a breadcrumb nav.",
+      "withEllipsisTitle": "With Ellipsis",
+      "withEllipsisDescription": "Use BreadcrumbEllipsis to collapse intermediate levels when the path is deeply nested.",
+      "props": {
+        "breadcrumb": "Root container, renders as <nav aria-label=\"breadcrumb\">.",
+        "breadcrumbLinkHref": "Link href. Supports render prop to swap in Next.js Link or similar.",
+        "breadcrumbPage": "Current page marker with aria-current=\"page\", no link interaction.",
+        "breadcrumbSeparatorChildren": "Separator content, defaults to ArrowRight01Icon, customizable."
+      }
+    },
+    "buttonGroup": {
+      "title": "Button Group",
+      "description": "Group multiple buttons together with shared borders and radius. Common in toolbars and action sets.",
+      "props": {
+        "orientation": "Layout orientation",
+        "className": "Custom class name"
+      }
+    },
+    "button": {
+      "title": "Button",
+      "description": "Primary action button with default / secondary / outline / ghost / destructive variants and sm / default / lg sizes.",
+      "variantsDescription": "6 visual variants: default, secondary, outline, ghost, destructive, and link.",
+      "sizesDescription": "Supports sm, default, lg sizes, plus an icon size for icon-only buttons.",
+      "loadingDescription": "Disable the button via the disabled prop and pair with a Loader2 icon to show loading state.",
+      "asChildDescription": "Use asChild to apply button styles to the child element — useful for wrapping <a> tags or Next.js Link.",
+      "sectionAsChild": "asChild",
+      "props": {
+        "variant": "The visual style variant of the button.",
+        "size": "The size of the button.",
+        "disabled": "Disables the button, preventing interaction and reducing visual opacity.",
+        "asChild": "Delegates button styles to the sole child element instead of rendering a <button>."
+      }
+    },
+    "calendar": {
+      "title": "Calendar",
+      "description": "A calendar component built on react-day-picker, supporting single, multiple, and range selection with customizable locale, formatting, and appearance.",
+      "rangeSelection": "Range Selection",
+      "props": {
+        "mode": "Selection mode.",
+        "selected": "Currently selected date(s) (controlled).",
+        "onSelect": "Date selection callback.",
+        "showOutsideDays": "Whether to show days outside the current month.",
+        "captionLayout": "How the month/year caption is displayed.",
+        "locale": "date-fns locale for localized display.",
+        "numberOfMonths": "Number of months to display at once."
+      },
+      "sections": {
+        "props": "Props"
+      }
+    },
+    "card": {
+      "title": "Card",
+      "description": "General-purpose content container with Header / Title / Description / Content / Footer sub-components.",
+      "fullCompositionTitle": "Full Composition",
+      "fullCompositionDesc": "All sub-components can be composed freely — omit any section you don't need.",
+      "contentOnlyTitle": "Content-only Card",
+      "contentOnlyDesc": "Card can contain only CardContent, suitable for stat displays and simple data scenarios.",
+      "props": {
+        "cardClassName": "Additional class names applied to the card root element.",
+        "cardHeaderClassName": "Additional class names for the card header area, which includes default padding.",
+        "cardTitleAs": "HTML heading tag to render, defaults to h3.",
+        "cardDescriptionClassName": "Additional class names for the card description text, muted by default.",
+        "cardContentClassName": "Additional class names for the card content area, which includes default horizontal padding.",
+        "cardFooterClassName": "Additional class names for the card footer area, which is flex-layout by default."
+      },
+      "example": {
+        "personName": "Sarah Chen",
+        "badgePro": "Pro",
+        "personRole": "Full-stack engineer at PolyUI",
+        "personBio": "Building design systems that work across every framework.",
+        "followBtn": "Follow",
+        "messageBtn": "Message",
+        "statValue": "$12,450",
+        "statChange": "+20.1% from last month"
+      }
+    },
+    "carousel": {
+      "category": "Display",
+      "titleSuffix": "",
+      "description": "A carousel component built on Embla Carousel, supporting horizontal/vertical orientation, keyboard navigation, touch swipe, and programmatic control via the useCarousel hook.",
+      "multipleItemsTitle": "Multiple Items",
+      "multipleItemsDesc": "Control each CarouselItem's width with basis classes to show multiple items at once.",
+      "programmaticTitle": "Programmatic Control",
+      "props": {
+        "orientation": "Carousel orientation.",
+        "opts": "Options passed to Embla Carousel.",
+        "plugins": "Embla Carousel plugins (e.g. autoplay).",
+        "setApi": "Callback to receive the Embla API instance."
+      },
+      "example": {
+        "item1": "Slide 1",
+        "item2": "Slide 2",
+        "item3": "Slide 3",
+        "item4": "Slide 4",
+        "item5": "Slide 5",
+        "showThree": "Show 3 items at a time",
+        "current": "Current: "
+      }
+    },
+    "collapsible": {
+      "eyebrow": "Disclosure",
+      "titleSuffix": "",
+      "description": "An expandable/collapsible content area with controlled and uncontrolled modes and built-in transition animation.",
+      "props": {
+        "open": "Controlled open state.",
+        "onOpenChange": "Callback when open state changes.",
+        "defaultOpen": "Uncontrolled initial open state.",
+        "disabled": "Disable expand/collapse interaction.",
+        "className": "Custom class for the content area."
+      },
+      "example": {
+        "installedDeps": "Installed dependencies",
+        "collapse": "Collapse",
+        "expand": "Expand"
+      }
+    },
+    "combobox": {
+      "title": "Combobox",
+      "description": "A searchable dropdown built on @base-ui/react/combobox, supporting single selection, multi-select (Chips mode), and custom filtering for large option sets.",
+      "multiSelectTitle": "Multi-select (Chips)",
+      "multiSelectDescription": "Use ComboboxChips and ComboboxChipsInput to enable multi-select chips mode.",
+      "props": {
+        "value": "Currently selected value (controlled).",
+        "onValueChange": "Callback when selected value changes.",
+        "multiple": "Enable multi-select mode.",
+        "showTrigger": "Whether to show the dropdown arrow trigger button.",
+        "showClear": "Whether to show the clear button.",
+        "placeholder": "Input placeholder text.",
+        "side": "Direction the dropdown panel opens.",
+        "sideOffset": "Gap between panel and trigger in pixels.",
+        "align": "Panel alignment."
+      },
+      "example": {
+        "selectFramework": "Select framework...",
+        "noResults": "No results found.",
+        "addTag": "Add tag..."
+      }
+    },
+    "command": {
+      "title": "Command",
+      "description": "A fast command search panel built on cmdk, supporting groups, shortcuts, empty states, and can be embedded in a dialog as a global command palette.",
+      "dialogTitle": "Command Dialog",
+      "dialogDescription": "Use CommandDialog to wrap the command panel in a dialog, typically triggered by ⌘K.",
+      "props": {
+        "open": "Controlled open state.",
+        "onOpenChange": "State change callback.",
+        "title": "Dialog title for accessibility.",
+        "dialogDescription": "Dialog description for accessibility.",
+        "onSelect": "Callback when this item is selected.",
+        "disabled": "Disable this item.",
+        "value": "Value used for search filtering (defaults to text content)."
+      },
+      "example": {
+        "searchPlaceholder": "Search commands...",
+        "empty": "No commands found.",
+        "groupSuggestions": "Suggestions",
+        "itemCalendar": "Calendar",
+        "itemCalculator": "Calculator",
+        "groupSettings": "Settings",
+        "itemProfile": "Profile",
+        "itemSettings": "Settings",
+        "dialogSearchPlaceholder": "Search...",
+        "itemHome": "Home"
+      }
+    },
+    "componentsIndex": {
+      "title": "Components",
+      "description": "All components are built on headless UI primitives with full accessibility support. Appearance is driven by PolyUI tokens and works across React, Vue, Svelte, and Solid.",
+      "alert": {
+        "description": "Displays important alerts, warnings, or success messages."
+      },
+      "avatar": {
+        "description": "User avatar with image, text fallback, and skeleton state."
+      },
+      "badge": {
+        "description": "Status label for categorization, state, and count display."
+      },
+      "button": {
+        "description": "Primary action button with multiple variants and sizes."
+      },
+      "card": {
+        "description": "Content container aggregating header, body, and action areas."
+      },
+      "separator": {
+        "description": "Visual divider supporting horizontal and vertical orientation."
+      },
+      "skeleton": {
+        "description": "Skeleton placeholder that keeps layout stable during loading."
+      },
+      "checkbox": {
+        "description": "Checkbox with indeterminate state support."
+      },
+      "input": {
+        "description": "Text input with error state and compound layout support."
+      },
+      "progress": {
+        "description": "Progress bar showing task completion percentage."
+      },
+      "select": {
+        "description": "Dropdown selector with disabled items and full keyboard navigation."
+      },
+      "switch": {
+        "description": "Toggle switch for instantly enabling or disabling features."
+      },
+      "textarea": {
+        "description": "Multi-line text area with row control and character count."
+      },
+      "dialog": {
+        "description": "Modal dialog with overlay, focus trap, and WAI-ARIA support."
+      },
+      "tabs": {
+        "description": "Tab panels for switching between multiple content groups."
+      },
+      "tooltip": {
+        "description": "Tooltip bubble showing additional info on hover."
+      },
+      "buttonGroup": {
+        "description": "Groups multiple buttons together with unified styling and spacing"
+      },
+      "kbd": {
+        "description": "Displays keyboard shortcuts or key combinations"
+      },
+      "label": {
+        "description": "Text label for form controls and inputs"
+      },
+      "spinner": {
+        "description": "Rotating loading indicator for content being fetched"
+      },
+      "combobox": {
+        "description": "Searchable select input with filtering and keyboard navigation"
+      },
+      "radioGroup": {
+        "description": "Radio buttons for selecting one option from a group"
+      },
+      "slider": {
+        "description": "Drag handle for selecting a value within a range"
+      },
+      "toggle": {
+        "description": "Two-state button for toggling a setting on or off"
+      },
+      "accordion": {
+        "description": "Collapsible content sections that expand and collapse on click"
+      },
+      "breadcrumb": {
+        "description": "Navigation trail showing the current page location in a hierarchy"
+      },
+      "pagination": {
+        "description": "Controls for navigating between multiple pages of content"
+      },
+      "alertDialog": {
+        "description": "Modal dialog that requires user confirmation before an action"
+      },
+      "drawer": {
+        "description": "Panel that slides in from the screen edge for navigation or forms"
+      },
+      "dropdownMenu": {
+        "description": "Trigger-activated menu with a list of selectable actions"
+      },
+      "hoverCard": {
+        "description": "Card that appears on hover to preview additional content"
+      },
+      "popover": {
+        "description": "Click-triggered floating layer for extra information or actions"
+      },
+      "sheet": {
+        "description": "Side panel that slides in from the edge of the screen"
+      },
+      "sonner": {
+        "description": "Lightweight toast notifications shown in a screen corner"
+      },
+      "calendar": {
+        "description": "Date picker calendar with single, range, and multiple selection"
+      },
+      "carousel": {
+        "description": "Horizontally scrollable slideshow for displaying multiple items"
+      },
+      "collapsible": {
+        "description": "Toggleable content area that shows and hides on click"
+      },
+      "command": {
+        "description": "Command palette for searching and executing actions quickly"
+      },
+      "scrollArea": {
+        "description": "Custom scroll container with consistent cross-platform styling"
+      },
+      "table": {
+        "description": "Data grid for displaying structured row-and-column information"
+      }
+    },
+    "dialog": {
+      "title": "Dialog",
+      "description": "A modal dialog with backdrop, keyboard navigation (Esc to close), focus trap, and full WAI-ARIA compliance.",
+      "controlledDesc": "Use open and onOpenChange to fully control the dialog state.",
+      "props": {
+        "open": "Controlled open state",
+        "onOpenChange": "State change callback",
+        "defaultOpen": "Uncontrolled initial state",
+        "modal": "Whether modal (blocks background interaction)",
+        "className": "Custom class",
+        "showCloseButton": "Show close button",
+        "onEscapeKeyDown": "Escape key handler",
+        "onPointerDownOutside": "Click outside handler"
+      },
+      "example": {
+        "confirmDelete": "Confirm Delete",
+        "deleteWarning": "This action cannot be undone. Data will be permanently deleted.",
+        "irreversible": "This action is irreversible.",
+        "open": "Open"
+      }
+    },
+    "drawer": {
+      "title": "Drawer",
+      "description": "A slide-in panel from the screen edge, powered by Vaul. Supports bottom, top, left, and right directions with built-in drag-to-close gesture.",
+      "usageDescription": "Slides in from the bottom by default. Use DrawerTrigger to open, DrawerContent for body, and DrawerClose to dismiss.",
+      "directionTitle": "Direction",
+      "directionDescription": "Control which edge the drawer slides in from via the direction prop: bottom, top, left, or right.",
+      "props": {
+        "direction": "The direction the drawer slides in from.",
+        "open": "Controlled open state.",
+        "onOpenChange": "Callback when open state changes in controlled mode.",
+        "shouldScaleBackground": "Whether to scale the background content when open (bottom/top only)."
+      },
+      "example": {
+        "openDrawer": "Open Drawer",
+        "editProfile": "Edit Profile",
+        "makeChanges": "Make changes to your profile here.",
+        "makeChangesShort": "Make changes here.",
+        "saveChanges": "Save changes",
+        "openRight": "Open Right"
+      }
+    },
+    "dropdownMenu": {
+      "title": "Dropdown Menu",
+      "description": "A dropdown menu triggered by a click, supporting items, groups, labels, checkboxes, radio groups, submenus, and keyboard shortcuts.",
+      "usageDescription": "Compose DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, and DropdownMenuItem to build a dropdown.",
+      "checkboxItemsTitle": "Checkbox Items",
+      "checkboxItemsDescription": "Use DropdownMenuCheckboxItem for menu items with a checkmark toggle.",
+      "submenuTitle": "Submenu",
+      "submenuDescription": "Use DropdownMenuSub, DropdownMenuSubTrigger, and DropdownMenuSubContent to build nested submenus.",
+      "props": {
+        "side": "The side the menu appears relative to the trigger.",
+        "align": "Alignment of the menu relative to the trigger.",
+        "sideOffset": "Gap between the menu and the trigger in pixels.",
+        "variant": "Visual variant of the menu item; destructive renders in red.",
+        "inset": "Adds left padding to align with icon-bearing items."
+      }
+    },
+    "hoverCard": {
+      "title": "HoverCard",
+      "description": "A preview card that appears on hover, suitable for showing user profiles, link previews, and supplementary information without interrupting user flow.",
+      "props": {
+        "side": "Side of the trigger to display the card.",
+        "sideOffset": "Gap between card and trigger in pixels.",
+        "align": "Alignment of the card.",
+        "alignOffset": "Offset along the alignment axis in pixels.",
+        "className": "Custom class name."
+      },
+      "example": {
+        "tagline": "A multi-framework UI component library for the modern web."
+      }
+    },
+    "installation": {
+      "description": "Install via CLI or manually. Integrates with any framework project in minutes.",
+      "requirements": "Requirements",
+      "reactDesc": "Built on Base UI headless components.",
+      "reactInstall": "1. Install",
+      "reactTailwind": "2. Configure Tailwind v4",
+      "reactCli": "3. Add components via CLI (recommended)",
+      "reactUsage": "4. Usage",
+      "vueDesc": "Built on Reka UI headless components.",
+      "svelteDesc": "Built on Bits UI headless components.",
+      "solidDesc": "Built on Kobalte headless components.",
+      "nextSteps": "Next steps",
+      "nextStepsDesc": "Once installed, browse the component docs to learn each component's usage and props."
+    },
+    "kbd": {
+      "title": "Kbd",
+      "description": "A styled component for displaying keyboard keys or shortcuts. Supports single keys and key combinations.",
+      "usageDescription": "Use Kbd for a single key and KbdGroup to compose multiple keys into a shortcut.",
+      "tooltipTitle": "Inside Tooltip",
+      "tooltipDescription": "When placed inside a Tooltip, Kbd automatically adjusts its colors for contrast.",
+      "props": {
+        "kbdClassName": "Additional CSS class names",
+        "kbdChildren": "Key content, typically a character or symbol",
+        "kbdGroupClassName": "Additional CSS class names",
+        "kbdGroupChildren": "Multiple Kbd elements forming a shortcut"
+      },
+      "propsHeadingKbd": "Props — Kbd",
+      "propsHeadingKbdGroup": "Props — KbdGroup"
+    },
+    "label": {
+      "title": "Label",
+      "description": "A form label component designed to pair with inputs, checkboxes, and other form elements. Automatically styles for disabled peers.",
+      "previewEmail": "Email",
+      "previewEmailPlaceholder": "Enter your email",
+      "previewDisabledPlaceholder": "This field is disabled",
+      "usageDescription": "Use htmlFor to associate the Label with a form element. Clicking the label focuses the input.",
+      "disabledSectionTitle": "Disabled Peer Styling",
+      "disabledSectionDescription": "When the associated input is disabled, the Label automatically reduces opacity and shows a not-allowed cursor.",
+      "props": {
+        "htmlFor": "The id of the associated form element (HTML for attribute)",
+        "className": "Additional CSS class names",
+        "children": "Label text content"
+      },
+      "propsHeading": "Props"
+    },
+    "pagination": {
+      "title": "Pagination",
+      "description": "Pagination navigation with previous, next, page links, and ellipsis for navigating long lists of data.",
+      "usageDescription": "Compose Pagination, PaginationContent, PaginationItem, PaginationLink, PaginationPrevious, and PaginationNext to build pagination.",
+      "customTextTitle": "Custom Text",
+      "customTextDescription": "Customize the previous and next button labels via the text prop.",
+      "props": {
+        "isActive": "Marks the current active page, highlighted with outline variant.",
+        "size": "Size of the page link button.",
+        "previousText": "Label text for the previous button.",
+        "nextText": "Label text for the next button."
+      },
+      "example": {
+        "previousLabel": "Previous",
+        "nextLabel": "Next"
+      },
+      "propsTitle": "Props"
+    },
+    "popover": {
+      "title": "Popover",
+      "description": "A floating panel that appears when the trigger is clicked, supporting title, description, and custom content with configurable positioning.",
+      "usageDescription": "Compose Popover, PopoverTrigger, and PopoverContent to build a popover. Use PopoverHeader, PopoverTitle, and PopoverDescription for structured content.",
+      "positioningTitle": "Positioning",
+      "positioningDescription": "Control the popover position and alignment relative to the trigger via the side and align props.",
+      "props": {
+        "side": "The side the popover appears relative to the trigger.",
+        "align": "Alignment of the popover along the trigger's axis.",
+        "sideOffset": "Gap between the popover and the trigger in pixels.",
+        "alignOffset": "Offset along the alignment axis in pixels."
+      },
+      "example": {
+        "openPopover": "Open Popover",
+        "dimensions": "Dimensions",
+        "dimensionsDesc": "Set the dimensions for the layer.",
+        "dimensionsDescShort": "Set the dimensions."
+      },
+      "code": {
+        "commentTopStart": "Pop from top, align start",
+        "commentRightCenter": "Pop from right, align center"
+      }
+    },
+    "radioGroup": {
+      "title": "",
+      "description": "A radio button group for selecting one option from a mutually exclusive set. Built on Base UI Radio with full keyboard navigation.",
+      "usageDescription": "Wrap multiple RadioGroupItem components inside RadioGroup. Use value and onValueChange for controlled mode.",
+      "disabledDescription": "Disable the entire RadioGroup or individual RadioGroupItem elements.",
+      "propsHeading": "Props — RadioGroup",
+      "propsItemHeading": "Props — RadioGroupItem",
+      "props": {
+        "value": "The controlled selected value",
+        "defaultValue": "The default selected value in uncontrolled mode",
+        "onValueChange": "Callback when the selected value changes",
+        "disabled": "Whether the entire group is disabled",
+        "className": "Additional CSS class names",
+        "itemValue": "The value of this option (required)",
+        "itemDisabled": "Whether this item is disabled",
+        "itemClassName": "Additional CSS class names"
+      }
+    },
+    "scrollArea": {
+      "category": "Layout",
+      "titleSuffix": "Scroll Area",
+      "description": "A custom-styled scroll container supporting vertical and horizontal scrolling with a consistent cross-browser scrollbar appearance.",
+      "tagsLabel": "Tags",
+      "horizontalTitle": "Horizontal Scroll",
+      "horizontalDesc": "Add ScrollBar with orientation=\"horizontal\" to enable horizontal scrolling.",
+      "props": {
+        "className": "Custom class, typically used to set width and height.",
+        "children": "Content inside the scroll area.",
+        "orientation": "Scrollbar orientation."
+      },
+      "example": {
+        "tagItem": "Tag"
+      }
+    },
+    "separator": {
+      "title": "Separator",
+      "description": "Visual divider supporting horizontal and vertical orientations. The decorative prop controls ARIA semantics.",
+      "previewHorizontal": "Horizontal",
+      "previewBelow": "Content below",
+      "previewLeft": "Left",
+      "previewMiddle": "Middle",
+      "previewRight": "Right",
+      "orientationTitle": "Orientation",
+      "orientationDesc": "Defaults to horizontal. Set orientation=\"vertical\" for a vertical divider — the parent container must be flex-layout.",
+      "realWorldTitle": "Real-world Example",
+      "realWorldDesc": "Use vertical separators to divide navigation items in a user profile row.",
+      "propsTitle": "Props",
+      "props": {
+        "orientation": "The orientation of the separator. Vertical orientation requires a flex parent container.",
+        "decorative": "When true, hidden from screen readers.",
+        "className": "Additional Tailwind class names for adjusting spacing or color."
+      }
+    },
+    "sheet": {
+      "title": "",
+      "description": "A drawer panel that slides in from the screen edge, supporting top, bottom, left, and right directions. Ideal for navigation menus, forms, and detail panels.",
+      "props": {
+        "side": "Which side the sheet slides in from.",
+        "showCloseButton": "Whether to show the close button.",
+        "className": "Custom class name.",
+        "open": "Controlled open state.",
+        "onOpenChange": "State change callback.",
+        "defaultOpen": "Uncontrolled initial state."
+      },
+      "example": {
+        "openDrawer": "Open Sheet",
+        "editProfile": "Edit Profile",
+        "makeChanges": "Make changes to your profile here. Click save when done.",
+        "formContent": "Form content"
+      }
+    },
+    "skeleton": {
+      "title": "Skeleton",
+      "description": "Gray pulsing placeholder blocks that preserve layout stability while data is loading.",
+      "usageDescription": "Control width and height via className to match the shape of your target content.",
+      "cardSkeletonTitle": "Card Skeleton",
+      "cardSkeletonDescription": "Compose multiple Skeleton elements to mirror the layout of a real card.",
+      "conditionalTitle": "Conditional Rendering",
+      "conditionalDescription": "Render the skeleton while data is loading, then swap it out for real content once it arrives.",
+      "props": {
+        "className": "Controls dimensions and border-radius, e.g. h-4 w-32 rounded-full."
+      }
+    },
+    "slider": {
+      "title": "Slider",
+      "description": "A slider for selecting a numeric value within a range. Supports single thumb and dual-thumb range selection, built on Base UI Slider.",
+      "usageNote": "defaultValue accepts an array: pass [value] for a single thumb, or [min, max] for range selection.",
+      "controlledTitle": "Controlled Mode",
+      "controlledNote": "Use value and onValueChange for controlled mode. value is also an array.",
+      "propsTitle": "Props",
+      "props": {
+        "defaultValue": "Initial value in uncontrolled mode; array length determines the number of thumbs",
+        "value": "The controlled current value",
+        "onValueChange": "Callback when the value changes",
+        "min": "Minimum value",
+        "max": "Maximum value",
+        "step": "Step increment",
+        "disabled": "Whether the slider is disabled",
+        "orientation": "Orientation of the slider",
+        "className": "Additional CSS class names"
+      }
+    },
+    "sonner": {
+      "title": "Toast",
+      "description": "A lightweight toast notification system supporting success, error, warning, info, and promise types with automatic light/dark theme adaptation.",
+      "setupTitle": "Setup",
+      "setupDescription": "Add the Toaster component to your root layout, typically at the end of body.",
+      "promiseTitle": "Promise Toast",
+      "promiseDescription": "Use toast.promise() to automatically handle loading, success, and error states.",
+      "props": {
+        "position": "Position where toasts appear.",
+        "duration": "Auto-dismiss duration in milliseconds.",
+        "richColors": "Enable richer color themes.",
+        "expand": "Expand all toasts by default instead of stacking.",
+        "closeButton": "Show a close button on each toast."
+      },
+      "example": {
+        "default": "Default",
+        "success": "Success",
+        "error": "Error",
+        "warning": "Warning",
+        "info": "Info",
+        "toastMessage": "This is a notification",
+        "successMessage": "Operation successful!",
+        "errorMessage": "Operation failed!",
+        "warningMessage": "Please note!",
+        "infoMessage": "System info"
+      },
+      "promise": {
+        "loading": "Loading...",
+        "successTemplate": "Loaded successfully: ",
+        "error": "Load failed, please retry"
+      }
+    },
+    "spinner": {
+      "title": "",
+      "description": "A spinning loading indicator for async operations. Control size and color via className.",
+      "usageNote": "Spinner defaults to size-4. Pass Tailwind size classes via className to resize.",
+      "withButtonTitle": "With Button",
+      "withButtonNote": "Embed Spinner inside a button during loading state for clear visual feedback.",
+      "props": {
+        "className": "CSS class names for controlling size (size-*) and color (text-*)"
+      },
+      "propsHeading": "Props",
+      "example": {
+        "saving": "Saving...",
+        "saveChanges": "Save changes"
+      }
+    },
+    "table": {
+      "title": "Table",
+      "description": "Semantic HTML table components for displaying structured data with header, body, footer, and caption support.",
+      "propsNote": "All sub-components inherit native HTML element props and support className for style overrides.",
+      "subComponents": "Sub-components",
+      "props": {
+        "className": "Custom class name, applies to all sub-components.",
+        "table": "Root container, renders <table>",
+        "tableHeader": "Table header <thead>",
+        "tableBody": "Table body <tbody>",
+        "tableFooter": "Table footer <tfoot>",
+        "tableRow": "Table row <tr>",
+        "tableHead": "Header cell <th>",
+        "tableCell": "Data cell <td>",
+        "tableCaption": "Table caption <caption>"
+      },
+      "example": {
+        "paid": "Paid",
+        "pending": "Pending",
+        "caption": "A list of recent invoices",
+        "colInvoice": "Invoice",
+        "colStatus": "Status",
+        "colAmount": "Amount",
+        "total": "Total"
+      }
+    },
+    "tabs": {
+      "title": "Tabs",
+      "description": "Switch between multiple content panels. Supports keyboard navigation (arrow keys) and ARIA tablist semantics.",
+      "props": {
+        "defaultValue": "Uncontrolled default selected tab",
+        "value": "Controlled selected tab",
+        "onValueChange": "Tab change callback",
+        "orientation": "Layout orientation",
+        "triggerValue": "Corresponding content value",
+        "disabled": "Disable this tab",
+        "contentValue": "Corresponding trigger value",
+        "forceMount": "Always mount DOM (for SSR or animation)"
+      },
+      "example": {
+        "profile": "Profile",
+        "password": "Password",
+        "billing": "Billing",
+        "profileContent": "Profile content",
+        "passwordContent": "Password content",
+        "billingContent": "Billing content"
+      }
+    },
+    "theming": {
+      "title": "Theming",
+      "description": "PolyUI stores all design tokens as CSS variables in the OKLCH color space. Edit one CSS file — changes apply at runtime without rebuilding.",
+      "baseTokensHeading": "Base Tokens",
+      "overrideTokensHeading": "Override Tokens",
+      "overrideTokensDesc": "Override any token in your globals.css — no need to touch component code.",
+      "lightThemeHeading": "Light Theme",
+      "lightThemeNote": "Add data-theme=\"light\" to the html element to switch to light mode.",
+      "oklchHeading": "About OKLCH",
+      "oklchDesc": "PolyUI uses OKLCH instead of HEX or HSL. OKLCH lightness (L) is perceptually uniform — the same L value looks equally bright across hues, making design systems more predictable.",
+      "motionTokensHeading": "Motion Tokens",
+      "code": {
+        "commentBackground": "Background & Surface",
+        "commentForeground": "Text",
+        "commentPrimary": "Brand color",
+        "commentAmber": "amber",
+        "commentBorder": "Border",
+        "commentRadius": "Radius",
+        "commentBlueTheme": "Switch to blue theme",
+        "commentLargerRadius": "Larger radius",
+        "commentLLabel": "L: 0-1 (lightness)",
+        "commentCLabel": "C: 0-0.4 (chroma)",
+        "commentHLabel": "H: 0-360 (hue, 55 = amber)",
+        "commentAlpha": "With alpha",
+        "commentUsageExample": "Usage example"
+      }
+    },
+    "toggle": {
+      "title": "Toggle",
+      "description": "A two-state toggle button (pressed/unpressed) with default and outline variants, and sm, default, lg sizes.",
+      "props": {
+        "variant": "Visual variant of the toggle.",
+        "size": "Toggle size.",
+        "pressed": "Controlled pressed state.",
+        "onPressedChange": "Callback when pressed state changes.",
+        "defaultPressed": "Uncontrolled initial pressed state.",
+        "disabled": "Disable toggle interaction."
+      },
+      "preview": {
+        "bold": "Bold",
+        "italic": "Italic",
+        "small": "Small",
+        "default": "Default",
+        "large": "Large"
+      },
+      "controlled": {
+        "active": "Active",
+        "inactive": "Inactive"
+      }
+    },
+    "checkbox": {
+      "title": "Checkbox",
+      "description": "Allows users to select one or more items from a set. Supports checked, unchecked, and indeterminate states with full WAI-ARIA Checkbox compliance.",
+      "usageNote": "The most basic checkbox. Use checked and onCheckedChange for controlled mode.",
+      "withLabelTitle": "With Label",
+      "withLabelNote": "Associate a label via id and htmlFor so clicking the text toggles the checkbox.",
+      "indeterminateTitle": "Indeterminate State",
+      "indeterminateNote": "When only some children in a list are checked, the parent checkbox should show the indeterminate state (dash icon).",
+      "disabledNote": "The disabled prop applies to both checked and unchecked states, blocking all interaction.",
+      "example": {
+        "termsLabel": "I agree to the terms of service",
+        "optionA": "Option A",
+        "optionB": "Option B",
+        "optionC": "Option C",
+        "selectAll": "Select all",
+        "uncheckedDisabled": "Unchecked (disabled)",
+        "checkedDisabled": "Checked (disabled)"
+      },
+      "props": {
+        "checked": "Whether the checkbox is checked",
+        "onCheckedChange": "Callback when the checked state changes",
+        "disabled": "Whether the checkbox is disabled",
+        "indeterminate": "Indeterminate state, typically used when only some children are selected"
+      }
+    },
+    "docsIndex": {
+      "badge": "Cross-Framework Design System",
+      "title": "PolyUI Docs",
+      "sub": "One token set, one variants recipe — React, Vue, Svelte, and Solid. Same props, same appearance, same accessibility behavior across all four.",
+      "feat1Title": "Three-Layer Architecture",
+      "feat1Body": "Tokens → Recipes → Adapters. Design decisions written once, synced across all four frameworks.",
+      "feat2Title": "token.css Theming",
+      "feat2Body": "Override all design tokens by editing one CSS file. Changes take effect at runtime — zero rebuild.",
+      "feat3Title": "shadcn-style CLI",
+      "feat3Body": "pnpm dlx shadcn add button. You own the code — eject anytime.",
+      "startDesc": "Install PolyUI and add your first component",
+      "goInstall": "Installation guide →",
+      "goInstallSub": "Framework setup, fonts, Tailwind v4",
+      "browseComponents": "Browse components →",
+      "browseComponentsSub": "54 cross-framework aligned UI components",
+      "quickTitle": "Up and running in 5 minutes",
+      "codeComment": "# Install dependencies"
+    },
+    "input": {
+      "title": "Input",
+      "description": "A single-line text input supporting multiple types, disabled state, and error state. Composes naturally with Label.",
+      "usageDescription": "Import Input and control basic behavior via the type and placeholder props.",
+      "basicPlaceholder": "Type something...",
+      "labelEmail": "Email",
+      "withLabelTitle": "With Label",
+      "withLabelDescription": "Associate a Label with the Input via id and htmlFor so clicking the label focuses the input.",
+      "disabledPlaceholder": "This field is disabled",
+      "disabledDescription": "Set the disabled prop to prevent all interaction. The input is visually dimmed to indicate its inactive state.",
+      "errorPlaceholder": "Enter your email",
+      "errorMessage": "Please enter a valid email address",
+      "errorStateTitle": "Error State",
+      "errorStateDescription": "Set aria-invalid=\"true\" to trigger the error styles. Pair with a role=\"alert\" message to surface validation feedback to users.",
+      "props": {
+        "value": {
+          "description": "The controlled value of the input."
+        },
+        "onChange": {
+          "description": "Callback fired when the input value changes."
+        },
+        "type": {
+          "description": "The input type, which determines keyboard behavior and content validation."
+        },
+        "placeholder": {
+          "description": "Placeholder text shown when the input is empty."
+        },
+        "disabled": {
+          "description": "Disables the input, preventing all interaction and reducing visual opacity."
+        },
+        "ariaInvalid": {
+          "description": "Marks the input as invalid, triggering error styles and communicating validation failure to screen readers."
+        }
+      }
+    },
+    "progress": {
+      "title": "Progress",
+      "description": "A linear progress indicator for displaying task completion percentage. Supports static values, labeled steps, and dynamic updates.",
+      "withLabel": {
+        "title": "With Label",
+        "description": "Display a step name and percentage above each bar, useful for tracking multi-step task progress."
+      },
+      "differentValues": {
+        "title": "Different Values",
+        "description": "Progress accepts a value between 0 and 100 to visually represent completion at any stage."
+      },
+      "dynamic": {
+        "title": "Dynamic Progress",
+        "description": "Drive the value from a timer or async state to animate the progress bar in real time."
+      },
+      "example": {
+        "uploading": "Uploading",
+        "step1": "Install dependencies",
+        "step2": "Compile source",
+        "step3": "Deploy"
+      },
+      "props": {
+        "value": "Current progress value, between 0 and max.",
+        "max": "Maximum progress value. Defaults to 100.",
+        "className": "Additional CSS class names."
+      }
+    },
+    "select": {
+      "title": "Select",
+      "description": "A dropdown selector with disabled item support and full keyboard navigation, built on Base UI Select.",
+      "usage": {
+        "description": "Compose Select, SelectTrigger, SelectContent, and SelectItem to build a dropdown selector."
+      },
+      "disabledItem": {
+        "title": "Disabled Item",
+        "description": "Set disabled on a SelectItem to prevent it from being selected. Disabled items remain visible in the list but are not interactive."
+      },
+      "disabledSelect": {
+        "title": "Disabled Select",
+        "description": "Set disabled on the Select root to disable the entire selector, preventing the user from opening the dropdown."
+      },
+      "example": {
+        "placeholder": "Select a fruit",
+        "apple": "Apple",
+        "banana": "Banana",
+        "cherry": "Cherry",
+        "planPlaceholder": "Select a plan",
+        "free": "Free",
+        "pro": "Pro",
+        "enterprise": "Enterprise",
+        "disabledPlaceholder": "Select an option"
+      },
+      "props": {
+        "title": "Props — Select"
+      },
+      "prop": {
+        "value": {
+          "description": "The currently selected value (controlled)."
+        },
+        "onValueChange": {
+          "description": "Callback fired when the selected value changes."
+        },
+        "disabled": {
+          "description": "Disables the entire select, preventing user interaction."
+        },
+        "placeholder": {
+          "description": "Placeholder text shown in the trigger when no value is selected."
+        }
+      },
+      "itemProps": {
+        "title": "Props — SelectItem"
+      },
+      "itemProp": {
+        "value": {
+          "description": "The value of this item. Required for identification and controlled binding."
+        },
+        "disabled": {
+          "description": "Disables this item. It remains visible in the list but cannot be selected."
+        }
+      }
+    },
+    "switch": {
+      "title": "Switch",
+      "description": "A toggle control for switching between two states. Supports controlled mode with full WAI-ARIA Switch compliance.",
+      "usage": {
+        "description": "Use checked and onCheckedChange for controlled mode."
+      },
+      "withLabel": {
+        "title": "With Label",
+        "description": "Associate a label via id and htmlFor so clicking the text toggles the switch."
+      },
+      "label": {
+        "on": "Enabled",
+        "off": "Disabled"
+      },
+      "disabled": {
+        "description": "The disabled prop applies to both on and off states, blocking all interaction.",
+        "labelOn": "Enabled (disabled)",
+        "labelOff": "Disabled (disabled)"
+      },
+      "props": {
+        "checked": "Whether the switch is on",
+        "onCheckedChange": "Callback when the checked state changes",
+        "disabled": "Whether the switch is disabled"
+      }
+    },
+    "textarea": {
+      "title": "Textarea",
+      "description": "A multi-line text input with support for controlled mode, disabled state, and custom row count.",
+      "basic": {
+        "description": "Use the Textarea component to render a multi-line text input. Set a placeholder via the placeholder prop.",
+        "placeholder": "Enter text here..."
+      },
+      "controlled": {
+        "title": "Controlled",
+        "description": "Use value and onChange to fully control the input content, enabling features like character count.",
+        "placeholder": "Up to 200 characters"
+      },
+      "disabled": {
+        "description": "Set the disabled prop to prevent user input and apply a reduced-opacity visual treatment.",
+        "placeholder": "This field is disabled"
+      },
+      "rows": {
+        "title": "Custom Rows",
+        "description": "Use the rows prop to control the initial visible height of the textarea. Defaults to 5.",
+        "rows2": "2 rows tall",
+        "rows5": "5 rows tall (default)",
+        "rows10": "10 rows tall"
+      },
+      "props": {
+        "value": "The controlled text content of the textarea.",
+        "onChange": "Callback fired when the text content changes.",
+        "placeholder": "Placeholder text shown when the textarea is empty.",
+        "disabled": "Disables the textarea, preventing interaction and reducing visual opacity.",
+        "rows": "Initial visible row count. Defaults to 5."
+      }
+    },
+    "tooltip": {
+      "title": "Tooltip",
+      "description": "A popup that displays additional information when hovering over an element. Supports four placement directions and customizable delay.",
+      "usageDescription": "Compose Tooltip, TooltipTrigger, and TooltipContent to build a tooltip. Wrap your app root with TooltipProvider once.",
+      "basicHoverButton": "Hover me",
+      "basicTooltipText": "This is a tooltip",
+      "sidesTitle": "Sides",
+      "sidesDescription": "Control the placement of the tooltip with the side prop on TooltipContent. Supports top, right, bottom, and left.",
+      "sidesFrom": "Tooltip from",
+      "delayTitle": "Delay Duration",
+      "delayDescription": "Use delayDuration to control how long the user must hover before the tooltip appears. Set it to 0 for instant display.",
+      "delayInstant": "Instant",
+      "delay500ms": "500ms delay",
+      "delay1s": "1s delay",
+      "providerNote": "import { TooltipProvider } from \"@polyui/react\";\n\n// Wrap your app root with TooltipProvider\n<TooltipProvider>\n  <App />\n</TooltipProvider>",
+      "providerWarningTitle": "TooltipProvider required",
+      "providerWarningBody": "Tooltip relies on context from TooltipProvider. Wrap your app root (e.g. layout.tsx or App.tsx) once — you do not need a separate provider for each Tooltip.",
+      "tooltipPropsTitle": "Props — Tooltip",
+      "contentPropsTitle": "Props — TooltipContent",
+      "providerPropsTitle": "Props — TooltipProvider",
+      "propDelayDurationDesc": "Milliseconds of hover time before the tooltip opens.",
+      "propSideDesc": "Preferred side of the trigger to render the tooltip against.",
+      "propSideOffsetDesc": "Distance in pixels between the tooltip and the trigger element.",
+      "propSkipDelayDesc": "Maximum time window (ms) in which moving between tooltips skips the delay.",
+      "propProviderDelayDesc": "Global default hover delay in milliseconds, overridable per Tooltip via delayDuration."
+    }
+  },
+  "ui": {
+    "componentPreview": {
+      "heading": "Component Preview",
+      "description": "A focused preview of base React components for verifying token consistency, variants, interaction primitives, and documentation styles."
+    }
+  },
+  "langSwitcher": {
+    "switchLabel": "中文",
+    "short": "EN",
+    "full": "English"
+  },
+  "demos": {
+    "avatars": {
+      "sectionSizes": "Sizes",
+      "sectionShapeStyle": "Shape & Style",
+      "sectionStatus": "Status",
+      "sectionActionsBadges": "Actions & Badges",
+      "sectionGroups": "Groups"
+    },
+    "checkbox": {
+      "checked": "Checked",
+      "unchecked": "Unchecked"
+    },
+    "sonners": {
+      "msg": {
+        "actionCompleted": "Action completed successfully!",
+        "errorProcessing": "Oops, there was an error processing your request.",
+        "warningCheck": "Warning: Please check the entered data.",
+        "infoNote": "This is for your information, please note.",
+        "eventCreated": "Event is created",
+        "eventDescription": "Friday, August 15, 2025 at 9:00 AM",
+        "orderPlaced": "Your order has been successfully placed, and your parcel is on its way.",
+        "undo": "Undo",
+        "loading": "Loading...",
+        "promiseSuccess": "Toast has been added successfully!",
+        "promiseError": "Oops, there was an error adding the toast."
+      },
+      "btn": {
+        "default": "Default",
+        "success": "Success",
+        "error": "Error",
+        "warning": "Warning",
+        "info": "Info",
+        "withDescription": "With Description",
+        "withIcon": "With Icon",
+        "closable": "Closable",
+        "withAction": "With Action",
+        "promise": "Promise",
+        "softInfo": "Soft Info",
+        "softSuccess": "Soft Success",
+        "softWarning": "Soft Warning",
+        "softDestructive": "Soft Destructive",
+        "outlineInfo": "Outline Info",
+        "outlineSuccess": "Outline Success",
+        "outlineWarning": "Outline Warning",
+        "outlineDestructive": "Outline Destructive",
+        "solidInfo": "Solid Info",
+        "solidSuccess": "Solid Success",
+        "solidWarning": "Solid Warning",
+        "solidDestructive": "Solid Destructive"
+      },
+      "section": {
+        "basicTypes": "Basic Types",
+        "withDescription": "With Description",
+        "withIcon": "With Icon",
+        "closable": "Closable",
+        "withAction": "With Action",
+        "promise": "Promise",
+        "positions": "Positions",
+        "soft": "Soft",
+        "outline": "Outline",
+        "solid": "Solid"
+      }
+    },
+    "tooltip": {
+      "trigger": "Hover to see tooltip",
+      "content": "This is a tooltip"
+    },
+    "alerts": {
+      "sectionBasic": "Basic",
+      "sectionOutlineColored": "Outline Colored",
+      "sectionSoft": "Soft",
+      "sectionSolid": "Solid",
+      "sectionSpecial": "Special",
+      "newMessage": "New message!",
+      "unreadMessages": "12 unread messages. Tap to see.",
+      "saraReplied": "Sara has replied on the uploaded image.",
+      "avatarHr": "HR",
+      "btnOpen": "Open",
+      "btnLink": "Link",
+      "creatingAccount": "Creating your account",
+      "fillDetails": "Fill in your details to get started.",
+      "verifyEmail": "Verify your email to activate your account",
+      "confirmationSent": "We've sent a confirmation link to your inbox. Check your email to complete the sign-up.",
+      "accountCreated": "Account created successfully",
+      "allSet": "You are all set! You can now log in and start exploring your dashboard.",
+      "passwordWeak": "Your password is too weak",
+      "passwordTip": "Try using a mix of uppercase letters, numbers, and symbols for better security.",
+      "somethingWrong": "Something went wrong!",
+      "paymentFailed": "Unable to process your payment.",
+      "fileTypeTitle": "File Should be PDF, DOCX, JPG, or PNG.",
+      "fileTypeDesc": "If the file type is not one of this than we can't get your files",
+      "fileTypesAllowed": "Only certain file types are allowed",
+      "fileTypesDesc": "You can upload PDF, DOCX, JPG, or PNG files up to 20MB.",
+      "fileUploaded": "File uploaded successfully",
+      "fileUploadedDesc": "Your document has been saved and is now available in your files.",
+      "fileTooLarge": "This file might be too large",
+      "fileTooLargeDesc": "Uploading large files may take longer or fail. Consider compressing it first.",
+      "uploadFailed": "Upload failed",
+      "uploadFailedDesc": "Something went wrong. Please try again or use a different file format.",
+      "editingProfile": "Editing your profile",
+      "editingProfileDesc": "Changes won't be saved until you click \"Update.\"",
+      "profileUpdated": "Profile updated",
+      "profileUpdatedDesc": "Your changes have been saved successfully.",
+      "detailsMissing": "Some details are missing",
+      "detailsMissingDesc": "Complete your profile to get the best experience.",
+      "profileVisible": "Your profile is visible",
+      "profileVisibleDesc": "Anyone can view your basic information.",
+      "couldntSave": "Couldn't save changes",
+      "couldntSaveDesc": "Please try again or reload the page.",
+      "fileVirus": "This file contains virus!",
+      "newUpdate": "A new update is available",
+      "newUpdateDesc": "Includes the new dashboard view. Pages and exports will now load faster.",
+      "btnSkipUpdate": "Skip this update",
+      "btnInstallNow": "Install now",
+      "uploadingFile": "Uploading 'Img-234.png'",
+      "uploadingFileDesc": "Please wait while we upload your image.",
+      "requestApproved": "Your request to join the team is approved.",
+      "requestDenied": "Your request to join the team is denied.",
+      "systemNotification": "System Notification",
+      "systemNotificationDesc": "You have 3 unread messages. Click to view details."
+    },
+    "calendar": {
+      "selected": "Selected: "
+    },
+    "carousel": {
+      "slide1": "Slide 1",
+      "slide2": "Slide 2",
+      "slide3": "Slide 3",
+      "slide4": "Slide 4",
+      "slide5": "Slide 5"
+    },
+    "collapsible": {
+      "title": "Installed Dependencies",
+      "collapse": "Collapse",
+      "expand": "Expand"
+    },
+    "combobox": {
+      "placeholder": "Select framework...",
+      "empty": "No results found."
+    },
+    "command": {
+      "placeholder": "Search commands...",
+      "empty": "No commands found.",
+      "groupSuggestions": "Suggestions",
+      "itemCalendar": "Calendar",
+      "itemEmoji": "Emoji Search",
+      "itemCalculator": "Calculator",
+      "groupSettings": "Settings",
+      "itemProfile": "Profile",
+      "itemBilling": "Billing",
+      "itemSettings": "Settings"
+    },
+    "dialog": {
+      "trigger": "Open Dialog",
+      "title": "Confirm Action",
+      "description": "This action cannot be undone. Are you sure you want to continue?",
+      "cancel": "Cancel",
+      "confirm": "Confirm"
+    },
+    "hovercard": {
+      "description": "A multi-framework UI component library for the modern web, supporting React, Vue, Svelte, and Solid.",
+      "joined": "Joined January 2024"
+    },
+    "select": {
+      "placeholder": "Select framework"
+    },
+    "sheet": {
+      "title": "Side Sheet",
+      "description": "A drawer panel sliding in from the {side} side, suitable for forms or navigation content.",
+      "body": "Place your content here.",
+      "close": "Close"
+    },
+    "slider": {
+      "default_value": "Default value 40",
+      "range_value": "Range [20, 70]",
+      "disabled": "Disabled"
+    },
+    "sonner": {
+      "defaultMsg": "This is a default notification",
+      "defaultBtn": "Default",
+      "successMsg": "Operation completed successfully!",
+      "successBtn": "Success",
+      "errorMsg": "Operation failed, please try again.",
+      "errorBtn": "Error",
+      "warningMsg": "Please note, this action cannot be undone.",
+      "warningBtn": "Warning",
+      "infoMsg": "System maintenance scheduled for tonight.",
+      "infoBtn": "Info",
+      "promiseLoading": "Loading...",
+      "promiseSuccess": "Loaded successfully!",
+      "promiseError": "Load failed"
+    },
+    "switch": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "switchs": {
+      "notificationsOn": "Notifications on",
+      "notificationsOff": "Notifications off",
+      "marketingEmails": "Marketing emails",
+      "twoFactor": "Two-factor authentication",
+      "pushNotifications": "Push notifications",
+      "pushNotificationsDesc": "Receive push notifications on your device.",
+      "weeklyDigest": "Weekly digest",
+      "weeklyDigestDesc": "Get a summary of activity every Monday.",
+      "darkMode": "Dark mode",
+      "darkModeDesc": "Use the dark theme across the interface.",
+      "smallSwitch": "Small switch",
+      "offDisabled": "Off (disabled)",
+      "onDisabled": "On (disabled)",
+      "yes": "Yes",
+      "no": "No",
+      "toggleSwitch": "Toggle switch",
+      "toggleSwitchLabel": "Toggle switch label",
+      "toggleDarkLight": "Toggle between dark and light mode",
+      "backup": "Backup",
+      "backupDesc": "Backup every file from your project.",
+      "googleCloudBackup": "Google Cloud Backup",
+      "googleCloudBackupDesc": "Backup every picture, video and PDFs.",
+      "connectGitHub": "Connect with GitHub",
+      "connectGitHubDesc": "Access your projects direct from GitHub.",
+      "webDevelopment": "Web Development",
+      "dataAnalysis": "Data Analysis",
+      "graphicDesign": "Graphic Design",
+      "preferredField": "Switch to your preferred field:",
+      "googleIcon": "Google Icon",
+      "githubIcon": "GitHub Icon",
+      "ariaDefaultOutline": "Default outline Switch",
+      "ariaDestructive": "Destructive Switch",
+      "ariaSuccessOutline": "Success outline Switch",
+      "ariaInfoOutline": "Info outline Switch",
+      "ariaWarningOutline": "Warning outline Switch",
+      "ariaGradient": "Gradient Switch",
+      "ariaIconIndicators": "Switch with icon indicators",
+      "ariaPermanentIndicators": "Switch with permanent icon indicators",
+      "ariaSquarePermanent": "Square switch with permanent text indicators",
+      "sectionDefault": "Default",
+      "sectionWithLabel": "With Label",
+      "sectionWithDescription": "With Description",
+      "sectionSmallSize": "Small Size",
+      "sectionDisabled": "Disabled",
+      "sectionOutlineColors": "Outline / Colors",
+      "sectionGradient": "Gradient",
+      "sectionToggleLabel": "Toggle Label",
+      "sectionDualToggleLabel": "Dual Toggle Label",
+      "sectionIconLabel": "Icon Label",
+      "sectionDualIconLabel": "Dual Icon Label",
+      "sectionIconIndicator": "Icon Indicator",
+      "sectionPermanentIndicator": "Permanent Indicator",
+      "sectionSquarePermanentIndicator": "Square Permanent Indicator",
+      "sectionCardWithIcon": "Card with Icon",
+      "sectionCardWithGoogle": "Card with Google",
+      "sectionCardWithGitHub": "Card with GitHub",
+      "sectionListGroup": "List Group"
+    },
+    "tabss": {
+      "sectionDefault": "Default",
+      "sectionWithIcons": "With Icons",
+      "sectionWithBadge": "With Badge",
+      "sectionSolidPills": "Solid Pills",
+      "sectionOutlinedPills": "Outlined Pills",
+      "sectionUnderline": "Underline",
+      "sectionSharp": "Sharp",
+      "sectionLifted": "Lifted",
+      "sectionCustom": "Custom",
+      "sectionCustomUnderline": "Custom Underline",
+      "sectionVertical": "Vertical",
+      "sectionVerticalUnderline": "Vertical Underline",
+      "sectionVerticalSoft": "Vertical Soft",
+      "sectionVerticalSolid": "Vertical Solid",
+      "sectionVerticalWithIcons": "Vertical with Icons",
+      "sectionVerticalWithBadge": "Vertical with Badge"
+    },
+    "textareas": {
+      "sectionBasic": "Basic",
+      "sectionWithLabel": "With Label",
+      "sectionInvalid": "Invalid",
+      "sectionPlaceholder": "Placeholder",
+      "sectionDisabled": "Disabled",
+      "sectionReadOnly": "Read Only",
+      "sectionWithButton": "With Button",
+      "sectionAutoGrow": "Auto Grow",
+      "sectionFilled": "Filled",
+      "sectionSizes": "Sizes",
+      "sectionStartIcon": "Start Icon",
+      "sectionEndIcon": "End Icon",
+      "sectionOverlappingLabel": "Overlapping Label",
+      "sectionFloatingLabel": "Floating Label",
+      "sectionInsetLabel": "Inset Label",
+      "sectionNoResize": "No Resize",
+      "sectionCharCount": "Character Count",
+      "labelWithLabel": "Textarea with label",
+      "labelInvalid": "Invalid Textarea",
+      "labelPlaceholder": "Textarea with placeholder",
+      "labelDisabled": "Disabled textarea",
+      "labelReadOnly": "Read only textarea",
+      "labelWithButton": "Textarea with button",
+      "labelAutoGrow": "Auto growing textarea",
+      "labelFilled": "Filled Textarea",
+      "labelStartIcon": "Textarea with start icon",
+      "labelEndIcon": "Textarea with end icon",
+      "labelOverlapping": "Textarea with overlapping label",
+      "labelFloating": "Textarea with floating label",
+      "labelInset": "Textarea with inset label",
+      "labelNoResize": "No resize textarea",
+      "labelCharCount": "Textarea with characters left",
+      "placeholderMessage": "Type your message here.",
+      "placeholderFeedback": "Type your feedback here",
+      "placeholderEnterMessage": "Enter your message...",
+      "placeholderAddress": "Address",
+      "placeholderSmall": "Small Textarea",
+      "placeholderMedium": "Default (Medium) Textarea",
+      "placeholderLarge": "Large Textarea",
+      "errorFeedbackUseful": "Your feedback is useful for us.",
+      "helperCharsLeft": "characters left"
+    },
+    "tooltips": {
+      "triggerDefault": "Default",
+      "triggerError": "Error",
+      "triggerIcon": "Icon",
+      "triggerContent": "Content",
+      "triggerRounded": "Rounded",
+      "triggerAvatar": "Avatar",
+      "triggerBadge": "Badge",
+      "contentDefault": "This is a simple tooltip",
+      "contentError": "This is an error tooltip",
+      "contentIcon": "This tooltip has an icon",
+      "contentRichTitle": "Accessibility First",
+      "contentRichBody": "Tooltips should supplement the UI, not hide critical information. Ensure all important content is visible without requiring tooltip interaction.",
+      "contentOnSide": "Tooltip on {side}",
+      "contentRounded": "This tooltip is rounded",
+      "avatarAlt": "Hallie Richards",
+      "avatarName": "Hallie Richards",
+      "contentBadgeText": "Team plan: $99/month per user.",
+      "contentBadgeLabel": "Trending",
+      "sectionDefault": "Default",
+      "sectionError": "Error",
+      "sectionWithIcon": "With Icon",
+      "sectionRichContent": "Rich Content",
+      "sectionDirections": "Directions",
+      "sectionRounded": "Rounded",
+      "sectionWithAvatar": "With Avatar",
+      "sectionWithBadge": "With Badge"
+    },
+    "tables": {
+      "sectionDefault": "Default",
+      "sectionBordered": "Bordered",
+      "sectionRounded": "Rounded",
+      "sectionVerticalLines": "Vertical Lines",
+      "sectionNoBorder": "No Border",
+      "sectionStripedRows": "Striped Rows",
+      "sectionStripedColumns": "Striped Columns",
+      "sectionHighlightedRow": "Highlighted Row",
+      "sectionWithAvatar": "With Avatar",
+      "sectionSelectableRows": "Selectable Rows",
+      "sectionStickyColumn": "Sticky Column",
+      "sectionVertical": "Vertical",
+      "sectionProductWithActions": "Product with Actions",
+      "captionDefault": "Default table.",
+      "captionBordered": "Bordered table.",
+      "captionRounded": "Rounded corner table",
+      "captionVerticalLines": "Table with vertical lines.",
+      "captionNoBorder": "Table without border.",
+      "captionStripedRows": "Striped rows table.",
+      "captionStripedColumns": "Striped columns table.",
+      "captionHighlightedRow": "Highlight row table.",
+      "captionWithAvatar": "Table with avatar",
+      "captionSelectableRows": "Table with row selection",
+      "captionStickyColumn": "Sticky column table",
+      "captionVertical": "Vertical table",
+      "captionProductWithActions": "Product Table"
+    },
+    "dropdownmenus": {
+      "sectionBasicWithSubmenu": "Basic with Submenu",
+      "sectionUserSwitcher": "User Switcher",
+      "sectionEditMenu": "Edit Menu (Icon + Description)",
+      "sectionUserAccountMenu": "User Account Menu",
+      "sectionUserProfileLabel": "User Profile Label",
+      "sectionWithDestructive": "With Destructive Item",
+      "sectionWithShortcuts": "With Keyboard Shortcuts",
+      "sectionTaskPriority": "Task Priority",
+      "sectionWithIcons": "With Icons",
+      "sectionCheckboxItems": "Checkbox Items",
+      "sectionRadioGroup": "Radio Group",
+      "sectionChatList": "Chat List (Avatar + Badge)",
+      "sectionContactList": "Contact List (Avatar + Action)",
+      "sectionMeetingSchedule": "Meeting Schedule",
+      "sectionSlideLeft": "Slide Left Animation",
+      "sectionSlideUp": "Slide Up Animation",
+      "labelPrivacy": "Privacy"
+    },
+    "selects": {
+      "sectionNativeDefault": "Native Select Default",
+      "sectionNativeWithPlaceholder": "Native Select with Placeholder",
+      "sectionNativeWithIcon": "Native Select with Icon",
+      "sectionNativeWithHelperText": "Native Select with Helper Text",
+      "sectionNativeWithError": "Native Select with Error",
+      "sectionNativeRequired": "Native Select Required",
+      "sectionNativeWithOptionGroups": "Native Select with Option Groups",
+      "sectionNativeOverlappingLabel": "Native Select Overlapping Label",
+      "sectionNativeInsetLabel": "Native Select Inset Label",
+      "sectionDefault": "Default",
+      "sectionWithPlaceholder": "With Placeholder",
+      "sectionWithIcon": "With Icon",
+      "sectionWithHelperText": "With Helper Text",
+      "sectionWithError": "With Error",
+      "sectionSizes": "Sizes",
+      "sectionColoredBorder": "Colored Border",
+      "sectionBackgroundColor": "Background Color",
+      "sectionGhost": "Ghost",
+      "sectionDisabled": "Disabled",
+      "sectionDisabledOptions": "Disabled Options",
+      "sectionRequired": "Required",
+      "sectionWithOptionGroups": "With Option Groups",
+      "sectionWithSeparator": "With Separator",
+      "sectionOverlappingLabel": "Overlapping Label",
+      "sectionInsetLabel": "Inset Label",
+      "sectionTimezone": "Timezone",
+      "sectionOptionsWithIcon": "Options with Icon",
+      "sectionWithLeadingText": "With Leading Text",
+      "sectionStatus": "Status",
+      "sectionWithFlags": "With Flags",
+      "sectionWithAvatars": "With Avatars",
+      "sectionNativeMultiple": "Native Multiple",
+      "sectionSlideIn": "Slide-in Animation",
+      "sectionZoomIn": "Zoom-in Animation",
+      "labelNativeDefault": "Native select default",
+      "labelNativeWithPlaceholder": "Native select with placeholder",
+      "labelNativeWithIcon": "Native select with icon",
+      "labelNativeWithHelperText": "Native select with helper text",
+      "labelNativeWithError": "Native select with error",
+      "labelNativeRequired": "Required native select",
+      "labelNativeWithOptionGroups": "Native select with option groups",
+      "labelNativeOverlapping": "Native select with overlapping label",
+      "labelNativeInset": "Native select with inset label",
+      "labelDefault": "Default select",
+      "labelWithPlaceholder": "Select with placeholder",
+      "labelWithIcon": "Select with icon",
+      "labelWithHelperText": "Select with helper text",
+      "labelWithError": "Select with error",
+      "labelColoredBorder": "Select with colored border and ring",
+      "labelBackgroundColor": "Select with background color",
+      "labelGhost": "Ghost Select",
+      "labelDisabled": "Disabled select",
+      "labelDisabledOptions": "Disabled options select",
+      "labelRequired": "Required select",
+      "labelWithOptionGroups": "Select with options groups",
+      "labelWithSeparator": "Select with separator",
+      "labelOverlapping": "Select with overlapping label",
+      "labelInset": "Select with inset label",
+      "labelTimezone": "Timezone Select",
+      "labelOptionsWithIcon": "Select option with icon",
+      "labelWithLeadingText": "Select with leading text",
+      "labelStatus": "Status select",
+      "labelWithFlags": "Options with flag",
+      "labelWithAvatars": "Options with avatar",
+      "labelNativeMultiple": "Native multiple select",
+      "labelSlideIn": "Select menu slide-in from bottom",
+      "labelZoomIn": "Select menu zoom-in",
+      "labelImpersonateUser": "Impersonate user",
+      "placeholderSelectGender": "Please select a gender",
+      "placeholderPickMovie": "Pick your favorite movie",
+      "placeholderSelectFruit": "Select a fruit",
+      "placeholderSelectTime": "Select time",
+      "placeholderSelectFramework": "Select framework",
+      "placeholderSelectCity": "Select city",
+      "placeholderSelectPayment": "Select payment method",
+      "placeholderSelectTimezone": "Select a timezone",
+      "placeholderSelectMusicGenre": "Select a music genre",
+      "placeholderSelectMovie": "Select a movie",
+      "placeholderSelectStatus": "Select status",
+      "placeholderSelectLanguage": "Select a language",
+      "placeholderSmallSelect": "Small select",
+      "placeholderDefaultSelect": "Default select",
+      "placeholderLargeSelect": "Large select",
+      "helperTextCity": "Could you share which city you're based in?",
+      "errorInvalidOption": "Selected option is invalid",
+      "leadingTextFavoriteMovie": "Favorite Movie:"
+    },
+    "radiogroups": {
+      "sectionDefault": "Default",
+      "sectionHorizontal": "Horizontal",
+      "sectionColors": "Colors",
+      "sectionSizes": "Sizes",
+      "sectionDashed": "Dashed",
+      "sectionSolid": "Solid",
+      "sectionWithDescription": "With Description",
+      "sectionChipSizeSelector": "Chip / Size Selector",
+      "sectionListGroup": "List Group",
+      "sectionSplitListGroup": "Split List Group",
+      "sectionCardRadio": "Card Radio",
+      "sectionCardRadioWithBorder": "Card Radio with Border",
+      "sectionCardVertical": "Card Vertical",
+      "labelHigherSecondary": "Higher Secondary",
+      "labelGraduation": "Graduation",
+      "labelPostGraduation": "Post Graduation",
+      "labelBeginner": "Beginner",
+      "labelIntermediate": "Intermediate",
+      "labelAdvanced": "Advanced",
+      "labelDestructive": "Destructive",
+      "labelSuccess": "Success",
+      "labelInfo": "Info",
+      "labelSizeDefault": "Default",
+      "labelSizeMedium": "Medium",
+      "labelSizeLarge": "Large",
+      "labelStandardShipping": "Standard Shipping",
+      "labelExpressDelivery": "Express Delivery",
+      "labelOvernightShipping": "Overnight Shipping",
+      "labelLightTheme": "Light Theme",
+      "labelDarkTheme": "Dark Theme",
+      "labelSystemDefault": "System Default",
+      "labelBasicPlan": "Basic Plan",
+      "descBasicPlan": "Perfect for individuals just getting started",
+      "labelProPlan": "Pro Plan",
+      "descProPlan": "Advanced features for power users and small teams",
+      "labelEnterprisePlan": "Enterprise Plan",
+      "descEnterprisePlan": "Custom solutions for large organizations",
+      "legendSelectShoeSize": "Select Shoe Size:",
+      "badgeBestSeller": "Best Seller",
+      "descCardBasic": "Get 1 project with 1 teams members.",
+      "descCardPremium": "Get 5 projects with 5 team members."
+    },
+    "sectionTitles": {
+      "3d-hover": "3D Hover",
+      "about-card": "About Card",
+      "actions": "Actions",
+      "actionsBadges": "Actions & Badges",
+      "active-highlight": "Active Highlight",
+      "alignment": "Alignment",
+      "animated": "Animated",
+      "animated-todo": "Animated Todo",
+      "animations": "Animations",
+      "as-child": "As Child",
+      "auto-grow": "Auto Grow",
+      "background-color": "Background Color",
+      "badge": "Badge",
+      "badge-style": "Badge Style",
+      "basic": "Basic",
+      "basic-usage": "Basic Usage",
+      "bordered": "Bordered",
+      "both-addons": "Both Addons",
+      "bottom-image": "Bottom Image",
+      "box": "Box",
+      "card": "Card",
+      "card-radio": "Card Radio",
+      "card-radio-with-border": "Card Radio with Border",
+      "card-vertical": "Card Vertical",
+      "character-count": "Character Count",
+      "character-limit": "Character Limit",
+      "characters-left": "Characters Left",
+      "chat-list": "Chat List",
+      "checkboxes": "Checkboxes",
+      "checkout": "Checkout",
+      "chip": "Chip",
+      "clear": "Clear",
+      "closable": "Closable",
+      "color": "Color",
+      "colored-border": "Colored Border",
+      "colors": "Colors",
+      "confetti": "Confetti",
+      "contact-list": "Contact List",
+      "country-flag": "Country Flag",
+      "custom": "Custom",
+      "custom-check-icon": "Custom Check Icon",
+      "custom-colors": "Custom Colors",
+      "custom-icons": "Custom Icons",
+      "custom-underline": "Custom Underline",
+      "custom-width": "Custom Width",
+      "dashed": "Dashed",
+      "date": "Date",
+      "default": "Default",
+      "delete-confirm": "Delete Confirm",
+      "description": "With Description",
+      "destructive": "Destructive",
+      "dialog": "Dialog",
+      "different-values": "Different Values",
+      "directions": "Directions",
+      "disabled": "Disabled",
+      "disabled-options": "Disabled Options",
+      "dismissible-action": "Dismissible Action",
+      "dot-separator": "Dot Separator",
+      "download": "Download",
+      "download-progress": "Download Progress",
+      "dropdown-merge": "Dropdown Merge",
+      "edit-menu": "Edit Menu",
+      "ellipsis-tooltip": "Ellipsis Tooltip",
+      "end-button-joined": "End Button Joined",
+      "end-icon": "End Icon",
+      "end-inline-button": "End Inline Button",
+      "end-select": "End Select",
+      "end-text-addon": "End Text Addon",
+      "error": "Error",
+      "faq": "FAQ",
+      "feedback": "Feedback",
+      "file": "File",
+      "file-tree": "File Tree",
+      "filled": "Filled",
+      "filled-header": "Filled Header",
+      "filled-icons": "Filled Icons",
+      "filter": "Filter",
+      "flip": "Flip Controls",
+      "floating-label": "Floating Label",
+      "form": "Form",
+      "ghost": "Ghost",
+      "ghost-nav": "Ghost Navigation",
+      "gradient": "Gradient",
+      "group": "Group",
+      "grouped": "Grouped",
+      "groups": "Groups",
+      "helper-text": "Helper Text",
+      "highlighted-row": "Highlighted Row",
+      "hint-text": "Hint Text",
+      "horizontal": "Horizontal",
+      "horizontal-group": "Horizontal Group",
+      "hover": "Hover Effects",
+      "icon-arrows": "Icon Arrows",
+      "icon-button": "Icon Button",
+      "icon-items": "Icon Items",
+      "icon-only": "Icon Only",
+      "icon-subtitle": "Icon & Subtitle",
+      "icons": "With Icons",
+      "indeterminate": "Indeterminate",
+      "inset-label": "Inset Label",
+      "invalid": "Invalid",
+      "invite-members": "Invite Members",
+      "lifted": "Lifted",
+      "like": "Like Toggle",
+      "list-group": "List Group",
+      "loading": "Loading",
+      "login": "Login",
+      "mail-actions": "Mail Actions",
+      "meeting-notes": "Meeting Notes",
+      "meeting-schedule": "Meeting Schedule",
+      "mini": "Mini",
+      "multilevel": "Multilevel",
+      "multilevel-plus": "Multilevel Plus",
+      "multiple": "Multiple",
+      "multiple-count": "Multiple with Count",
+      "multiple-expandable": "Multiple Expandable",
+      "native-default": "Native Default",
+      "native-inset-label": "Native Inset Label",
+      "native-multiple": "Native Multiple",
+      "native-overlapping-label": "Native Overlapping Label",
+      "native-required": "Native Required",
+      "native-with-error": "Native with Error",
+      "native-with-helper-text": "Native with Helper Text",
+      "native-with-icon": "Native with Icon",
+      "native-with-option-groups": "Native with Option Groups",
+      "native-with-placeholder": "Native with Placeholder",
+      "navigation-menu": "Navigation Menu",
+      "nested-menu": "Nested Menu",
+      "no-border": "No Border",
+      "no-close-button": "No Close Button",
+      "no-resize": "No Resize",
+      "notifications": "Notifications",
+      "number": "Number Stepper",
+      "numberless": "Numberless",
+      "numberless-text": "Numberless Text",
+      "options-with-icon": "Options with Icon",
+      "orientation": "Orientation",
+      "outline": "Outline",
+      "outline-colored": "Outline Colored",
+      "outline-container": "Outline Container",
+      "outline-separated": "Outline Separated",
+      "outlined-pills": "Outlined Pills",
+      "overlapping-label": "Overlapping Label",
+      "overlay": "Overlay",
+      "page-select": "Page Select",
+      "password": "Password",
+      "password-strength": "Password Strength",
+      "password-strength-v2": "Password Strength v2",
+      "placeholder": "Placeholder",
+      "plus-icon": "Plus Icon",
+      "positioning": "Positioning",
+      "positions": "Positions",
+      "prev-next": "Previous / Next",
+      "preview": "Preview Link",
+      "primary-active": "Primary Active",
+      "priority": "Priority",
+      "product": "Product Card",
+      "product-with-actions": "Product with Actions",
+      "profile": "Profile",
+      "profiles": "Profiles",
+      "promise": "Promise",
+      "radio": "Radio",
+      "range": "Range",
+      "read-only": "Read Only",
+      "real-world": "Real World",
+      "required": "Required",
+      "reveal": "Hover Reveal",
+      "rich-content": "Rich Content",
+      "rounded": "Rounded",
+      "search": "Search",
+      "search-loader": "Search with Loader",
+      "search-users": "Search Users",
+      "search-with-mic": "Search with Mic",
+      "secondary-active": "Secondary Active",
+      "selectable-rows": "Selectable Rows",
+      "semantic": "Semantic Colors",
+      "shape": "Shape",
+      "shapeStyle": "Shape & Style",
+      "shapes": "Shapes",
+      "sharp": "Sharp",
+      "shine": "Shine Effect",
+      "show-more": "Show More",
+      "side": "Side",
+      "sizes": "Sizes",
+      "slash-separator": "Slash Separator",
+      "slide-bottom": "Slide Bottom",
+      "slide-in": "Slide In",
+      "slide-left": "Slide Left",
+      "slide-up": "Slide Up",
+      "social": "Social Login",
+      "soft": "Soft",
+      "soft-outline": "Soft Outline",
+      "solid": "Solid",
+      "solid-pills": "Solid Pills",
+      "special": "Special",
+      "split": "Split",
+      "split-list-group": "Split List Group",
+      "spotlight": "Spotlight",
+      "start-icon": "Start Icon",
+      "start-select": "Start Select",
+      "start-text-addon": "Start Text Addon",
+      "status": "Status",
+      "sticky-column": "Sticky Column",
+      "striped-columns": "Striped Columns",
+      "striped-rows": "Striped Rows",
+      "table": "Table",
+      "tabs": "Tabs",
+      "tabs-outline": "Tabs Outline",
+      "testimonial": "Testimonial",
+      "time": "Time",
+      "timezone": "Timezone",
+      "todo": "Todo",
+      "toolbar": "Toolbar",
+      "tooltip": "Tooltip",
+      "top-image": "Top Image",
+      "tree": "Tree",
+      "tweet": "Tweet Card",
+      "underline": "Underline",
+      "underline-active": "Underline Active",
+      "usage": "Basic Usage",
+      "user-menu": "User Menu",
+      "user-profile": "User Profile",
+      "user-switcher": "User Switcher",
+      "users": "Users",
+      "variants": "Variants",
+      "vertical": "Vertical",
+      "vertical-group": "Vertical Group",
+      "vertical-lines": "Vertical Lines",
+      "vertical-soft": "Vertical Soft",
+      "vertical-solid": "Vertical Solid",
+      "vertical-underline": "Vertical Underline",
+      "vertical-with-badge": "Vertical with Badge",
+      "vertical-with-icons": "Vertical with Icons",
+      "with-action": "With Action",
+      "with-add-button": "With Add Button",
+      "with-avatar": "With Avatar",
+      "with-avatars": "With Avatars",
+      "with-badge": "With Badge",
+      "with-button": "With Button",
+      "with-description": "With Description",
+      "with-destructive": "With Destructive",
+      "with-dropdown": "With Dropdown",
+      "with-ellipsis": "With Ellipsis",
+      "with-error": "With Error",
+      "with-flags": "With Flags",
+      "with-form": "With Form",
+      "with-helper-text": "With Helper Text",
+      "with-icon": "With Icon",
+      "with-icons": "With Icons",
+      "with-label": "With Label",
+      "with-leading-text": "With Leading Text",
+      "with-media": "With Media",
+      "with-option-groups": "With Option Groups",
+      "with-placeholder": "With Placeholder",
+      "with-separator": "With Separator",
+      "with-shortcuts": "With Shortcuts",
+      "with-tabs": "With Tabs",
+      "withMedia": "With Media",
+      "zoom": "Zoom",
+      "zoom-in": "Zoom In"
+    }
+  },
+  "propsTable": {
+    "prop": "Prop",
+    "type": "Type",
+    "default": "Default",
+    "description": "Description"
+  }
+}

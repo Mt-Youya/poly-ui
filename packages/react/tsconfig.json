@@ -1,0 +1,14 @@
+{
+  "extends": "@polyui/tsconfig/shadcn",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@polyui/react/*": ["./src/*"],
+      "@polyui/core/*": ["../core/src/*"],
+      "@/*": ["./src/*"]
+    },
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx"
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"]
+}

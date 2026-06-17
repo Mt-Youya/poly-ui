@@ -1,0 +1,10 @@
+{
+  "name": "@polyui/tsup-config",
+  "version": "0.0.1",
+  "private": true,
+  "license": "MIT",
+  "main": "index.js",
+  "devDependencies": {
+    "tsup": "^8.5.1"
+  }
+}

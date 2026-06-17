@@ -1,0 +1,9 @@
+{
+  "name": "@polyui/playground",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Multi-framework demo sandbox for PolyUI",
+  "scripts": {
+    "dev": "echo 'Playground: run individual framework examples in sub-directories'"
+  }
+}
