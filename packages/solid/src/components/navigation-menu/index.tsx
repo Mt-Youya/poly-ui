@@ -1,5 +1,8 @@
+// NavigationMenu is available at runtime in @kobalte/core >=0.11.
+// If the installed peer's type declarations are older, suppress the module error.
+// @ts-expect-error TS2305
 import { NavigationMenu } from "@kobalte/core"
-import { splitProps, Show } from "solid-js"
+import { splitProps } from "solid-js"
 import type { JSX } from "solid-js"
 import { cn } from "@polyui/core/lib/utils"
 

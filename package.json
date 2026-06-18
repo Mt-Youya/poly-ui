@@ -11,7 +11,7 @@
     "docs": "pnpm --filter @polyui/docs dev",
     "build": "pnpm --filter @polyui/docs build",
     "start": "pnpm --filter @polyui/docs start",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "pnpm -r --parallel run typecheck",
     "lint": "oxlint .",
     "fmt": "oxfmt .",
     "fmt:check": "oxfmt --check .",

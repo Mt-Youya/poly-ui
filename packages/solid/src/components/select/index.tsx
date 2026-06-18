@@ -1,9 +1,9 @@
 import { Select } from "@kobalte/core"
 import { splitProps } from "solid-js"
-import type { JSX } from "solid-js"
+import type { ComponentProps, JSX } from "solid-js"
 import { cn } from "@polyui/core/lib/utils"
 
-export function SelectRoot<T>(props: Select.SelectRootProps<T> & { class?: string }) {
+export function SelectRoot<T>(props: ComponentProps<typeof Select.Root<T>> & { class?: string }) {
   const [local, rest] = splitProps(props, ["class"])
   return <Select.Root class={cn("relative", local.class)} {...rest} />
 }
@@ -11,7 +11,6 @@ export function SelectRoot<T>(props: Select.SelectRootProps<T> & { class?: strin
 export interface SelectTriggerProps {
   class?: string
   children?: JSX.Element
-  placeholder?: string
 }
 
 export function SelectTrigger(props: SelectTriggerProps) {
@@ -48,12 +47,13 @@ export function SelectTrigger(props: SelectTriggerProps) {
 
 export interface SelectValueProps {
   class?: string
-  placeholder?: string
 }
 
-export function SelectValue(props: SelectValueProps) {
-  const [local, rest] = splitProps(props, ["class", "placeholder"])
-  return <Select.Value class={cn("block truncate", local.class)} placeholder={local.placeholder} {...rest} />
+// Kobalte's Select.Value does not accept a `placeholder` prop directly.
+// Placeholder text should be provided via Select.Root's `placeholder` prop instead.
+export function SelectValue(props: ComponentProps<typeof Select.Value>) {
+  const [local, rest] = splitProps(props, ["class"])
+  return <Select.Value class={cn("block truncate", local.class)} {...rest} />
 }
 
 export interface SelectContentProps {
@@ -78,14 +78,9 @@ export function SelectContent(props: SelectContentProps) {
   )
 }
 
-export interface SelectItemProps {
-  class?: string
-  children?: JSX.Element
-  value?: string
-  disabled?: boolean
-}
-
-export function SelectItem(props: SelectItemProps) {
+// Select.Item requires the internal `item` object from Kobalte's list state.
+// Use ComponentProps to get the full Kobalte prop contract including the required `item` field.
+export function SelectItem(props: ComponentProps<typeof Select.Item> & { children?: JSX.Element }) {
   const [local, rest] = splitProps(props, ["class", "children"])
   return (
     <Select.Item

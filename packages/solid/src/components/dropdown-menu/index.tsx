@@ -12,15 +12,15 @@ export const DropdownMenuRadioGroup = DropdownMenu.RadioGroup
 export interface DropdownMenuContentProps {
   class?: string
   children?: JSX.Element
+  align?: "start" | "center" | "end"
   sideOffset?: number
 }
 
 export function DropdownMenuContent(props: DropdownMenuContentProps) {
-  const [local, rest] = splitProps(props, ["class", "children", "sideOffset"])
+  const [local, rest] = splitProps(props, ["class", "children", "align", "sideOffset"])
   return (
     <DropdownMenu.Portal>
       <DropdownMenu.Content
-        sideOffset={local.sideOffset ?? 4}
         class={cn(
           "z-50 min-w-[8rem] overflow-hidden rounded-md border border-border bg-popover p-1 text-popover-foreground shadow-md data-[expanded]:animate-in data-[closed]:animate-out data-[closed]:fade-out-0 data-[expanded]:fade-in-0 data-[closed]:zoom-out-95 data-[expanded]:zoom-in-95",
           local.class

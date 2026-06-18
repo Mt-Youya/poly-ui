@@ -1,9 +1,9 @@
 import { Combobox } from "@kobalte/core"
 import { splitProps } from "solid-js"
-import type { JSX } from "solid-js"
+import type { ComponentProps, JSX } from "solid-js"
 import { cn } from "@polyui/core/lib/utils"
 
-export function ComboboxRoot<T>(props: Combobox.ComboboxRootProps<T> & { class?: string }) {
+export function ComboboxRoot<T>(props: ComponentProps<typeof Combobox.Root<T>> & { class?: string }) {
   const [local, rest] = splitProps(props, ["class"])
   return <Combobox.Root class={cn("relative", local.class)} {...rest} />
 }
@@ -81,13 +81,9 @@ export function ComboboxContent(props: ComboboxContentProps) {
   )
 }
 
-export interface ComboboxItemProps {
-  class?: string
-  children?: JSX.Element
-  value?: string
-}
-
-export function ComboboxItem(props: ComboboxItemProps) {
+// Combobox.Item requires the internal `item` object from Kobalte's list state.
+// Use ComponentProps to get the full Kobalte prop contract including the required `item` field.
+export function ComboboxItem(props: ComponentProps<typeof Combobox.Item> & { children?: JSX.Element }) {
   const [local, rest] = splitProps(props, ["class", "children"])
   return (
     <Combobox.Item
