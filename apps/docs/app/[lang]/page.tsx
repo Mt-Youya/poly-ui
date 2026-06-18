@@ -37,7 +37,7 @@ export default async function HomePage({ params }: Props) {
         <CodeSection dict={dict} />
         <GallerySection dict={dict} />
         <HonestSection dict={dict} />
-        <InstallSection dict={dict} />
+        <InstallSection dict={dict} lang={lang} />
         <Footer dict={dict} lang={lang} />
       </main>
     </>

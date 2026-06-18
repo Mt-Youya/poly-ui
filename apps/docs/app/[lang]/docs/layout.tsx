@@ -1,38 +1,42 @@
 import Link from "next/link"
-import { getDictionary, type Lang } from "@/lib/i18n"
+import type { Lang } from "@/lib/i18n"
 import { DocsSidebar } from "@/components/docs/DocsSidebar"
 import { DocLangSwitcher } from "@/components/docs/DocLangSwitcher"
 import { ThemeToggle } from "@/components/docs/ThemeToggle"
+import { DocsMobileNav } from "@/components/docs/DocsMobileNav"
 
 interface Props {
   children: React.ReactNode
-  params: Promise<{ lang: Lang }>
+  params: Promise<{ lang: string }>
 }
 
 export default async function DocsLayout({ children, params }: Props) {
-  const { lang } = await params
+  const { lang: rawLang } = await params
+  const lang: Lang = rawLang === "en" ? "en" : "zh"
 
   return (
     <div className="min-h-screen bg-background">
       {/* Top bar */}
       <header
-        className="fixed top-0 left-0 right-0 z-50 h-14 flex items-center gap-4 px-6 border-b border-border"
+        className="fixed top-0 left-0 right-0 z-50 h-14 flex items-center gap-3 px-4 md:gap-4 md:px-6 border-b border-border"
         style={{ background: "oklch(from var(--background) l c h / 0.92)", backdropFilter: "blur(12px)" }}
       >
+        <DocsMobileNav lang={lang} />
+
         <Link href={`/${lang}`} className="font-display font-bold text-sm text-foreground tracking-tight">
           PolyUI
         </Link>
         <span className="text-border">/</span>
         <span className="font-mono text-xs text-foreground-muted">docs</span>
 
-        <div className="ml-auto flex items-center gap-4">
+        <div className="ml-auto flex items-center gap-3 md:gap-4">
           <ThemeToggle />
           <DocLangSwitcher lang={lang} />
           <a
-            href="https://github.com/polyui"
+            href="https://github.com/Mt-Youya/poly-ui"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-mono text-xs text-foreground-subtle hover:text-foreground transition-colors"
+            className="hidden font-mono text-xs text-foreground-subtle hover:text-foreground transition-colors sm:inline"
           >
             GitHub
           </a>

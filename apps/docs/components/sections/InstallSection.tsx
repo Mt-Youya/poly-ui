@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { INSTALL_COMMANDS } from "@/lib/framework-code"
-import type { Dictionary } from "@/lib/i18n"
+import type { Dictionary, Lang } from "@/lib/i18n"
 
 /* ── ⑤ Install：框架选择 + 安装命令 ────────────────────────────────
    四个 tab（Next.js / Nuxt / SvelteKit / SolidStart），
@@ -17,7 +17,7 @@ const TABS = [
   { id: "solidstart", label: "SolidStart" },
 ]
 
-export function InstallSection({ dict }: { dict: Dictionary }) {
+export function InstallSection({ dict, lang }: { dict: Dictionary; lang: Lang }) {
   const [activeTab, setActiveTab] = useState("next")
   const [copied, setCopied] = useState(false)
 
@@ -106,7 +106,7 @@ export function InstallSection({ dict }: { dict: Dictionary }) {
             {dict.install.cta1}
           </a>
           <a
-            href="#"
+            href={`/${lang}/docs`}
             className="px-5 py-2.5 rounded-md font-medium no-underline font-body text-sm text-foreground-muted hover:text-foreground"
             style={{
               transition: "color var(--duration-fast) var(--ease-out)",

@@ -16,7 +16,9 @@ const langLabel: Record<Framework, string> = {
 
 /* ── Framework brand icons ───────────────────────────────────────── */
 
-function ReactIcon() {
+type IconProps = { active: boolean }
+
+function ReactIcon(_: IconProps) {
   // 三条描边椭圆轨道 + 中心实心圆点 — 还原官方 React atom logo
   return (
     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden>
@@ -32,7 +34,7 @@ function ReactIcon() {
   )
 }
 
-function VueIcon() {
+function VueIcon(_: IconProps) {
   return (
     <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden>
       <path d="M24 1.61h-9.94L12 5.16 9.94 1.61H0l12 20.78ZM12 14.08 5.16 2.23H9.59L12 6.41l2.41-4.18h4.43Z" />
@@ -40,7 +42,7 @@ function VueIcon() {
   )
 }
 
-function SvelteIcon() {
+function SvelteIcon(_: IconProps) {
   return (
     <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden>
       <path d="M10.354 21.125a4.44 4.44 0 0 1-4.765-1.767 4.109 4.109 0 0 1-.703-3.107 3.898 3.898 0 0 1 .134-.522l.105-.321.287.21a7.21 7.21 0 0 0 2.186 1.092l.208.063-.02.208a1.253 1.253 0 0 0 .226.83 1.337 1.337 0 0 0 1.435.533 1.231 1.231 0 0 0 .343-.15l5.59-3.562a1.164 1.164 0 0 0 .524-.778 1.242 1.242 0 0 0-.211-.937 1.337 1.337 0 0 0-1.435-.533 1.231 1.231 0 0 0-.343.15l-2.133 1.36a4.078 4.078 0 0 1-1.135.499 4.44 4.44 0 0 1-4.765-1.766 4.109 4.109 0 0 1-.703-3.108 3.855 3.855 0 0 1 1.742-2.582l5.589-3.563a4.072 4.072 0 0 1 1.135-.499 4.44 4.44 0 0 1 4.765 1.767 4.109 4.109 0 0 1 .703 3.107 3.948 3.948 0 0 1-.134.522l-.105.321-.287-.21a7.204 7.204 0 0 0-2.186-1.092l-.208-.063.02-.208a1.253 1.253 0 0 0-.226-.83 1.337 1.337 0 0 0-1.435-.533 1.228 1.228 0 0 0-.343.15L8.62 8.822a1.167 1.167 0 0 0-.524.778 1.242 1.242 0 0 0 .211.937 1.338 1.338 0 0 0 1.435.533 1.235 1.235 0 0 0 .344-.151l2.132-1.36a4.067 4.067 0 0 1 1.135-.498 4.44 4.44 0 0 1 4.765 1.766 4.109 4.109 0 0 1 .703 3.108 3.857 3.857 0 0 1-1.742 2.583l-5.589 3.562a4.072 4.072 0 0 1-1.135.499z" />
@@ -48,8 +50,9 @@ function SvelteIcon() {
   )
 }
 
-function SolidIcon() {
-  // 使用官方 SolidJS logo SVG（solid-logo.svg），渐变 ID 用 useId 隔离避免冲突
+function SolidIcon(_: IconProps) {
+  // 始终渲染彩色渐变版，opacity 由外层 span 控制（对齐 React/Vue/Svelte 的 currentColor 机制）
+  // 渐变 ID 用 useId 隔离，避免多实例冲突
   const uid = useId().replace(/:/g, "")
   return (
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 155.3" width="14" height="14" aria-hidden>
@@ -85,7 +88,7 @@ function SolidIcon() {
   )
 }
 
-const FrameworkIcon: Record<Framework, () => JSX.Element> = {
+const FrameworkIcon: Record<Framework, (props: IconProps) => JSX.Element> = {
   React: ReactIcon,
   Vue: VueIcon,
   Svelte: SvelteIcon,
@@ -129,16 +132,23 @@ export function FrameworkCodeClient({
                   key={fw + idx}
                   value={fw}
                   onClick={() => setActive(fw)}
-                  className="flex items-center gap-1.5"
+                  className="group flex items-center gap-1.5"
                 >
-                  <span
-                    style={{
-                      color: active === fw ? frameworkColor[fw] : undefined,
-                      transition: "color 150ms",
-                    }}
-                  >
-                    <Icon />
-                  </span>
+                  {fw === "Solid" ? (
+                    // Solid 用渐变 SVG，无法响应 currentColor，改用 opacity 模拟暗/亮
+                    // group-hover 在 TabsTrigger（button）被悬浮时触发
+                    <span className={cn(
+                      "transition-opacity duration-150",
+                      active === fw ? "opacity-100" : "opacity-40 group-hover:opacity-75",
+                    )}>
+                      <Icon active={active === fw} />
+                    </span>
+                  ) : (
+                    // React / Vue / Svelte 用 currentColor，激活时注入品牌色
+                    <span style={{ color: active === fw ? frameworkColor[fw] : undefined, transition: "color 150ms" }}>
+                      <Icon active={active === fw} />
+                    </span>
+                  )}
                   {fw}
                 </TabsTrigger>
               )

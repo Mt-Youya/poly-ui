@@ -1,7 +1,10 @@
 "use client"
 
+import { useEffect, useRef, useState } from "react"
 import { LangSwitcher } from "@/components/LangSwitcher"
 import type { Dictionary, Lang } from "@/lib/i18n"
+import { Menu, Moon, Sun, X } from "lucide-react"
+import { BrandLogo } from "../BrandLogo"
 
 interface HeroNavProps {
   dict: Dictionary
@@ -11,9 +14,40 @@ interface HeroNavProps {
 }
 
 export function HeroNav({ dict, lang, isDark, onToggleDark }: HeroNavProps) {
+  const [mobileOpen, setMobileOpen] = useState(false)
+  const navRef = useRef<HTMLElement>(null)
+  const navItems = [
+    { label: dict.nav.architecture, href: "#architecture" },
+    { label: dict.nav.components, href: "#gallery" },
+    { label: dict.nav.honest, href: "#honest" },
+    { label: dict.nav.docs, href: `/${lang}/docs` },
+  ]
+  const themeLabel = lang === "zh" ? (isDark ? "切换亮色" : "切换暗色") : isDark ? "Light mode" : "Dark mode"
+
+  useEffect(() => {
+    if (!mobileOpen) return
+
+    const onPointerDown = (event: MouseEvent) => {
+      if (!navRef.current?.contains(event.target as Node)) {
+        setMobileOpen(false)
+      }
+    }
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setMobileOpen(false)
+    }
+
+    document.addEventListener("mousedown", onPointerDown)
+    document.addEventListener("keydown", onKeyDown)
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown)
+      document.removeEventListener("keydown", onKeyDown)
+    }
+  }, [mobileOpen])
+
   return (
     <header
-      className="fixed flex items-center gap-8 top-4 left-1/2 -translate-x-1/2 rounded-full w-max z-50 py-2 px-5 max-w-[calc(100vw-2rem)]"
+      ref={navRef}
+      className="fixed top-[calc(env(safe-area-inset-top)+1rem)] left-4 right-4 z-50 flex items-center justify-between gap-3 rounded-full py-2 px-4 md:left-1/2 md:right-auto md:w-max md:-translate-x-1/2 md:gap-8 md:px-5"
       style={{
         background: `oklch(from var(--card) l c h / 0.75)`,
         backdropFilter: "blur(16px)",
@@ -23,59 +57,30 @@ export function HeroNav({ dict, lang, isDark, onToggleDark }: HeroNavProps) {
       }}
     >
       <div className="flex items-center gap-[0.6rem]">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <rect x="3" y="3" width="7" height="7" rx="1.5" fill="var(--primary)" />
-          <rect x="14" y="3" width="7" height="7" rx="1.5" fill="oklch(from var(--primary) l c h / 0.5)" />
-          <rect x="3" y="14" width="7" height="7" rx="1.5" fill="oklch(from var(--primary) l c h / 0.5)" />
-          <rect x="14" y="14" width="7" height="7" rx="1.5" fill="oklch(from var(--primary) l c h / 0.25)" />
-        </svg>
+        <BrandLogo />
         <span className="font-display font-bold text-base text-foreground tracking-[-0.01em]">PolyUI</span>
       </div>
 
-      <nav aria-label="Primary" className="hero-nav-links flex gap-6">
-        {[
-          { label: dict.nav.architecture, href: "#architecture" },
-          { label: dict.nav.components, href: "#gallery" },
-          { label: dict.nav.honest, href: "#honest" },
-          { label: dict.nav.docs, href: `/${lang}/docs` },
-        ].map(({ label, href }) => (
+      <nav aria-label="Primary" className="hidden gap-6 md:flex">
+        {navItems.map(({ label, href }) => (
           <a key={href} href={href} className="font-body text-sm text-foreground-muted no-underline font-medium">
             {label}
           </a>
         ))}
       </nav>
 
-      <div className="flex items-center gap-2">
+      <div className="hidden items-center gap-2 md:flex">
         <LangSwitcher lang={lang} />
 
         <button
+          type="button"
           onClick={onToggleDark}
           aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
           title={isDark ? "Light mode" : "Dark mode"}
           className="flex items-center justify-center w-7 h-7 rounded-full cursor-pointer text-foreground-muted shrink-0 bg-transparent"
           style={{ border: `1px solid oklch(from var(--border) l c h / 0.6)` }}
         >
-          {isDark ? (
-            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="3.2" stroke="currentColor" strokeWidth="1.3" />
-              <path
-                d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M11.2 4.8l-1.4 1.4M4.8 11.2l-1.4 1.4"
-                stroke="currentColor"
-                strokeWidth="1.3"
-                strokeLinecap="round"
-              />
-            </svg>
-          ) : (
-            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <path
-                d="M13.5 10.5A6 6 0 015.5 2.5a5 5 0 000 10 6 6 0 008-2z"
-                stroke="currentColor"
-                strokeWidth="1.3"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          )}
+          {isDark ? <Sun size={13} aria-hidden="true" /> : <Moon size={13} aria-hidden="true" />}
         </button>
 
         <a
@@ -85,6 +90,70 @@ export function HeroNav({ dict, lang, isDark, onToggleDark }: HeroNavProps) {
           {dict.nav.getStarted}
         </a>
       </div>
+
+      <div className="flex items-center gap-2 md:hidden">
+        <LangSwitcher lang={lang} />
+        <button
+          type="button"
+          onClick={() => setMobileOpen((value) => !value)}
+          aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+          aria-expanded={mobileOpen}
+          aria-controls="hero-mobile-nav"
+          className="flex items-center justify-center w-8 h-8 rounded-full cursor-pointer text-foreground-muted shrink-0 bg-transparent"
+          style={{ border: `1px solid oklch(from var(--border) l c h / 0.6)` }}
+        >
+          {mobileOpen ? <X size={15} aria-hidden="true" /> : <Menu size={15} aria-hidden="true" />}
+        </button>
+      </div>
+
+      {mobileOpen && (
+        <div
+          id="hero-mobile-nav"
+          className="absolute left-0 right-0 top-[calc(100%+0.5rem)] rounded-2xl p-2 md:hidden"
+          style={{
+            background: `var(--card)`,
+            border: `1px solid oklch(from var(--border) l c h / 0.62)`,
+            boxShadow: `0 18px 44px oklch(0% 0 0 / 0.32)`,
+          }}
+        >
+          <nav aria-label="Mobile primary" className="flex flex-col">
+            {navItems.map(({ label, href }) => (
+              <a
+                key={href}
+                href={href}
+                onClick={() => setMobileOpen(false)}
+                className="rounded-xl px-3 py-2.5 font-body text-sm font-medium text-foreground no-underline"
+              >
+                {label}
+              </a>
+            ))}
+          </nav>
+
+          <div
+            className="mt-2 flex items-center justify-between gap-2 rounded-xl px-3 py-2"
+            style={{ borderTop: `1px solid oklch(from var(--border) l c h / 0.5)` }}
+          >
+            <button
+              type="button"
+              onClick={() => {
+                onToggleDark()
+                setMobileOpen(false)
+              }}
+              className="flex items-center gap-2 bg-transparent p-0 font-body text-sm font-medium text-foreground-muted"
+            >
+              {isDark ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
+              {themeLabel}
+            </button>
+            <a
+              href="#install"
+              onClick={() => setMobileOpen(false)}
+              className="font-body text-sm font-semibold bg-primary text-primary-foreground rounded-full no-underline whitespace-nowrap py-[0.35rem] px-3"
+            >
+              {dict.nav.getStarted}
+            </a>
+          </div>
+        </div>
+      )}
     </header>
   )
 }

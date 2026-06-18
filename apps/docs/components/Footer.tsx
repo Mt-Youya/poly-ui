@@ -33,7 +33,7 @@ export function Footer({ dict }: { dict: Dictionary; lang: Lang }) {
             { href: "#honest", label: dict.footer.links.honest },
             { href: "#install", label: dict.footer.links.install },
             { href: "#", label: dict.footer.links.changelog },
-            { href: "https://github.com/polyui/polyui", label: dict.footer.links.github },
+            { href: "https://github.com/Mt-Youya/polyui", label: dict.footer.links.github },
           ].map(({ href, label }) => (
             <Link
               key={label}

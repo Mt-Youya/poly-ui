@@ -17,9 +17,9 @@ export function BadgeVariants() {
 export function BadgeSizes() {
   return (
     <div className="flex flex-wrap items-center gap-2">
-      <Badge className="px-1.5 py-px">Small</Badge>
+      <Badge size="small">Small</Badge>
       <Badge>Default</Badge>
-      <Badge className="px-3 py-1">Large</Badge>
+      <Badge size="large">Large</Badge>
       <Badge className="h-5 min-w-5 px-1 tabular-nums">8</Badge>
     </div>
   )

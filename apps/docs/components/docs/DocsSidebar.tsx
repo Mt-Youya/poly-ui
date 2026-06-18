@@ -102,9 +102,10 @@ function buildNav(lang: Lang): NavGroup[] {
 
 interface DocsSidebarProps {
   lang: Lang
+  onNavigate?: () => void
 }
 
-export function DocsSidebar({ lang }: DocsSidebarProps) {
+export function DocsSidebar({ lang, onNavigate }: DocsSidebarProps) {
   const pathname = usePathname()
   const nav = buildNav(lang)
   const stripped = pathname.replace(/^\/(zh|en)/, "")
@@ -123,6 +124,7 @@ export function DocsSidebar({ lang }: DocsSidebarProps) {
                 <li key={item.href}>
                   <Link
                     href={`/${lang}${item.href}`}
+                    onClick={onNavigate}
                     className={cn(
                       "block rounded-md px-3 py-1.5 font-body text-sm transition-colors",
                       active

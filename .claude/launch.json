@@ -4,10 +4,9 @@
     {
       "name": "docs",
       "runtimeExecutable": "pnpm",
-      "runtimeArgs": ["run", "docs"],
-      "cwd": "/Users/yonjay/codes/ClaudeCode/@cyrus-ui",
-      "port": 3000,
-      "autoPort": true
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "apps/docs",
+      "port": 3000
     }
   ]
 }
