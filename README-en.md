@@ -29,13 +29,13 @@ Writing `<Button variant="outline" size="lg">` in React looks, behaves, and is a
 
 ### ✅ Components (54 per framework)
 
-| Package | Components | Files |
-|---------|-----------|-------|
-| `@polyui/react` | 54 | 70 |
-| `@polyui/vue` | 54 | 68 |
-| `@polyui/svelte` | 54 | 67 |
-| `@polyui/solid` | 54 | 55 |
-| `@polyui/core` | — | 6 (variant recipes + utils) |
+| Package          | Components | Files                       |
+| ---------------- | ---------- | --------------------------- |
+| `@polyui/react`  | 54         | 70                          |
+| `@polyui/vue`    | 54         | 68                          |
+| `@polyui/svelte` | 54         | 67                          |
+| `@polyui/solid`  | 54         | 55                          |
+| `@polyui/core`   | —          | 6 (variant recipes + utils) |
 
 **Full component list** (all four frameworks):
 
@@ -51,26 +51,26 @@ accordion · alert · alert-dialog · aspect-ratio · avatar · badge · breadcr
 
 ### ✅ Infrastructure
 
-| Package / Module | Status | Contents |
-|-----------------|--------|----------|
-| `@polyui/tokens` | ✅ | `tokens.css` full semantic tokens + amber / blue / green / violet theme presets |
-| `@polyui/tailwind` | ✅ | `preset.css` (`@theme inline` mapping) + `animations.css` |
-| `@polyui/core` | ✅ | `tailwind-variants` recipes, `cn()`, shared types |
-| `@polyui/cli` | ✅ ready | `init` / `add` / `diff` commands, ~1900 LOC |
-| `@polyui/next` | ✅ | Provider + font presets, RSC boundary helpers |
-| `shared/tsconfig` | ✅ | base / library / react / vue / svelte / solid — 7 configs |
-| `shared/tsup` | ✅ | Shared bundling config per framework |
+| Package / Module   | Status   | Contents                                                                        |
+| ------------------ | -------- | ------------------------------------------------------------------------------- |
+| `@polyui/tokens`   | ✅       | `tokens.css` full semantic tokens + amber / blue / green / violet theme presets |
+| `@polyui/tailwind` | ✅       | `preset.css` (`@theme inline` mapping) + `animations.css`                       |
+| `@polyui/core`     | ✅       | `tailwind-variants` recipes, `cn()`, shared types                               |
+| `@polyui/cli`      | ✅ ready | `init` / `add` / `diff` commands, ~1900 LOC                                     |
+| `@polyui/next`     | ✅       | Provider + font presets, RSC boundary helpers                                   |
+| `shared/tsconfig`  | ✅       | base / library / react / vue / svelte / solid — 7 configs                       |
+| `shared/tsup`      | ✅       | Shared bundling config per framework                                            |
 
 ### 🔧 Scaffolded / In Progress
 
-| Package / Module | Status | Notes |
-|-----------------|--------|-------|
-| `@polyui/nuxt` | 🔧 stub | `module.ts` skeleton, auto-inject logic pending |
-| `@polyui/sveltekit` | 🔧 stub | Export file only |
-| `@polyui/solidstart` | 🔧 stub | Export file only |
-| `apps/registry` | 🔧 scaffold | Build script exists, JSON content not yet generated |
-| `apps/playground` | 🔧 scaffold | Multi-framework sandbox, not yet implemented |
-| Component unit tests | 🔧 partial | `@polyui/core` has tests, framework packages pending |
+| Package / Module     | Status      | Notes                                                |
+| -------------------- | ----------- | ---------------------------------------------------- |
+| `@polyui/nuxt`       | 🔧 stub     | `module.ts` skeleton, auto-inject logic pending      |
+| `@polyui/sveltekit`  | 🔧 stub     | Export file only                                     |
+| `@polyui/solidstart` | 🔧 stub     | Export file only                                     |
+| `apps/registry`      | 🔧 scaffold | Build script exists, JSON content not yet generated  |
+| `apps/playground`    | 🔧 scaffold | Multi-framework sandbox, not yet implemented         |
+| Component unit tests | 🔧 partial  | `@polyui/core` has tests, framework packages pending |
 
 ---
 
@@ -135,8 +135,8 @@ polyui/
 
 ```css
 /* your project · app.css */
-@import "@polyui/tokens";  /* library defaults */
-@import "./token.css";     /* your overrides — these win */
+@import "@polyui/tokens"; /* library defaults */
+@import "./token.css"; /* your overrides — these win */
 ```
 
 ```css
@@ -181,10 +181,10 @@ pnpm dlx polyui add button card dialog
 import { defineConfig } from "@polyui/cli"
 
 export default defineConfig({
-  framework: "next",          // react | next | vue | nuxt | svelte | sveltekit | solid | solidstart
+  framework: "next", // react | next | vue | nuxt | svelte | sveltekit | solid | solidstart
   tokens: "./src/styles/token.css",
   components: "./src/components/ui",
-  rsc: true,                  // Next.js App Router: auto-add "use client"
+  rsc: true, // Next.js App Router: auto-add "use client"
 })
 ```
 
@@ -196,8 +196,10 @@ Same props, aligned usage across four frameworks:
 
 ```tsx
 // React / Solid
-import { Button } from "@polyui/react"   // or @polyui/solid
-<Button variant="outline" size="lg" onClick={save}>Save</Button>
+import { Button } from "@polyui/react" // or @polyui/solid
+;<Button variant="outline" size="lg" onClick={save}>
+  Save
+</Button>
 ```
 
 ```vue
@@ -220,20 +222,20 @@ import { Button } from "@polyui/vue"
 
 ## Tech stack
 
-| Category | Choice |
-|----------|--------|
-| Language | TypeScript 6.x, strict |
-| Styling | TailwindCSS v4 (CSS-first, `@theme`) |
-| Variant system | tailwind-variants (pure function, cross-framework) |
-| React primitive | Base UI (`@base-ui/react` v1) |
-| Vue primitive | Reka UI |
-| Svelte primitive | Bits UI |
-| Solid primitive | Kobalte |
-| Package manager | pnpm workspace |
-| Build orchestration | Turborepo |
-| Component bundling | tsup |
-| Release | Changesets |
-| Docs site | Next.js App Router + custom MDX |
+| Category            | Choice                                             |
+| ------------------- | -------------------------------------------------- |
+| Language            | TypeScript 6.x, strict                             |
+| Styling             | TailwindCSS v4 (CSS-first, `@theme`)               |
+| Variant system      | tailwind-variants (pure function, cross-framework) |
+| React primitive     | Base UI (`@base-ui/react` v1)                      |
+| Vue primitive       | Reka UI                                            |
+| Svelte primitive    | Bits UI                                            |
+| Solid primitive     | Kobalte                                            |
+| Package manager     | pnpm workspace                                     |
+| Build orchestration | Turborepo                                          |
+| Component bundling  | tsup                                               |
+| Release             | Changesets                                         |
+| Docs site           | Next.js App Router + custom MDX                    |
 
 ---
 

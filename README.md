@@ -29,13 +29,13 @@ PolyUI 是一套**跨框架设计系统**。它把 UI 库里的"样式"与"逻�
 
 ### ✅ 组件（四框架各 54 个）
 
-| 包 | 组件数 | 文件数 |
-|----|--------|--------|
-| `@polyui/react` | 54 | 70 |
-| `@polyui/vue` | 54 | 68 |
-| `@polyui/svelte` | 54 | 67 |
-| `@polyui/solid` | 54 | 55 |
-| `@polyui/core` | — | 6（variants 配方 + 工具） |
+| 包               | 组件数 | 文件数                    |
+| ---------------- | ------ | ------------------------- |
+| `@polyui/react`  | 54     | 70                        |
+| `@polyui/vue`    | 54     | 68                        |
+| `@polyui/svelte` | 54     | 67                        |
+| `@polyui/solid`  | 54     | 55                        |
+| `@polyui/core`   | —      | 6（variants 配方 + 工具） |
 
 **组件清单**（四框架全部覆盖）：
 
@@ -51,26 +51,26 @@ accordion · alert · alert-dialog · aspect-ratio · avatar · badge · breadcr
 
 ### ✅ 基础设施
 
-| 包 / 模块 | 状态 | 内容 |
-|-----------|------|------|
-| `@polyui/tokens` | ✅ | `tokens.css` 完整语义令牌 + amber / blue / green / violet 四套主题 |
-| `@polyui/tailwind` | ✅ | `preset.css`（`@theme inline` 映射）+ `animations.css` |
-| `@polyui/core` | ✅ | `tailwind-variants` 配方、`cn()`、共享类型 |
-| `@polyui/cli` | ✅ 可用 | `init` / `add` / `diff` 三命令，~1900 LOC |
-| `@polyui/next` | ✅ | Provider + 字体预设，RSC 边界辅助 |
-| `shared/tsconfig` | ✅ | base / library / react / vue / svelte / solid 七套配置 |
-| `shared/tsup` | ✅ | 各框架共享打包配置 |
+| 包 / 模块          | 状态    | 内容                                                               |
+| ------------------ | ------- | ------------------------------------------------------------------ |
+| `@polyui/tokens`   | ✅      | `tokens.css` 完整语义令牌 + amber / blue / green / violet 四套主题 |
+| `@polyui/tailwind` | ✅      | `preset.css`（`@theme inline` 映射）+ `animations.css`             |
+| `@polyui/core`     | ✅      | `tailwind-variants` 配方、`cn()`、共享类型                         |
+| `@polyui/cli`      | ✅ 可用 | `init` / `add` / `diff` 三命令，~1900 LOC                          |
+| `@polyui/next`     | ✅      | Provider + 字体预设，RSC 边界辅助                                  |
+| `shared/tsconfig`  | ✅      | base / library / react / vue / svelte / solid 七套配置             |
+| `shared/tsup`      | ✅      | 各框架共享打包配置                                                 |
 
 ### 🔧 骨架 / 待完善
 
-| 包 / 模块 | 状态 | 说明 |
-|-----------|------|------|
-| `@polyui/nuxt` | 🔧 存根 | `module.ts` 骨架，自动注入逻辑待补 |
-| `@polyui/sveltekit` | 🔧 存根 | 仅导出文件 |
-| `@polyui/solidstart` | 🔧 存根 | 仅导出文件 |
-| `apps/registry` | 🔧 骨架 | 构建脚本存在，JSON 内容未生成 |
-| `apps/playground` | 🔧 骨架 | 多框架沙盒，尚无实现 |
-| 组件单元测试 | 🔧 部分 | `@polyui/core` 有测试，框架包待补 |
+| 包 / 模块            | 状态    | 说明                               |
+| -------------------- | ------- | ---------------------------------- |
+| `@polyui/nuxt`       | 🔧 存根 | `module.ts` 骨架，自动注入逻辑待补 |
+| `@polyui/sveltekit`  | 🔧 存根 | 仅导出文件                         |
+| `@polyui/solidstart` | 🔧 存根 | 仅导出文件                         |
+| `apps/registry`      | 🔧 骨架 | 构建脚本存在，JSON 内容未生成      |
+| `apps/playground`    | 🔧 骨架 | 多框架沙盒，尚无实现               |
+| 组件单元测试         | 🔧 部分 | `@polyui/core` 有测试，框架包待补  |
 
 ---
 
@@ -136,7 +136,7 @@ polyui/
 ```css
 /* 你的项目 · app.css */
 @import "@polyui/tokens";
-@import "./token.css";   /* 后者胜出 */
+@import "./token.css"; /* 后者胜出 */
 ```
 
 ```css
@@ -181,10 +181,10 @@ pnpm dlx polyui add button card dialog
 import { defineConfig } from "@polyui/cli"
 
 export default defineConfig({
-  framework: "next",          // react | next | vue | nuxt | svelte | sveltekit | solid | solidstart
+  framework: "next", // react | next | vue | nuxt | svelte | sveltekit | solid | solidstart
   tokens: "./src/styles/token.css",
   components: "./src/components/ui",
-  rsc: true,                  // Next.js App Router：自动加 "use client"
+  rsc: true, // Next.js App Router：自动加 "use client"
 })
 ```
 
@@ -196,8 +196,10 @@ export default defineConfig({
 
 ```tsx
 // React / Solid
-import { Button } from "@polyui/react"   // 或 @polyui/solid
-<Button variant="outline" size="lg" onClick={save}>保存</Button>
+import { Button } from "@polyui/react" // 或 @polyui/solid
+;<Button variant="outline" size="lg" onClick={save}>
+  保存
+</Button>
 ```
 
 ```vue
@@ -220,20 +222,20 @@ import { Button } from "@polyui/vue"
 
 ## 技术栈
 
-| 类别 | 选型 |
-|------|------|
-| 语言 | TypeScript 6.x，strict |
-| 样式 | TailwindCSS v4（CSS-first，`@theme`） |
-| 变体系统 | tailwind-variants（纯函数，跨框架） |
-| React 原语 | Base UI（`@base-ui/react` v1） |
-| Vue 原语 | Reka UI |
-| Svelte 原语 | Bits UI |
-| Solid 原语 | Kobalte |
-| 包管理 | pnpm workspace |
-| 构建编排 | Turborepo |
-| 组件打包 | tsup |
-| 版本发布 | Changesets |
-| 文档站 | Next.js App Router + 自定义 MDX |
+| 类别        | 选型                                  |
+| ----------- | ------------------------------------- |
+| 语言        | TypeScript 6.x，strict                |
+| 样式        | TailwindCSS v4（CSS-first，`@theme`） |
+| 变体系统    | tailwind-variants（纯函数，跨框架）   |
+| React 原语  | Base UI（`@base-ui/react` v1）        |
+| Vue 原语    | Reka UI                               |
+| Svelte 原语 | Bits UI                               |
+| Solid 原语  | Kobalte                               |
+| 包管理      | pnpm workspace                        |
+| 构建编排    | Turborepo                             |
+| 组件打包    | tsup                                  |
+| 版本发布    | Changesets                            |
+| 文档站      | Next.js App Router + 自定义 MDX       |
 
 ---
 
