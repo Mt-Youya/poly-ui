@@ -11,7 +11,7 @@
   "dependencies": {
     "@polyui/svelte": "workspace:*",
     "@polyui/tokens": "workspace:*",
-    "@sveltejs/kit": "^2.65.1",
+    "@sveltejs/kit": "^2.65.2",
     "svelte": "^5.56.3"
   },
   "peerDependencies": {

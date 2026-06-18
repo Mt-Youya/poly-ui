@@ -7,28 +7,28 @@
   "author": "Cyrus Doyle",
   "type": "module",
   "scripts": {
-    "dev": "turbo dev",
+    "dev": "next dev",
     "docs": "pnpm --filter @polyui/docs dev",
-    "build": "turbo build",
-    "typecheck": "turbo typecheck",
+    "build": "pnpm --filter @polyui/docs build",
+    "start": "pnpm --filter @polyui/docs start",
+    "typecheck": "next typecheck",
     "lint": "oxlint .",
     "fmt": "oxfmt .",
     "fmt:check": "oxfmt --check .",
-    "test": "turbo test",
     "changeset": "changeset",
     "version": "changeset version",
-    "release": "turbo build && changeset publish",
-    "clean": "rm -rf .pnpm-store && rm -rf .codegraph && rm -rf node_modules && rm -rf .turbo && rm -f pnpm-lock.yaml && pnpm -r --parallel exec rm -rf .turbo dist out .next tsconfig.tsbuildinfo node_modules"
+    "release": "next build && changeset publish",
+    "clean": "rm -rf .pnpm-store && rm -rf .codegraph && rm -rf node_modules && rm -rf .next && rm -f pnpm-lock.yaml && pnpm -r --parallel exec rm -rf .next dist out .next tsconfig.tsbuildinfo node_modules"
   },
   "devDependencies": {
     "@changesets/cli": "^2.31.0",
     "@types/node": "^25.9.3",
-    "oxfmt": "^0.54.0",
-    "oxlint": "^1.69.0",
+    "next": "^16.2.9",
+    "oxfmt": "^0.55.0",
+    "oxlint": "^1.70.0",
     "tsx": "^4.22.4",
-    "turbo": "^2.9.18",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.8"
+    "vitest": "^4.1.9"
   },
   "engines": {
     "node": "24"
